@@ -1,0 +1,372 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "راديوكو",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "شغلي {query}",
+            "شغلي محطة {query}",
+            "شغلي إذاعة {query}",
+            "تشغيل {query}",
+            "أبغى أسمع {query}",
+            "أريد أن أسمع {query}",
+            "أريد الاستماع إلى {query}",
+            "سمعيني {query}",
+            "حولي إلى {query}",
+            "ابحثي عن {query}",
+            "شغلي الراديو",
+            "شغلي شي",
+            "شغلي محطة",
+            "شغلي إذاعة"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "ماذا يعمل الآن",
+            "ما هذه المحطة",
+            "وش هذي المحطة",
+            "ماذا أسمع"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "Al Arabiya FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Saudi"
+              }
+            },
+            {
+              "name": {
+                "value": "إذاعة الأخبار كل دقائق Replay NEWS العربية"
+              }
+            },
+            {
+              "name": {
+                "value": "SBA Riyadh Radio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "AlifAlif FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Rotana FM"
+              }
+            },
+            {
+              "name": {
+                "value": "القارئ علي الحذيفي رواية قالون"
+              }
+            },
+            {
+              "name": {
+                "value": "MBC FM"
+              }
+            },
+            {
+              "name": {
+                "value": "إذاعة القرآن الكريم"
+              }
+            },
+            {
+              "name": {
+                "value": "إذاعة السنة"
+              }
+            },
+            {
+              "name": {
+                "value": "Main"
+              }
+            },
+            {
+              "name": {
+                "value": "Saudia Radio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "A f R o By"
+              }
+            },
+            {
+              "name": {
+                "value": "asmaaxx ʙʏ"
+              }
+            },
+            {
+              "name": {
+                "value": "عظمها وافي و غاربها طويل"
+              }
+            },
+            {
+              "name": {
+                "value": "SBA Saudia Radio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "مقدمة رسالة ابن أبي زيد"
+              }
+            },
+            {
+              "name": {
+                "value": "SkyRadio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "HOUB Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "صور من حياة الصحابة"
+              }
+            },
+            {
+              "name": {
+                "value": "SBA Jeddah Radio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "UFM"
+              }
+            },
+            {
+              "name": {
+                "value": "MBC Loud"
+              }
+            },
+            {
+              "name": {
+                "value": "KSA Dance FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Salah Boukhater"
+              }
+            },
+            {
+              "name": {
+                "value": "Bestfriend FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Maura"
+              }
+            },
+            {
+              "name": {
+                "value": "Universal Health Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Maria Middle East"
+              }
+            },
+            {
+              "name": {
+                "value": "Panorama FM"
+              }
+            },
+            {
+              "name": {
+                "value": "مختصر السيرة"
+              }
+            },
+            {
+              "name": {
+                "value": "Your Love FM"
+              }
+            },
+            {
+              "name": {
+                "value": "BY"
+              }
+            },
+            {
+              "name": {
+                "value": "Mohamed Tablaoui"
+              }
+            },
+            {
+              "name": {
+                "value": "Khuzama Radio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "SBA Radio Call Of Islam FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Hector"
+              }
+            },
+            {
+              "name": {
+                "value": "OFW Tambayan FM"
+              }
+            },
+            {
+              "name": {
+                "value": "PHR FM Precious Hearts Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio KSA FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Soft Rock FM KSA"
+              }
+            },
+            {
+              "name": {
+                "value": "Fred Film Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "MBC Mood"
+              }
+            },
+            {
+              "name": {
+                "value": "إذاعة ترتيل ترتيل القرآن الكريم"
+              }
+            },
+            {
+              "name": {
+                "value": "ترتيل القرآن الكريم"
+              }
+            },
+            {
+              "name": {
+                "value": "Islamic Tagalog Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Arabic AM"
+              }
+            },
+            {
+              "name": {
+                "value": "NPR News Radio FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Comedy Radio KSA AM"
+              }
+            },
+            {
+              "name": {
+                "value": "Old Time Radio KSA AM"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

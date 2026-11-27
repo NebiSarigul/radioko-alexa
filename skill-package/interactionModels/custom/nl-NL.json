@@ -1,0 +1,1480 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "radioko",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "speel {query}",
+            "speel de zender {query}",
+            "speel radiozender {query}",
+            "zet {query} op",
+            "zet {query} aan",
+            "ik wil naar {query} luisteren",
+            "ik wil luisteren naar {query}",
+            "luister naar {query}",
+            "ga naar {query}",
+            "schakel over naar {query}",
+            "zoek {query}",
+            "speel {query} af",
+            "draai {query}",
+            "speel iets",
+            "zet de radio aan",
+            "speel een zender",
+            "speel radio"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}",
+            "{station} alsjeblieft"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "wat speelt er",
+            "welke zender is dit",
+            "waar luister ik naar",
+            "wat hoor ik"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "NPO Radio",
+                "synonyms": [
+                  "n. p. o. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Qmusic"
+              }
+            },
+            {
+              "name": {
+                "value": "Sky Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO",
+                "synonyms": [
+                  "n. p. o."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Veronica Live"
+              }
+            },
+            {
+              "name": {
+                "value": "SLAM",
+                "synonyms": [
+                  "s. l. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BNR Nieuwsradio",
+                "synonyms": [
+                  "b. n. r. Nieuwsradio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NL",
+                "synonyms": [
+                  "n. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NPO Klassiek",
+                "synonyms": [
+                  "n. p. o. Klassiek"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Arrow Classic Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "Classicnl"
+              }
+            },
+            {
+              "name": {
+                "value": "Groot Nieuws Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rijnmond"
+              }
+            },
+            {
+              "name": {
+                "value": "Radionl"
+              }
+            },
+            {
+              "name": {
+                "value": "Q Music Limburg"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO Blend",
+                "synonyms": [
+                  "n. p. o. Blend"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WildFM"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO Sterren NL",
+                "synonyms": [
+                  "n. p. o. Sterren n. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Continu"
+              }
+            },
+            {
+              "name": {
+                "value": "Concertzender"
+              }
+            },
+            {
+              "name": {
+                "value": "Delta Piraat"
+              }
+            },
+            {
+              "name": {
+                "value": "Hallo Kids Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "FunX"
+              }
+            },
+            {
+              "name": {
+                "value": "Arrow CAZ",
+                "synonyms": [
+                  "Arrow c. a. z."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Noord"
+              }
+            },
+            {
+              "name": {
+                "value": "Christmas Hits Radio NL",
+                "synonyms": [
+                  "Christmas Hits Radio n. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Intense Radio We love Dance"
+              }
+            },
+            {
+              "name": {
+                "value": "Sky Radio Christmas"
+              }
+            },
+            {
+              "name": {
+                "value": "JOE",
+                "synonyms": [
+                  "j. o. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alternative Rock Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Pure Lounge Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Non Stop"
+              }
+            },
+            {
+              "name": {
+                "value": "Muziekknallers"
+              }
+            },
+            {
+              "name": {
+                "value": "Sublime Live"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO FunX NL",
+                "synonyms": [
+                  "n. p. o. FunX n. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "TOP",
+                "synonyms": [
+                  "t. o. p."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "JOE non stop",
+                "synonyms": [
+                  "j. o. e. non stop"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "After Hours Melodic House DnB"
+              }
+            },
+            {
+              "name": {
+                "value": "SLAM Non Stop",
+                "synonyms": [
+                  "s. l. a. m. Non Stop"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gelderland"
+              }
+            },
+            {
+              "name": {
+                "value": "PerfectMoods Quality Lounge"
+              }
+            },
+            {
+              "name": {
+                "value": "Qmusic Het Foute Uur"
+              }
+            },
+            {
+              "name": {
+                "value": "Tukker FM",
+                "synonyms": [
+                  "Tukker f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Qmusic Non Stop"
+              }
+            },
+            {
+              "name": {
+                "value": "Pinguin Indie"
+              }
+            },
+            {
+              "name": {
+                "value": "Hi On Line Lounge Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Dutch Delite Drum and Bass"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Active FM",
+                "synonyms": [
+                  "Radio Active f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hardcore Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Slam Mixmarathon"
+              }
+            },
+            {
+              "name": {
+                "value": "Dance Department"
+              }
+            },
+            {
+              "name": {
+                "value": "PureClassix Flac"
+              }
+            },
+            {
+              "name": {
+                "value": "Sky Radio Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Noordzee"
+              }
+            },
+            {
+              "name": {
+                "value": "Omroep Brabant Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Fantasy Italo Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "SoulRadio"
+              }
+            },
+            {
+              "name": {
+                "value": "Alive"
+              }
+            },
+            {
+              "name": {
+                "value": "All Oldies Channel"
+              }
+            },
+            {
+              "name": {
+                "value": "Booty Bay Pirate Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "JAMM FM",
+                "synonyms": [
+                  "j. a. m. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Pinguin Aardschok"
+              }
+            },
+            {
+              "name": {
+                "value": "Hardcore Power Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "radio DANCE dance music",
+                "synonyms": [
+                  "radio d. a. n. c. e. dance music"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Concertzender Baroque"
+              }
+            },
+            {
+              "name": {
+                "value": "A D M Hardstyle Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "SLAM Housuh In De Pauzuh",
+                "synonyms": [
+                  "s. l. a. m. Housuh In De Pauzuh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SLAM Dance Classics",
+                "synonyms": [
+                  "s. l. a. m. Dance Classics"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ICE Radio",
+                "synonyms": [
+                  "i. c. e. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NL Non Stop",
+                "synonyms": [
+                  "n. l. Non Stop"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cool Dance Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Fantasy Italo Dance radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Golden Oldies Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Q Dance Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "KINK Distortion",
+                "synonyms": [
+                  "k. i. n. k. Distortion"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cream"
+              }
+            },
+            {
+              "name": {
+                "value": "classic nl soundtracks"
+              }
+            },
+            {
+              "name": {
+                "value": "Piratenpower"
+              }
+            },
+            {
+              "name": {
+                "value": "Radion Veronica Top AllerTijden"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Stad Den Haag"
+              }
+            },
+            {
+              "name": {
+                "value": "Hi On Line Radio Jazz"
+              }
+            },
+            {
+              "name": {
+                "value": "KINK Classics",
+                "synonyms": [
+                  "k. i. n. k. Classics"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Synthwave City FM New",
+                "synonyms": [
+                  "Synthwave City f. m. New"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Caroline Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO Radio Concerten",
+                "synonyms": [
+                  "n. p. o. Radio Concerten"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Kerstradio nl"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Disco Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "Sublime Jazz"
+              }
+            },
+            {
+              "name": {
+                "value": "Gigant FM",
+                "synonyms": [
+                  "Gigant f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AI Melodic Death Metal Radio Station",
+                "synonyms": [
+                  "a. i. Melodic Death Metal Radio Station"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Concertzender Oude Muziek"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO Funx Arab",
+                "synonyms": [
+                  "n. p. o. Funx Arab"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Great American Songbook"
+              }
+            },
+            {
+              "name": {
+                "value": "Pinguin Blues"
+              }
+            },
+            {
+              "name": {
+                "value": "Magic Oranjestad"
+              }
+            },
+            {
+              "name": {
+                "value": "Sky LoveSongs"
+              }
+            },
+            {
+              "name": {
+                "value": "Classicnl Opera"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio TOP",
+                "synonyms": [
+                  "Radio t. o. p."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mas FM",
+                "synonyms": [
+                  "Radio Mas f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Concertzender Jazz"
+              }
+            },
+            {
+              "name": {
+                "value": "Omroep Zeeland Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Arrow Bluesbox Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "ABBAradio com"
+              }
+            },
+            {
+              "name": {
+                "value": "Veronica Non stop"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Brainport"
+              }
+            },
+            {
+              "name": {
+                "value": "Groot Nieuws Radio Blijde Klanken"
+              }
+            },
+            {
+              "name": {
+                "value": "Nashville FM",
+                "synonyms": [
+                  "Nashville f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Party"
+              }
+            },
+            {
+              "name": {
+                "value": "Sky Radio Lounge"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio M Utrecht"
+              }
+            },
+            {
+              "name": {
+                "value": "joyradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Ujala Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "FunX Slow Jamz"
+              }
+            },
+            {
+              "name": {
+                "value": "Soundtrack Radio Station"
+              }
+            },
+            {
+              "name": {
+                "value": "SunriseFM"
+              }
+            },
+            {
+              "name": {
+                "value": "Hitzzz das radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hulchul"
+              }
+            },
+            {
+              "name": {
+                "value": "Real Hardstyle Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Arrow"
+              }
+            },
+            {
+              "name": {
+                "value": "Oude Piraten Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "ISKC Old Men's Rock",
+                "synonyms": [
+                  "i. s. k. c. Old Men's Rock"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Caroline"
+              }
+            },
+            {
+              "name": {
+                "value": "DanceGroove Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Intergalactic FM Disco Fetish",
+                "synonyms": [
+                  "Intergalactic f. m. Disco Fetish"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hardstyle FM",
+                "synonyms": [
+                  "Hardstyle f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Sterren nl"
+              }
+            },
+            {
+              "name": {
+                "value": "Fresh FM",
+                "synonyms": [
+                  "Fresh f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Groot Nieuws Radio Non Stop"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Direct"
+              }
+            },
+            {
+              "name": {
+                "value": "AH FM Electronic Dance Music Trance",
+                "synonyms": [
+                  "a. h. f. m. Electronic Dance Music Trance"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hitradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Concertzender Geen dag zonder Bach"
+              }
+            },
+            {
+              "name": {
+                "value": "Massive Aruba"
+              }
+            },
+            {
+              "name": {
+                "value": "Alleen Klassiek"
+              }
+            },
+            {
+              "name": {
+                "value": "MasFM"
+              }
+            },
+            {
+              "name": {
+                "value": "Olympia Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Korsou Willemstad"
+              }
+            },
+            {
+              "name": {
+                "value": "Omrop Fryslân Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Olympia"
+              }
+            },
+            {
+              "name": {
+                "value": "Hotradiohits Dab"
+              }
+            },
+            {
+              "name": {
+                "value": "Pure Classix Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "classic nl mind radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Dolfijn FM",
+                "synonyms": [
+                  "Dolfijn f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Candlelight Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "SinterklaasRadio"
+              }
+            },
+            {
+              "name": {
+                "value": "Dolfijn FM Classic",
+                "synonyms": [
+                  "Dolfijn f. m. Classic"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alpha FM Riscado",
+                "synonyms": [
+                  "Alpha f. m. Riscado"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "OOG Radio",
+                "synonyms": [
+                  "o. o. g. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hot radio Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz de Ville Jazzy"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Joe"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Twente Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Sublime Soul Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "Efteling Kids Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "NPO FunX Hip Hop",
+                "synonyms": [
+                  "n. p. o. FunX Hip Hop"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Slow Radio Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Monique Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Feel Good Radio FM",
+                "synonyms": [
+                  "Feel Good Radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RTV Oost Radio",
+                "synonyms": [
+                  "r. t. v. Oost Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bon FM Riscado",
+                "synonyms": [
+                  "Bon f. m. Riscado"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Haarlem Shuffle"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Krioyo FM",
+                "synonyms": [
+                  "Radio Krioyo f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Only radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Calypso AM",
+                "synonyms": [
+                  "Calypso a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Seagull"
+              }
+            },
+            {
+              "name": {
+                "value": "Veronica Goud van oud"
+              }
+            },
+            {
+              "name": {
+                "value": "BNR Business Beats",
+                "synonyms": [
+                  "b. n. r. Business Beats"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz World Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "The Finest Amsterdam"
+              }
+            },
+            {
+              "name": {
+                "value": "Solid FM",
+                "synonyms": [
+                  "Solid f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz Radio by Maestro Relaxin"
+              }
+            },
+            {
+              "name": {
+                "value": "North Sea Groove"
+              }
+            },
+            {
+              "name": {
+                "value": "Echtepiraten nl"
+              }
+            },
+            {
+              "name": {
+                "value": "Kink"
+              }
+            },
+            {
+              "name": {
+                "value": "Omroep West"
+              }
+            },
+            {
+              "name": {
+                "value": "ISKC Rock Radio RPO",
+                "synonyms": [
+                  "i. s. k. c. Rock Radio r. p. o."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "C Dance RETRO",
+                "synonyms": [
+                  "C Dance r. e. t. r. o."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Paradise FM Curacao",
+                "synonyms": [
+                  "Paradise f. m. Curacao"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RTV Maastricht Radio FM",
+                "synonyms": [
+                  "r. t. v. Maastricht Radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Grand Prix Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Tiësto in Concert"
+              }
+            },
+            {
+              "name": {
+                "value": "AlexFM Nonstop"
+              }
+            },
+            {
+              "name": {
+                "value": "Radion JND",
+                "synonyms": [
+                  "Radion j. n. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lokale Omroep Dronten"
+              }
+            },
+            {
+              "name": {
+                "value": "Subline Bass Tech House"
+              }
+            },
+            {
+              "name": {
+                "value": "Beatline House Electronic Mixes"
+              }
+            },
+            {
+              "name": {
+                "value": "RTV Noord Holland",
+                "synonyms": [
+                  "r. t. v. Noord Holland"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Pinguin On the Rocks"
+              }
+            },
+            {
+              "name": {
+                "value": "Simone FM",
+                "synonyms": [
+                  "Simone f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Deltha FM",
+                "synonyms": [
+                  "Radio Deltha f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Unique FM HI RES",
+                "synonyms": [
+                  "Radio Unique f. m. h. i. r. e. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Qmusic Summer"
+              }
+            },
+            {
+              "name": {
+                "value": "Reformatorische Omroep"
+              }
+            },
+            {
+              "name": {
+                "value": "NL Liefde",
+                "synonyms": [
+                  "n. l. Liefde"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz de Ville Groovy"
+              }
+            },
+            {
+              "name": {
+                "value": "FoutFM"
+              }
+            },
+            {
+              "name": {
+                "value": "ISKC Rock Radio",
+                "synonyms": [
+                  "i. s. k. c. Rock Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Synth"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Experience"
+              }
+            },
+            {
+              "name": {
+                "value": "EASY FM",
+                "synonyms": [
+                  "e. a. s. y. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lokale Omroep Zeewolde"
+              }
+            },
+            {
+              "name": {
+                "value": "Laser FM Philipsburg",
+                "synonyms": [
+                  "Laser f. m. Philipsburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Oasis FM Philipsburg",
+                "synonyms": [
+                  "Oasis f. m. Philipsburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Power FM Philipsburg",
+                "synonyms": [
+                  "Power f. m. Philipsburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Tropixx FM Philipsburg",
+                "synonyms": [
+                  "Tropixx f. m. Philipsburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Pearl FM Philipsburg",
+                "synonyms": [
+                  "Pearl f. m. Philipsburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Aalsmeer"
+              }
+            },
+            {
+              "name": {
+                "value": "MixStream Radio Nederlandstalig"
+              }
+            },
+            {
+              "name": {
+                "value": "jungletrain net drum and bass"
+              }
+            },
+            {
+              "name": {
+                "value": "Deep Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Amsterdam Funk Channel"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Noordvaarder Angel Healing"
+              }
+            },
+            {
+              "name": {
+                "value": "Hi On Line Radio Classical"
+              }
+            },
+            {
+              "name": {
+                "value": "Pinguin Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Sint Maarten",
+                "synonyms": [
+                  "f. m. Sint Maarten"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AmorFM"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio SBS",
+                "synonyms": [
+                  "Radio s. b. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Celtcast"
+              }
+            },
+            {
+              "name": {
+                "value": "AccentFM"
+              }
+            },
+            {
+              "name": {
+                "value": "Baars Classic Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "Progressieve Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "LX Classics",
+                "synonyms": [
+                  "l. x. Classics"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "XXL Stenders",
+                "synonyms": [
+                  "x. x. l. Stenders"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Backyard AM kHz",
+                "synonyms": [
+                  "Backyard a. m. kHz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Columbia AM",
+                "synonyms": [
+                  "Columbia a. m."
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

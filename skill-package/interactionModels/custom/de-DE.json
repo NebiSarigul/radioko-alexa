@@ -1,0 +1,1751 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "radioko",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "spiele {query}",
+            "spiel {query}",
+            "spiele den sender {query}",
+            "spiel den sender {query}",
+            "spiele den radiosender {query}",
+            "spiel mir {query}",
+            "spiele bitte {query}",
+            "spiel bitte {query}",
+            "ich möchte {query} hören",
+            "ich will {query} hören",
+            "{query} abspielen",
+            "{query} spielen",
+            "{query} hören",
+            "{query} einschalten",
+            "schalte {query} ein",
+            "mach {query} an",
+            "wechsle zu {query}",
+            "such {query}",
+            "suche nach {query}",
+            "spiele etwas",
+            "spiel was",
+            "spiel radio",
+            "spiele einen sender",
+            "spiele einen radiosender"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}",
+            "{station} bitte"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "was läuft",
+            "was läuft gerade",
+            "welcher sender ist das",
+            "welcher sender läuft",
+            "was höre ich gerade"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "Deutschlandfunk DLF",
+                "synonyms": [
+                  "Deutschlandfunk d. l. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bayern"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Eins"
+              }
+            },
+            {
+              "name": {
+                "value": "Sunshine Live"
+              }
+            },
+            {
+              "name": {
+                "value": "Deutschlandfunk Kultur DLF",
+                "synonyms": [
+                  "Deutschlandfunk Kultur d. l. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDR",
+                "synonyms": [
+                  "w. d. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NDR",
+                "synonyms": [
+                  "n. d. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Oldie Antenne"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Bayern"
+              }
+            },
+            {
+              "name": {
+                "value": "Deutschlandfunk Nova DLF",
+                "synonyms": [
+                  "Deutschlandfunk Nova d. l. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rheinland"
+              }
+            },
+            {
+              "name": {
+                "value": "Hit Radio FFH",
+                "synonyms": [
+                  "Hit Radio f. f. h."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bollerwagen"
+              }
+            },
+            {
+              "name": {
+                "value": "Klassik Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut Relax"
+              }
+            },
+            {
+              "name": {
+                "value": "HR Info",
+                "synonyms": [
+                  "h. r. Info"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bayern Oberbayern"
+              }
+            },
+            {
+              "name": {
+                "value": "N JOY",
+                "synonyms": [
+                  "N j. o. y."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Dasding"
+              }
+            },
+            {
+              "name": {
+                "value": "Inforadio"
+              }
+            },
+            {
+              "name": {
+                "value": "BR Klassik",
+                "synonyms": [
+                  "b. r. Klassik"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "radio ffn"
+              }
+            },
+            {
+              "name": {
+                "value": "bigFM Deutschland"
+              }
+            },
+            {
+              "name": {
+                "value": "RTL",
+                "synonyms": [
+                  "r. t. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RBB Radio Berlin",
+                "synonyms": [
+                  "r. b. b. Radio Berlin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Schwarzwaldradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Fritz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hamburg"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Niedersachsen",
+                "synonyms": [
+                  "n. d. r. Niedersachsen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ByteFM"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Aktuell",
+                "synonyms": [
+                  "m. d. r. Aktuell"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bremen Vier"
+              }
+            },
+            {
+              "name": {
+                "value": "FluxFM"
+              }
+            },
+            {
+              "name": {
+                "value": "BeatsRadio"
+              }
+            },
+            {
+              "name": {
+                "value": "BW",
+                "synonyms": [
+                  "b. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Welle Nord",
+                "synonyms": [
+                  "n. d. r. Welle Nord"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RadioBob"
+              }
+            },
+            {
+              "name": {
+                "value": "RTL Live",
+                "synonyms": [
+                  "r. t. l. Live"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bayern Franken"
+              }
+            },
+            {
+              "name": {
+                "value": "TOGGO Radio",
+                "synonyms": [
+                  "t. o. g. g. o. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR JUMP",
+                "synonyms": [
+                  "m. d. r. j. u. m. p."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Berliner Rundfunk"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Kultur",
+                "synonyms": [
+                  "n. d. r. Kultur"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bremen Eins"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Kultur",
+                "synonyms": [
+                  "m. d. r. Kultur"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio PSR",
+                "synonyms": [
+                  "Radio p. s. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Paloma"
+              }
+            },
+            {
+              "name": {
+                "value": "Rheinland Pfalz"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Brandenburg"
+              }
+            },
+            {
+              "name": {
+                "value": "Ostseewelle"
+              }
+            },
+            {
+              "name": {
+                "value": "JAM FM Berlin",
+                "synonyms": [
+                  "j. a. m. f. m. Berlin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne niedersachsen"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gong Würzburg"
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss FM",
+                "synonyms": [
+                  "Kiss f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Sputnik",
+                "synonyms": [
+                  "m. d. r. Sputnik"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kultur"
+              }
+            },
+            {
+              "name": {
+                "value": "Bayern Niederbayern Oberpfalz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Regenbogen"
+              }
+            },
+            {
+              "name": {
+                "value": "Münsterland"
+              }
+            },
+            {
+              "name": {
+                "value": "Deutschlandfunk Dokumente und Debatten DLF",
+                "synonyms": [
+                  "Deutschlandfunk Dokumente und Debatten d. l. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BR Heimat",
+                "synonyms": [
+                  "b. r. Heimat"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Sachsen",
+                "synonyms": [
+                  "m. d. r. Sachsen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDR Cosmo",
+                "synonyms": [
+                  "w. d. r. Cosmo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Europawelle"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut Top"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Blau"
+              }
+            },
+            {
+              "name": {
+                "value": "Bayern Schwaben"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Seefunk"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Radio MV",
+                "synonyms": [
+                  "n. d. r. Radio m. v."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bayern Mainfranken"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut Germany"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Energy Berlin"
+              }
+            },
+            {
+              "name": {
+                "value": "JazzRadio Berlin"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dresden"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dreyeckland"
+              }
+            },
+            {
+              "name": {
+                "value": "Spreeradio"
+              }
+            },
+            {
+              "name": {
+                "value": "bigFM Baden Württemberg"
+              }
+            },
+            {
+              "name": {
+                "value": "Baden Württemberg"
+              }
+            },
+            {
+              "name": {
+                "value": "the wave relaxing radio"
+              }
+            },
+            {
+              "name": {
+                "value": "YOU FM",
+                "synonyms": [
+                  "y. o. u. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Wuppertal"
+              }
+            },
+            {
+              "name": {
+                "value": "RSH Radio Schleswig Holstein",
+                "synonyms": [
+                  "r. s. h. Radio Schleswig Holstein"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mittelhessen"
+              }
+            },
+            {
+              "name": {
+                "value": "Hitradio Nordschwaben"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hochstift"
+              }
+            },
+            {
+              "name": {
+                "value": "Bremen NEXT",
+                "synonyms": [
+                  "Bremen n. e. x. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Classic Rock Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Saarlandwelle"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut Bella"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut Classics"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne NRW",
+                "synonyms": [
+                  "Antenne n. r. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MEGARADIOmix"
+              }
+            },
+            {
+              "name": {
+                "value": "ROCKANTENNE Hamburg"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Chemnitz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bonn Rhein Sieg"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Sachsen"
+              }
+            },
+            {
+              "name": {
+                "value": "ROCK FM Germany",
+                "synonyms": [
+                  "r. o. c. k. f. m. Germany"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Mainz"
+              }
+            },
+            {
+              "name": {
+                "value": "SWR BW Stuttgart",
+                "synonyms": [
+                  "s. w. r. b. w. Stuttgart"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Köln"
+              }
+            },
+            {
+              "name": {
+                "value": "R SA LIVE",
+                "synonyms": [
+                  "R s. a. l. i. v. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Horeb"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut HOT",
+                "synonyms": [
+                  "Absolut h. o. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Die Neue Welle"
+              }
+            },
+            {
+              "name": {
+                "value": "Energy München"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Oberhausen"
+              }
+            },
+            {
+              "name": {
+                "value": "EnergyBremen"
+              }
+            },
+            {
+              "name": {
+                "value": "HARMONY FM",
+                "synonyms": [
+                  "HARMONY f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Kulturradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Brocken"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Schlager",
+                "synonyms": [
+                  "n. d. r. Schlager"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Delta Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Leipzig"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Oberland"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bremen"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Welle Nord Lübeck",
+                "synonyms": [
+                  "n. d. r. Welle Nord Lübeck"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "radio SAW",
+                "synonyms": [
+                  "radio s. a. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SWR BW",
+                "synonyms": [
+                  "s. w. r. b. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Sachsen Anhalt",
+                "synonyms": [
+                  "m. d. r. Sachsen Anhalt"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "planet radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Düsseldorf"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio F"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Siegen FM",
+                "synonyms": [
+                  "Radio Siegen f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Duisburg"
+              }
+            },
+            {
+              "name": {
+                "value": "apollo radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Landeswelle Thüringen"
+              }
+            },
+            {
+              "name": {
+                "value": "Rock Antenne"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mainwelle"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio TOP FM",
+                "synonyms": [
+                  "Radio t. o. p. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Paradiso"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio WMW",
+                "synonyms": [
+                  "Radio w. m. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio WAF",
+                "synonyms": [
+                  "Radio w. a. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sauerland"
+              }
+            },
+            {
+              "name": {
+                "value": "Hamburg ZWEI",
+                "synonyms": [
+                  "Hamburg z. w. e. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mannheim"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio CORAX",
+                "synonyms": [
+                  "Radio c. o. r. a. x."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Salü"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio RSG",
+                "synonyms": [
+                  "Radio r. s. g."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Thüringen"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bamberg"
+              }
+            },
+            {
+              "name": {
+                "value": "ENERGY Sachsen"
+              }
+            },
+            {
+              "name": {
+                "value": "Koblenz"
+              }
+            },
+            {
+              "name": {
+                "value": "BB Radio Live",
+                "synonyms": [
+                  "b. b. Radio Live"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RPR",
+                "synonyms": [
+                  "r. p. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alpin FM",
+                "synonyms": [
+                  "Alpin f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Info Spezial",
+                "synonyms": [
+                  "n. d. r. Info Spezial"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Welle Niederrhein"
+              }
+            },
+            {
+              "name": {
+                "value": "Braunschweig"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne AC",
+                "synonyms": [
+                  "Antenne a. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Z"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Fantasy Augsburg"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Osnabrück"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Blue",
+                "synonyms": [
+                  "n. d. r. Blue"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Niederrhein"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Potsdam"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio K W"
+              }
+            },
+            {
+              "name": {
+                "value": "Bermudafunk Mannheim"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Darmstadt"
+              }
+            },
+            {
+              "name": {
+                "value": "Ludwigshafen"
+              }
+            },
+            {
+              "name": {
+                "value": "WDR Event",
+                "synonyms": [
+                  "w. d. r. Event"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bigFM Rheinland Pfalz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hannover"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Info",
+                "synonyms": [
+                  "n. d. r. Info"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "afk"
+              }
+            },
+            {
+              "name": {
+                "value": "Rockland Radio Koblenz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Westfalica"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gütersloh"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ennepe Ruhr"
+              }
+            },
+            {
+              "name": {
+                "value": "Bayernwelle SüdOst"
+              }
+            },
+            {
+              "name": {
+                "value": "Pirate Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Herford"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Primavera"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Leverkusen"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Schwaben"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Sachsen Leipzig",
+                "synonyms": [
+                  "m. d. r. Sachsen Leipzig"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rockland Radio Kaiserslautern"
+              }
+            },
+            {
+              "name": {
+                "value": "Hitradio Antenne Göppingen"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Unna"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Erft"
+              }
+            },
+            {
+              "name": {
+                "value": "coloRadio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mixtape"
+              }
+            },
+            {
+              "name": {
+                "value": "HIT RADIO FFH Nordhessen",
+                "synonyms": [
+                  "h. i. t. r. a. d. i. o. f. f. h. Nordhessen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Charivari Würzburg Webradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Hochschulradio Aachen"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Zusa"
+              }
+            },
+            {
+              "name": {
+                "value": "Gong FM Regensburg",
+                "synonyms": [
+                  "Gong f. m. Regensburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio EINS Coburg",
+                "synonyms": [
+                  "Radio e. i. n. s. Coburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hitradio Ohr"
+              }
+            },
+            {
+              "name": {
+                "value": "Oldenburg Eins"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Cottbus"
+              }
+            },
+            {
+              "name": {
+                "value": "Rockland Radio Trier"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kiepenkerl"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Herne"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio PSR Live Chemnitz",
+                "synonyms": [
+                  "Radio p. s. r. Live Chemnitz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Oldenburg"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gong"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Russkij Berlin"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hagen"
+              }
+            },
+            {
+              "name": {
+                "value": "Rockland Sachsen Anhalt"
+              }
+            },
+            {
+              "name": {
+                "value": "Unser Ding"
+              }
+            },
+            {
+              "name": {
+                "value": "Absolut musicXL"
+              }
+            },
+            {
+              "name": {
+                "value": "Nostalgie Deutschland"
+              }
+            },
+            {
+              "name": {
+                "value": "charivari"
+              }
+            },
+            {
+              "name": {
+                "value": "Freies Radio Kassel"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Roland"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Fips FM",
+                "synonyms": [
+                  "Radio Fips f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "radio flora"
+              }
+            },
+            {
+              "name": {
+                "value": "Nordhessen"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Jade"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio MK",
+                "synonyms": [
+                  "Radio m. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Bad Kreuznach"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Kaiserslautern"
+              }
+            },
+            {
+              "name": {
+                "value": "Energy"
+              }
+            },
+            {
+              "name": {
+                "value": "Freies Radio Freudenstadt"
+              }
+            },
+            {
+              "name": {
+                "value": "Unser Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BigFM Saarland"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ramasuri"
+              }
+            },
+            {
+              "name": {
+                "value": "hitradio rtl sachsen"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR SACHSEN ANHALT Stendal",
+                "synonyms": [
+                  "m. d. r. SACHSEN ANHALT Stendal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR THÜRINGEN Nordthüringen",
+                "synonyms": [
+                  "m. d. r. THÜRINGEN Nordthüringen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Alpenwelle"
+              }
+            },
+            {
+              "name": {
+                "value": "Energy Nürnberg"
+              }
+            },
+            {
+              "name": {
+                "value": "Crm"
+              }
+            },
+            {
+              "name": {
+                "value": "Freies Radio für Stuttgart"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Unerhört Marburg"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio free FM",
+                "synonyms": [
+                  "Radio free f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Schlagerwelt",
+                "synonyms": [
+                  "m. d. r. Schlagerwelt"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hitradio Südschwaben"
+              }
+            },
+            {
+              "name": {
+                "value": "max neo"
+              }
+            },
+            {
+              "name": {
+                "value": "Ems Vechte Welle"
+              }
+            },
+            {
+              "name": {
+                "value": "Brillux Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Osradio"
+              }
+            },
+            {
+              "name": {
+                "value": "TIDE radio",
+                "synonyms": [
+                  "t. i. d. e. radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Charivari"
+              }
+            },
+            {
+              "name": {
+                "value": "Vogtland Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Wueste Welle Live"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Trier"
+              }
+            },
+            {
+              "name": {
+                "value": "Alsterradio"
+              }
+            },
+            {
+              "name": {
+                "value": "NE WS",
+                "synonyms": [
+                  "n. e. w. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mülheim"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR THÜRINGEN Mittel und Westthüringen",
+                "synonyms": [
+                  "m. d. r. THÜRINGEN Mittel und Westthüringen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Landau"
+              }
+            },
+            {
+              "name": {
+                "value": "bonn fm"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR SACHSEN ANHALT Halle",
+                "synonyms": [
+                  "m. d. r. SACHSEN ANHALT Halle"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BEAT",
+                "synonyms": [
+                  "b. e. a. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Tonkuhle"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio PSR LEIPZIG",
+                "synonyms": [
+                  "Radio p. s. r. LEIPZIG"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio TEDDY Thüringen",
+                "synonyms": [
+                  "Radio t. e. d. d. y. Thüringen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Euroherz"
+              }
+            },
+            {
+              "name": {
+                "value": "StadtRadio Göttingen"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Neandertal"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Tweens",
+                "synonyms": [
+                  "m. d. r. Tweens"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Saar"
+              }
+            },
+            {
+              "name": {
+                "value": "Domradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Fratz"
+              }
+            },
+            {
+              "name": {
+                "value": "AllgäuHIT"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Trausnitz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Frankfurt"
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Welle Nord Norderstedt",
+                "synonyms": [
+                  "n. d. r. Welle Nord Norderstedt"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Galaxy Landshut"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Sylt"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Koblenz"
+              }
+            },
+            {
+              "name": {
+                "value": "Oderwelle"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenne Bethel"
+              }
+            },
+            {
+              "name": {
+                "value": "reboot fm"
+              }
+            },
+            {
+              "name": {
+                "value": "MDR SACHSEN ANHALT Dessau",
+                "synonyms": [
+                  "m. d. r. SACHSEN ANHALT Dessau"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Lübeck"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio TEDDY Mecklenburg Vorpommern",
+                "synonyms": [
+                  "Radio t. e. d. d. y. Mecklenburg Vorpommern"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NDR Welle Nord Flensburg",
+                "synonyms": [
+                  "n. d. r. Welle Nord Flensburg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MDR Sachsen Chemnitz",
+                "synonyms": [
+                  "m. d. r. Sachsen Chemnitz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio LORA",
+                "synonyms": [
+                  "Radio l. o. r. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "HIT RADIO FFH Osthessen",
+                "synonyms": [
+                  "h. i. t. r. a. d. i. o. f. f. h. Osthessen"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

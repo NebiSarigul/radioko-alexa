@@ -1,0 +1,1626 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "radioko",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "metti {query}",
+            "mettimi {query}",
+            "riproduci {query}",
+            "suona {query}",
+            "fammi ascoltare {query}",
+            "voglio ascoltare {query}",
+            "vorrei ascoltare {query}",
+            "ascoltare {query}",
+            "metti la radio {query}",
+            "metti la stazione {query}",
+            "sintonizzati su {query}",
+            "passa a {query}",
+            "cerca {query}",
+            "accendi {query}",
+            "metti la radio",
+            "metti qualcosa",
+            "metti una stazione",
+            "metti una radio"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}",
+            "{station} per favore"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "cosa sta suonando",
+            "che stazione è questa",
+            "cosa sto ascoltando",
+            "che radio è questa"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "Rai Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio il sole ore"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Italia Solo Musica Italiana"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Deejay"
+              }
+            },
+            {
+              "name": {
+                "value": "RTL",
+                "synonyms": [
+                  "r. t. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Virgin Radio Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai RadioDue"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ibiza"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kiss Kiss Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kiss Kiss Napoli"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Freccia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Piterpan"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Capital"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Maria Italy"
+              }
+            },
+            {
+              "name": {
+                "value": "RDS Radio Dimensione Suono",
+                "synonyms": [
+                  "r. d. s. Radio Dimensione Suono"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lattemiele"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Popolare"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Birikina"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sportiva"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Subasio"
+              }
+            },
+            {
+              "name": {
+                "value": "RMC Radio Monte Carlo",
+                "synonyms": [
+                  "r. m. c. Radio Monte Carlo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Cuore"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Radicale"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bruno"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Margherita"
+              }
+            },
+            {
+              "name": {
+                "value": "Südtirol"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Isoradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio GLOBO",
+                "synonyms": [
+                  "Radio g. l. o. b. o."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Company"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Marte"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio KissKiss"
+              }
+            },
+            {
+              "name": {
+                "value": "Controradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Babboleo"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Tirol"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Radio Tutta Italiana"
+              }
+            },
+            {
+              "name": {
+                "value": "LifeGate Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Onda Rossa"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Onda D'Urto"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Radio Techetè"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Gr Parlamento"
+              }
+            },
+            {
+              "name": {
+                "value": "Discoradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sherwood"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Onda Ligure"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Liberta"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Beckwith RBE",
+                "synonyms": [
+                  "Radio Beckwith r. b. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Pico"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Onde Furlane"
+              }
+            },
+            {
+              "name": {
+                "value": "Studio Network"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ascoli"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio LatteMiele"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio InBlu"
+              }
+            },
+            {
+              "name": {
+                "value": "RDS Relax",
+                "synonyms": [
+                  "r. d. s. Relax"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radioradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gamma Stereo"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Onda Ligure Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Trasmissioni Radio Malvaglio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Armisa"
+              }
+            },
+            {
+              "name": {
+                "value": "Virgin Radio Classic Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "RDS Grandi Successi",
+                "synonyms": [
+                  "r. d. s. Grandi Successi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RTL Disco",
+                "synonyms": [
+                  "r. t. l. Disco"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Nature Radio Sleep"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bianconera"
+              }
+            },
+            {
+              "name": {
+                "value": "One Dance"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio RaiSport"
+              }
+            },
+            {
+              "name": {
+                "value": "Tele Radio Stereo"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bruno Made in Italy"
+              }
+            },
+            {
+              "name": {
+                "value": "Deejay Suona Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Cafè Del Mar Collection"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dance"
+              }
+            },
+            {
+              "name": {
+                "value": "Disco Funk ModernSoul e Boogie"
+              }
+            },
+            {
+              "name": {
+                "value": "Virgin Radio Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "ITALIA Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "NEU Radio",
+                "synonyms": [
+                  "n. e. u. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Capital W L'Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Popolare Milano"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Radio Sport"
+              }
+            },
+            {
+              "name": {
+                "value": "Enjoy The Music"
+              }
+            },
+            {
+              "name": {
+                "value": "Funky Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dimensione Relax"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Italia Anni Trentino Alto Adige"
+              }
+            },
+            {
+              "name": {
+                "value": "Venice Classic Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Italo Disco"
+              }
+            },
+            {
+              "name": {
+                "value": "Deejay"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Legends"
+              }
+            },
+            {
+              "name": {
+                "value": "RMC",
+                "synonyms": [
+                  "r. m. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Forever Young"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Zoo Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "originals radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio On Air"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Radio Classica Filodiffusione"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Master digital"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Cecchetto"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Manà Manà Sport Roma"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Romanista"
+              }
+            },
+            {
+              "name": {
+                "value": "Miami"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Marilù"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mitology"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kiss Kiss Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Venice Classic Radio Auditorium"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Blackout"
+              }
+            },
+            {
+              "name": {
+                "value": "Dimensione Suono Soft"
+              }
+            },
+            {
+              "name": {
+                "value": "Futura FM",
+                "synonyms": [
+                  "Futura f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RAI Südtirol",
+                "synonyms": [
+                  "r. a. i. Südtirol"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Italia Dance Music"
+              }
+            },
+            {
+              "name": {
+                "value": "Italian Radio Only Italian Music"
+              }
+            },
+            {
+              "name": {
+                "value": "Musica Jazz Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Raheem"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Italianissima"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenna FM Roma",
+                "synonyms": [
+                  "Antenna f. m. Roma"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Giornale Radio Ultima Ora"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Cafè"
+              }
+            },
+            {
+              "name": {
+                "value": "Italo Sound Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "DeeGay Pop Dance"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gemini"
+              }
+            },
+            {
+              "name": {
+                "value": "Deejay Time"
+              }
+            },
+            {
+              "name": {
+                "value": "Babboleo Suono"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio HipHop RnB"
+              }
+            },
+            {
+              "name": {
+                "value": "Made in Italy"
+              }
+            },
+            {
+              "name": {
+                "value": "RMC Great Artists",
+                "synonyms": [
+                  "r. m. c. Great Artists"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Afro"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Olympia"
+              }
+            },
+            {
+              "name": {
+                "value": "Forever"
+              }
+            },
+            {
+              "name": {
+                "value": "EDM RADIO Electronic Dance Music",
+                "synonyms": [
+                  "e. d. m. r. a. d. i. o. Electronic Dance Music"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Funky Disco Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Ritmo"
+              }
+            },
+            {
+              "name": {
+                "value": "Discoradio Il Ritmo della tua città"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Italia Anni Emilia Romagna"
+              }
+            },
+            {
+              "name": {
+                "value": "Deejay Songs"
+              }
+            },
+            {
+              "name": {
+                "value": "DJ Osso Radio",
+                "synonyms": [
+                  "d. j. Osso Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RMC Love Songs",
+                "synonyms": [
+                  "r. m. c. Love Songs"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RMC Buddha Bar",
+                "synonyms": [
+                  "r. m. c. Buddha Bar"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Napoli"
+              }
+            },
+            {
+              "name": {
+                "value": "Easy Network Jazz Soul"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rouge Italy"
+              }
+            },
+            {
+              "name": {
+                "value": "Radionorba Music Sport"
+              }
+            },
+            {
+              "name": {
+                "value": "Lolliradio Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Buddha Bar Collection"
+              }
+            },
+            {
+              "name": {
+                "value": "Adoro Classic"
+              }
+            },
+            {
+              "name": {
+                "value": "Bru Zane Classical Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Subasio Per un'ora d'amore"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Marconi Musica Clasica"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Norba"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dancefloor"
+              }
+            },
+            {
+              "name": {
+                "value": "ITALIA Hits Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Italy Classical Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bellla Monella"
+              }
+            },
+            {
+              "name": {
+                "value": "Italia News"
+              }
+            },
+            {
+              "name": {
+                "value": "Skyline Jazz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Popizz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radiolina Trapani"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Laziale FM",
+                "synonyms": [
+                  "Radio Laziale f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Calabria International"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rap Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Capital Funky Town"
+              }
+            },
+            {
+              "name": {
+                "value": "Giornale Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Italia Anni"
+              }
+            },
+            {
+              "name": {
+                "value": "Dimensione Suono Roma"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Evangelo Piemonte"
+              }
+            },
+            {
+              "name": {
+                "value": "Canzoni Napoletane"
+              }
+            },
+            {
+              "name": {
+                "value": "Media Radio Castellana"
+              }
+            },
+            {
+              "name": {
+                "value": "Abruzzo"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bresciasette"
+              }
+            },
+            {
+              "name": {
+                "value": "FF Radio Live",
+                "synonyms": [
+                  "f. f. Radio Live"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Jamboree Blues Country"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mozart Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kiss Kiss History Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mela"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Milano"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Easy Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "Jungle Planet Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gelosa"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio X"
+              }
+            },
+            {
+              "name": {
+                "value": "RADIO DANCE anni",
+                "synonyms": [
+                  "r. a. d. i. o. d. a. n. c. e. anni"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Deejay One Two One Two"
+              }
+            },
+            {
+              "name": {
+                "value": "Disco Inferno Channel"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Furgoncino"
+              }
+            },
+            {
+              "name": {
+                "value": "RTL news",
+                "synonyms": [
+                  "r. t. l. news"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mater"
+              }
+            },
+            {
+              "name": {
+                "value": "Free Radio Conselve"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Megamix"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nostalgia Piemonte"
+              }
+            },
+            {
+              "name": {
+                "value": "Lolli Radio Oldies"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bandito"
+              }
+            },
+            {
+              "name": {
+                "value": "Lady Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "RCS Napoli",
+                "synonyms": [
+                  "r. c. s. Napoli"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Elettrica"
+              }
+            },
+            {
+              "name": {
+                "value": "lolliradio soft"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ciccio Riccio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio News"
+              }
+            },
+            {
+              "name": {
+                "value": "RTL Best",
+                "synonyms": [
+                  "r. t. l. Best"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RDF",
+                "synonyms": [
+                  "r. d. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Globo Vintage"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Musica Italiana"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Stereocittà"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sorrriso"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Padova"
+              }
+            },
+            {
+              "name": {
+                "value": "LatteMiele Marche Abruzzo"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Balla Balla"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nostalgia Liguria"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Friuli Venezia Giulia"
+              }
+            },
+            {
+              "name": {
+                "value": "Lovefm"
+              }
+            },
+            {
+              "name": {
+                "value": "Non Stop"
+              }
+            },
+            {
+              "name": {
+                "value": "United Music Cinema"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sunshine"
+              }
+            },
+            {
+              "name": {
+                "value": "Ram Power"
+              }
+            },
+            {
+              "name": {
+                "value": "La Banda di"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Romeo Juliet"
+              }
+            },
+            {
+              "name": {
+                "value": "RDS Next",
+                "synonyms": [
+                  "r. d. s. Next"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RSD Radio Studio Delta",
+                "synonyms": [
+                  "r. s. d. Radio Studio Delta"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Italian Dance Network"
+              }
+            },
+            {
+              "name": {
+                "value": "GRS Gruppo Radio Sperone",
+                "synonyms": [
+                  "g. r. s. Gruppo Radio Sperone"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Il Regno della Tigrotta Radio Web"
+              }
+            },
+            {
+              "name": {
+                "value": "Cuggi Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "MUSIC STAR Roger Waters Pink Floyd",
+                "synonyms": [
+                  "m. u. s. i. c. s. t. a. r. Roger Waters Pink Floyd"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Radio Calcio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dance Music"
+              }
+            },
+            {
+              "name": {
+                "value": "Subasio Collection"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Amore i Migliori Anni"
+              }
+            },
+            {
+              "name": {
+                "value": "RTR Canzoni e parole fuori dal coro",
+                "synonyms": [
+                  "r. t. r. Canzoni e parole fuori dal coro"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Latina"
+              }
+            },
+            {
+              "name": {
+                "value": "GEDI Radio Capital",
+                "synonyms": [
+                  "g. e. d. i. Radio Capital"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Forever POP",
+                "synonyms": [
+                  "Forever p. o. p."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Number One"
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss kiss italia"
+              }
+            },
+            {
+              "name": {
+                "value": "FreeTime Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Puglia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Capital Soft"
+              }
+            },
+            {
+              "name": {
+                "value": "RSC Radio Studio Centrale",
+                "synonyms": [
+                  "r. s. c. Radio Studio Centrale"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Remix Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Valle Camonica"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Play Emotions"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio NextHit"
+              }
+            },
+            {
+              "name": {
+                "value": "RTR Canale Pooh",
+                "synonyms": [
+                  "r. t. r. Canale Pooh"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ROMANTICA RADIO",
+                "synonyms": [
+                  "ROMANTICA r. a. d. i. o."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio WoW"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Holiday"
+              }
+            },
+            {
+              "name": {
+                "value": "Funky Corner Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "ART of Music Web Radio",
+                "synonyms": [
+                  "a. r. t. of Music Web Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "TMW Radio",
+                "synonyms": [
+                  "t. m. w. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "DeeGay Club"
+              }
+            },
+            {
+              "name": {
+                "value": "Milano XR",
+                "synonyms": [
+                  "Milano x. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Capital Classic Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio JukeBox"
+              }
+            },
+            {
+              "name": {
+                "value": "Electrolounge"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dolce Musica"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gioconda"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Centrale Montorio al Vomano"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Antenna Petrignano"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bussola"
+              }
+            },
+            {
+              "name": {
+                "value": "Il Camillofono"
+              }
+            },
+            {
+              "name": {
+                "value": "United Music Progressive House"
+              }
+            },
+            {
+              "name": {
+                "value": "Rai Radio Kids"
+              }
+            },
+            {
+              "name": {
+                "value": "Gamma Radio Golden Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Italia",
+                "synonyms": [
+                  "f. m. Italia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Easy Network"
+              }
+            },
+            {
+              "name": {
+                "value": "Vibra FM",
+                "synonyms": [
+                  "Vibra f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Classica"
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss Kiss History Lounge"
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss Kiss Soft"
+              }
+            },
+            {
+              "name": {
+                "value": "Rigiriamo Web Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mediterranea"
+              }
+            },
+            {
+              "name": {
+                "value": "Milano Lounge"
+              }
+            },
+            {
+              "name": {
+                "value": "United Music Chillout"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Contact Italy Funky Soul Disco"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Classic Siracusa",
+                "synonyms": [
+                  "f. m. Classic Siracusa"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio NBC Rete Regione",
+                "synonyms": [
+                  "Radio n. b. c. Rete Regione"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AFN Naples",
+                "synonyms": [
+                  "a. f. n. Naples"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Delfino"
+              }
+            },
+            {
+              "name": {
+                "value": "Canale Italia"
+              }
+            },
+            {
+              "name": {
+                "value": "Antenna Network"
+              }
+            },
+            {
+              "name": {
+                "value": "Riviera Lounge Radio"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

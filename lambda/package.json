@@ -1,0 +1,13 @@
+{
+  "name": "radioko-alexa",
+  "version": "1.0.0",
+  "description": "radioko for Alexa: live radio stations from radioko.com's directory, played with the AudioPlayer interface",
+  "main": "index.js",
+  "type": "commonjs",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {}
+}

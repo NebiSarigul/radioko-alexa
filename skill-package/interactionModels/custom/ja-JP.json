@@ -1,0 +1,509 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "ラジオコ",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "{query}をかけて",
+            "{query}を再生して",
+            "{query}を流して",
+            "{query}をつけて",
+            "{query}が聴きたい",
+            "{query}が聞きたい",
+            "{query}を聴かせて",
+            "{query}を聞かせて",
+            "{query}にして",
+            "{query}に変えて",
+            "{query}を探して",
+            "{query}をお願い",
+            "ラジオをかけて",
+            "何かかけて",
+            "ラジオを再生して",
+            "ラジオをつけて"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "今何がかかってる",
+            "これはどの局",
+            "何の局",
+            "今何を聴いてる"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "NHK World Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Shonan Beach FM"
+              }
+            },
+            {
+              "name": {
+                "value": "NHKワールド ラジオ日本"
+              }
+            },
+            {
+              "name": {
+                "value": "FM世田谷"
+              }
+            },
+            {
+              "name": {
+                "value": "Gotanno FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Retro Ko Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz Sakura"
+              }
+            },
+            {
+              "name": {
+                "value": "J Club Club Bandstand"
+              }
+            },
+            {
+              "name": {
+                "value": "BOX Japan City Pop 日本のシティポップ"
+              }
+            },
+            {
+              "name": {
+                "value": "Gensokyo Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "J Pop Christmas"
+              }
+            },
+            {
+              "name": {
+                "value": "Anime Para Ti"
+              }
+            },
+            {
+              "name": {
+                "value": "大富ラジオ"
+              }
+            },
+            {
+              "name": {
+                "value": "HITS"
+              }
+            },
+            {
+              "name": {
+                "value": "stereo anime"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Kahoku"
+              }
+            },
+            {
+              "name": {
+                "value": "J Pop Sakura"
+              }
+            },
+            {
+              "name": {
+                "value": "asia DREAM radio Japan Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "AshiyaRadioアシヤ ラヂヲ"
+              }
+            },
+            {
+              "name": {
+                "value": "Replay NEWS 日本語"
+              }
+            },
+            {
+              "name": {
+                "value": "City Poppers"
+              }
+            },
+            {
+              "name": {
+                "value": "Retro PC GAME MUSIC Streaming Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "J Pop Powerplay Kawaii"
+              }
+            },
+            {
+              "name": {
+                "value": "Miku Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Kawaii Anime Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Beethoven Piano Sonatas"
+              }
+            },
+            {
+              "name": {
+                "value": "Chiafuru"
+              }
+            },
+            {
+              "name": {
+                "value": "Radi fm 中文古典音乐"
+              }
+            },
+            {
+              "name": {
+                "value": "Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "City Pop One"
+              }
+            },
+            {
+              "name": {
+                "value": "Ottava"
+              }
+            },
+            {
+              "name": {
+                "value": "Súper Tokio Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Real Love Music Radio Future Funk"
+              }
+            },
+            {
+              "name": {
+                "value": "Otaku Music Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "RadiCro"
+              }
+            },
+            {
+              "name": {
+                "value": "J Club Powerplay HipHop"
+              }
+            },
+            {
+              "name": {
+                "value": "AFN GO Tokyo"
+              }
+            },
+            {
+              "name": {
+                "value": "J Rock Powerplay"
+              }
+            },
+            {
+              "name": {
+                "value": "J POP Powerplay"
+              }
+            },
+            {
+              "name": {
+                "value": "Vocaloid Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Listen moe J Pop"
+              }
+            },
+            {
+              "name": {
+                "value": "All Classical Piano"
+              }
+            },
+            {
+              "name": {
+                "value": "WVVV"
+              }
+            },
+            {
+              "name": {
+                "value": "Opening Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Kamakura FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Big B Radio JPOP"
+              }
+            },
+            {
+              "name": {
+                "value": "Justplay"
+              }
+            },
+            {
+              "name": {
+                "value": "MILCpod"
+              }
+            },
+            {
+              "name": {
+                "value": "All Classical New Releases"
+              }
+            },
+            {
+              "name": {
+                "value": "AISA Radio ALPS"
+              }
+            },
+            {
+              "name": {
+                "value": "Radi fm クラシック Nippon"
+              }
+            },
+            {
+              "name": {
+                "value": "otohama Coastal Soundscape from The University of Tokyo"
+              }
+            },
+            {
+              "name": {
+                "value": "R a dio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radi fm Classical Global"
+              }
+            },
+            {
+              "name": {
+                "value": "Nightwave Plaza"
+              }
+            },
+            {
+              "name": {
+                "value": "Animenfo"
+              }
+            },
+            {
+              "name": {
+                "value": "Listen Moe JPop Vorbis"
+              }
+            },
+            {
+              "name": {
+                "value": "yamanakako from Fuji Iyashinomori Woodland Study Center"
+              }
+            },
+            {
+              "name": {
+                "value": "JPopsuki Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Rainwave All"
+              }
+            },
+            {
+              "name": {
+                "value": "XWave Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "An Opera Celebration"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Shiga"
+              }
+            },
+            {
+              "name": {
+                "value": "Radi fm Clásica Global"
+              }
+            },
+            {
+              "name": {
+                "value": "tilderadio"
+              }
+            },
+            {
+              "name": {
+                "value": "Shmupradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radi fm Klassik DACH"
+              }
+            },
+            {
+              "name": {
+                "value": "WREP"
+              }
+            },
+            {
+              "name": {
+                "value": "A Radio for ACG others"
+              }
+            },
+            {
+              "name": {
+                "value": "NHK FM"
+              }
+            },
+            {
+              "name": {
+                "value": "NHK AM"
+              }
+            },
+            {
+              "name": {
+                "value": "Sound UP Station NFRS"
+              }
+            },
+            {
+              "name": {
+                "value": "Fred Film Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Moon Mission Recordings"
+              }
+            },
+            {
+              "name": {
+                "value": "Nonstop Casiopea"
+              }
+            },
+            {
+              "name": {
+                "value": "Free FM Tokyo"
+              }
+            },
+            {
+              "name": {
+                "value": "Only Hits Japan"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

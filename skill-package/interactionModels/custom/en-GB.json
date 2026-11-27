@@ -1,0 +1,1898 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "radioko",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "play {query}",
+            "play the station {query}",
+            "play the radio station {query}",
+            "play radio station {query}",
+            "play me {query}",
+            "please play {query}",
+            "can you play {query}",
+            "listen to {query}",
+            "i want to listen to {query}",
+            "i'd like to listen to {query}",
+            "let me listen to {query}",
+            "i want to hear {query}",
+            "put on {query}",
+            "turn on {query}",
+            "tune in to {query}",
+            "tune to {query}",
+            "switch to {query}",
+            "change to {query}",
+            "find {query}",
+            "search for {query}",
+            "start {query}",
+            "play",
+            "play something",
+            "play the radio",
+            "play some radio",
+            "play a station",
+            "play a radio station"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}",
+            "{station} please"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "what's playing",
+            "what is playing",
+            "what station is this",
+            "which station is this",
+            "what am i listening to",
+            "what station is playing"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "Heart"
+              }
+            },
+            {
+              "name": {
+                "value": "LBC UK",
+                "synonyms": [
+                  "l. b. c. u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio",
+                "synonyms": [
+                  "b. b. c. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Music",
+                "synonyms": [
+                  "b. b. c. Radio Music"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Classic FM UK",
+                "synonyms": [
+                  "Classic f. m. u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Caroline"
+              }
+            },
+            {
+              "name": {
+                "value": "Capital FM London",
+                "synonyms": [
+                  "Capital f. m. London"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Chill"
+              }
+            },
+            {
+              "name": {
+                "value": "talkSPORT"
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Dance"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio X"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Live",
+                "synonyms": [
+                  "b. b. c. Radio Live"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Greatest Hits Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Extra",
+                "synonyms": [
+                  "b. b. c. Radio Extra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart LOndon"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart UK",
+                "synonyms": [
+                  "Heart u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rinse UK",
+                "synonyms": [
+                  "Rinse u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Times Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Capital XTRA",
+                "synonyms": [
+                  "Capital x. t. r. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio London",
+                "synonyms": [
+                  "b. b. c. Radio London"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Asian Network",
+                "synonyms": [
+                  "b. b. c. Asian Network"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Essex"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio X Manchester"
+              }
+            },
+            {
+              "name": {
+                "value": "TruckersFM"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Dance",
+                "synonyms": [
+                  "b. b. c. Radio Dance"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "kmfm"
+              }
+            },
+            {
+              "name": {
+                "value": "Fun Kids"
+              }
+            },
+            {
+              "name": {
+                "value": "Capital Xtra Reloaded"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Cymru",
+                "synonyms": [
+                  "b. b. c. Radio Cymru"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Original"
+              }
+            },
+            {
+              "name": {
+                "value": "Resonance"
+              }
+            },
+            {
+              "name": {
+                "value": "Premier Christian Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Hits Radio UK",
+                "synonyms": [
+                  "Hits Radio u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Wester Ross"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio nan Gàidheal",
+                "synonyms": [
+                  "b. b. c. Radio nan Gàidheal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hot Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Bristol"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Nottingham",
+                "synonyms": [
+                  "b. b. c. Radio Nottingham"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Devon",
+                "synonyms": [
+                  "b. b. c. Radio Devon"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Celtic Music Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Beyond Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Clyde"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Berkshire",
+                "synonyms": [
+                  "b. b. c. Radio Berkshire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Capital FM Manchester",
+                "synonyms": [
+                  "Capital f. m. Manchester"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart South Wales"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Bristol",
+                "synonyms": [
+                  "b. b. c. Radio Bristol"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Sub fm"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Manchester",
+                "synonyms": [
+                  "b. b. c. Radio Manchester"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Newcastle",
+                "synonyms": [
+                  "b. b. c. Radio Newcastle"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Insanity Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "WCR FM",
+                "synonyms": [
+                  "w. c. r. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Whatever Westcountry"
+              }
+            },
+            {
+              "name": {
+                "value": "Black Cat Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Q Radio Belfast"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Sussex"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Yorkshire"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Leeds",
+                "synonyms": [
+                  "b. b. c. Radio Leeds"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Solent",
+                "synonyms": [
+                  "b. b. c. Radio Solent"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart North Wales"
+              }
+            },
+            {
+              "name": {
+                "value": "Sunshine Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Black Country Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Spark FM",
+                "synonyms": [
+                  "Spark f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Capital North Wales North Wales Coast"
+              }
+            },
+            {
+              "name": {
+                "value": "Lyca Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Angel Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Fantasy Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Capital Liverpool"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Foyle",
+                "synonyms": [
+                  "b. b. c. Radio Foyle"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Spectrum Radio International AM",
+                "synonyms": [
+                  "Spectrum Radio International a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Peterborough"
+              }
+            },
+            {
+              "name": {
+                "value": "Erewash Sound"
+              }
+            },
+            {
+              "name": {
+                "value": "Flex FM",
+                "synonyms": [
+                  "Flex f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ALL FM",
+                "synonyms": [
+                  "a. l. l. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Saint FM",
+                "synonyms": [
+                  "Saint f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Merseyside",
+                "synonyms": [
+                  "b. b. c. Radio Merseyside"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Polish Radio London"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Cardiff"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Cumbria",
+                "synonyms": [
+                  "b. b. c. Radio Cumbria"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Kent",
+                "synonyms": [
+                  "b. b. c. Radio Kent"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Point Blank FM",
+                "synonyms": [
+                  "Point Blank f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Torbay"
+              }
+            },
+            {
+              "name": {
+                "value": "Cam FM",
+                "synonyms": [
+                  "Cam f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Islands FM",
+                "synonyms": [
+                  "Islands f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bolton FM",
+                "synonyms": [
+                  "Bolton f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bradford Asian Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Cambridge"
+              }
+            },
+            {
+              "name": {
+                "value": "Cross Rhythms City Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Black Diamond FM",
+                "synonyms": [
+                  "Black Diamond f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Riverside Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Amazing Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Dorset"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart South West"
+              }
+            },
+            {
+              "name": {
+                "value": "MKFM",
+                "synonyms": [
+                  "m. k. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Tees",
+                "synonyms": [
+                  "b. b. c. Radio Tees"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "broradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Mix"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Derby",
+                "synonyms": [
+                  "b. b. c. Radio Derby"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Monocle Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Soar Sound"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Newquay"
+              }
+            },
+            {
+              "name": {
+                "value": "Fosse"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Leicester",
+                "synonyms": [
+                  "b. b. c. Radio Leicester"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Redhill"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Jersey",
+                "synonyms": [
+                  "b. b. c. Radio Jersey"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth West Midlands"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bronglais"
+              }
+            },
+            {
+              "name": {
+                "value": "The Cat"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Seerah"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Scarborough"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Gloucestershire",
+                "synonyms": [
+                  "b. b. c. Radio Gloucestershire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Harrogate Hospital Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Tyneside"
+              }
+            },
+            {
+              "name": {
+                "value": "Caithness FM",
+                "synonyms": [
+                  "Caithness f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bishop FM",
+                "synonyms": [
+                  "Bishop f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Gaydio"
+              }
+            },
+            {
+              "name": {
+                "value": "Capital FM South Coast",
+                "synonyms": [
+                  "Capital f. m. South Coast"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Sunrise Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Home Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Wiltshire"
+              }
+            },
+            {
+              "name": {
+                "value": "Awaz FM",
+                "synonyms": [
+                  "Awaz f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "University Radio York"
+              }
+            },
+            {
+              "name": {
+                "value": "maritime radio"
+              }
+            },
+            {
+              "name": {
+                "value": "B Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gibraltar Plus"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Three Counties Radio",
+                "synonyms": [
+                  "b. b. c. Three Counties Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cambridge Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Sheppey FM",
+                "synonyms": [
+                  "Sheppey f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Gloucestershire"
+              }
+            },
+            {
+              "name": {
+                "value": "Inverness Hospital Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio West Middlesex"
+              }
+            },
+            {
+              "name": {
+                "value": "Winchester Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Crystal FM",
+                "synonyms": [
+                  "Crystal f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rhubarb Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Cornwall",
+                "synonyms": [
+                  "b. b. c. Radio Cornwall"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Essex",
+                "synonyms": [
+                  "b. b. c. Essex"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lionheart Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Bailrigg FM",
+                "synonyms": [
+                  "Bailrigg f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "More Radio Eastbourne"
+              }
+            },
+            {
+              "name": {
+                "value": "Coast and County Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Westside Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Norfolk",
+                "synonyms": [
+                  "b. b. c. Radio Norfolk"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Stoke Mandeville Hospital Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Alfred"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Humberside",
+                "synonyms": [
+                  "b. b. c. Radio Humberside"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BRFM",
+                "synonyms": [
+                  "b. r. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Silk"
+              }
+            },
+            {
+              "name": {
+                "value": "Torbay Hospital Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "West Kent Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Cannock Chase Radio FM",
+                "synonyms": [
+                  "Cannock Chase Radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Somervalley fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Drystone Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Leyland"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Northampton",
+                "synonyms": [
+                  "b. b. c. Radio Northampton"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Orkney",
+                "synonyms": [
+                  "b. b. c. Radio Orkney"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Gulshan Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio North Angus"
+              }
+            },
+            {
+              "name": {
+                "value": "Outreach Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hartlepool"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Cambridgeshire",
+                "synonyms": [
+                  "b. b. c. Radio Cambridgeshire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Pride FM",
+                "synonyms": [
+                  "Pride f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Wimborne"
+              }
+            },
+            {
+              "name": {
+                "value": "Hive FM",
+                "synonyms": [
+                  "Hive f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Argyll FM",
+                "synonyms": [
+                  "Argyll f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Switch Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Vanny Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Red Kite Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Capital Yorkshire"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Oxford",
+                "synonyms": [
+                  "b. b. c. Radio Oxford"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Redroad FM",
+                "synonyms": [
+                  "Redroad f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "London Greek Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Jackie"
+              }
+            },
+            {
+              "name": {
+                "value": "Unity FM",
+                "synonyms": [
+                  "Unity f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Wiveliscombe"
+              }
+            },
+            {
+              "name": {
+                "value": "Drive"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Faza"
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Bath"
+              }
+            },
+            {
+              "name": {
+                "value": "Sheffield Live"
+              }
+            },
+            {
+              "name": {
+                "value": "Salaam Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Hope FM",
+                "synonyms": [
+                  "Hope f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Amber Sound FM",
+                "synonyms": [
+                  "Amber Sound f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "EHFM",
+                "synonyms": [
+                  "e. h. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Select Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Express FM Radio",
+                "synonyms": [
+                  "Express f. m. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Raidió Fáilte"
+              }
+            },
+            {
+              "name": {
+                "value": "Source FM",
+                "synonyms": [
+                  "Source f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BFBS UK",
+                "synonyms": [
+                  "b. f. b. s. u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Xpression FM",
+                "synonyms": [
+                  "Xpression f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alive Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Sabras Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Voice of Islam Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Forest FM",
+                "synonyms": [
+                  "Forest f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Phoenix FM",
+                "synonyms": [
+                  "Phoenix f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Thornbury Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Kennet Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Fuse FM FM Ballymoney",
+                "synonyms": [
+                  "Fuse f. m. f. m. Ballymoney"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Soundart Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Park Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Vibe"
+              }
+            },
+            {
+              "name": {
+                "value": "Hospital Radio Plymouth"
+              }
+            },
+            {
+              "name": {
+                "value": "Dales Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Great Driffield Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "SHMU FM",
+                "synonyms": [
+                  "s. h. m. u. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vixen"
+              }
+            },
+            {
+              "name": {
+                "value": "Mighty Radio Southport"
+              }
+            },
+            {
+              "name": {
+                "value": "Seahaven FM",
+                "synonyms": [
+                  "Seahaven f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mearns FM",
+                "synonyms": [
+                  "Mearns f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BFBS Aldershot",
+                "synonyms": [
+                  "b. f. b. s. Aldershot"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Guernsey",
+                "synonyms": [
+                  "b. b. c. Radio Guernsey"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CrossRhythms Plymouth"
+              }
+            },
+            {
+              "name": {
+                "value": "Sine FM",
+                "synonyms": [
+                  "Sine f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Panj"
+              }
+            },
+            {
+              "name": {
+                "value": "CHBN Radio",
+                "synonyms": [
+                  "c. h. b. n. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Chelmsford Community Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Mid Downs Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Cabin FM",
+                "synonyms": [
+                  "Cabin f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Seahaven FM Eastbourne",
+                "synonyms": [
+                  "Seahaven f. m. Eastbourne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Phonic FM",
+                "synonyms": [
+                  "Phonic f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cumbernauld fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Dean Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Lancashire",
+                "synonyms": [
+                  "b. b. c. Radio Lancashire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mount Vernon"
+              }
+            },
+            {
+              "name": {
+                "value": "Jorvik Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Chiltern Voice FM",
+                "synonyms": [
+                  "Chiltern Voice f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Juice Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Mansfield"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Plus"
+              }
+            },
+            {
+              "name": {
+                "value": "Horizon Radio Milton Keynes"
+              }
+            },
+            {
+              "name": {
+                "value": "Meridian FM",
+                "synonyms": [
+                  "Meridian f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Salford City Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "TMCR FM",
+                "synonyms": [
+                  "t. m. c. r. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vectis Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Ashdown Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "GTFM",
+                "synonyms": [
+                  "g. t. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Tempo FM",
+                "synonyms": [
+                  "Tempo f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Zack FM",
+                "synonyms": [
+                  "Zack f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Moorlands Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Zetland FM",
+                "synonyms": [
+                  "Zetland f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "EAVA FM",
+                "synonyms": [
+                  "e. a. v. a. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Biggles FM",
+                "synonyms": [
+                  "Biggles f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cross Counties Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Outreach Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Quality Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio West Fife"
+              }
+            },
+            {
+              "name": {
+                "value": "KeeP"
+              }
+            },
+            {
+              "name": {
+                "value": "Penistone FM",
+                "synonyms": [
+                  "Penistone f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Endeavour FM",
+                "synonyms": [
+                  "Endeavour f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Anker Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Radio Lincolnshire",
+                "synonyms": [
+                  "b. b. c. Radio Lincolnshire"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Netil Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Magna Mix"
+              }
+            },
+            {
+              "name": {
+                "value": "Magna Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Bedford Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "KCR FM Keith Community Radio",
+                "synonyms": [
+                  "k. c. r. f. m. Keith Community Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC World Service",
+                "synonyms": [
+                  "b. b. c. World Service"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Capital The UK's No Hit Music Station"
+              }
+            },
+            {
+              "name": {
+                "value": "Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "KISSTORY Non Stop Old Skool Anthems"
+              }
+            },
+            {
+              "name": {
+                "value": "NTS Radio",
+                "synonyms": [
+                  "n. t. s. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KISS The Best Vibes Energy",
+                "synonyms": [
+                  "k. i. s. s. The Best Vibes Energy"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Magic Radio UK",
+                "synonyms": [
+                  "Magic Radio u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "House Nation UK",
+                "synonyms": [
+                  "House Nation u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC Live News",
+                "synonyms": [
+                  "b. b. c. Live News"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Heart Xmas"
+              }
+            },
+            {
+              "name": {
+                "value": "PLANET ROCK Where Rock Lives",
+                "synonyms": [
+                  "PLANET r. o. c. k. Where Rock Lives"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "LBC News",
+                "synonyms": [
+                  "l. b. c. News"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Chillout Ibiza FM",
+                "synonyms": [
+                  "Chillout Ibiza f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz London radio"
+              }
+            },
+            {
+              "name": {
+                "value": "TMM",
+                "synonyms": [
+                  "t. m. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Techno FM Channel",
+                "synonyms": [
+                  "Techno f. m. Channel"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "UK Bass Radio",
+                "synonyms": [
+                  "u. k. Bass Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Absolute Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Christmas"
+              }
+            },
+            {
+              "name": {
+                "value": "Different Drumz Drum Bass Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Classic FM Calm",
+                "synonyms": [
+                  "Classic f. m. Calm"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BBC RADIO ANTHEMS",
+                "synonyms": [
+                  "b. b. c. r. a. d. i. o. ANTHEMS"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Classic FM Movies",
+                "synonyms": [
+                  "Classic f. m. Movies"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "JFSR Jazz Funk Soul Radio",
+                "synonyms": [
+                  "j. f. s. r. Jazz Funk Soul Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Intamixx Radio UK",
+                "synonyms": [
+                  "Intamixx Radio u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BritCom British Comedy Radio"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

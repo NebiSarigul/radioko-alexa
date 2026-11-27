@@ -1,0 +1,1802 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "radioko",
+      "intents": [
+        {
+          "name": "PlayStationIntent",
+          "slots": [
+            {
+              "name": "query",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "{query} चलाओ",
+            "{query} चला दो",
+            "{query} बजाओ",
+            "{query} लगाओ",
+            "{query} लगा दो",
+            "{query} सुनाओ",
+            "{query} प्ले करो",
+            "{query} play करो",
+            "play {query}",
+            "मुझे {query} सुनना है",
+            "{query} सुनना है",
+            "रेडियो चलाओ",
+            "कुछ चलाओ",
+            "कोई स्टेशन चलाओ",
+            "रेडियो लगाओ"
+          ]
+        },
+        {
+          "name": "StationNameIntent",
+          "slots": [
+            {
+              "name": "station",
+              "type": "RADIOKO_STATION"
+            }
+          ],
+          "samples": [
+            "{station}"
+          ]
+        },
+        {
+          "name": "NowPlayingIntent",
+          "samples": [
+            "क्या चल रहा है",
+            "यह कौन सा स्टेशन है",
+            "मैं क्या सुन रहा हूँ"
+          ]
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.LoopOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.RepeatIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOffIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ShuffleOnIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StartOverIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "RADIOKO_STATION",
+          "values": [
+            {
+              "name": {
+                "value": "Radio City chennai"
+              }
+            },
+            {
+              "name": {
+                "value": "Hello FM Chennai",
+                "synonyms": [
+                  "Hello f. m. Chennai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood Gaane Purane"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mirchi Hindi"
+              }
+            },
+            {
+              "name": {
+                "value": "Vivid Bharti"
+              }
+            },
+            {
+              "name": {
+                "value": "RADIO BOLLYWOOD",
+                "synonyms": [
+                  "r. a. d. i. o. BOLLYWOOD"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hindi Gold Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "My Radio DJ",
+                "synonyms": [
+                  "My Radio d. j."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Diverse FM",
+                "synonyms": [
+                  "Diverse f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hitsofbollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "BIG FM",
+                "synonyms": [
+                  "b. i. g. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hindi Retro"
+              }
+            },
+            {
+              "name": {
+                "value": "Fnf Fm Hindi"
+              }
+            },
+            {
+              "name": {
+                "value": "kishorekumarradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "Goldy Evergreen"
+              }
+            },
+            {
+              "name": {
+                "value": "Nostalgic Bollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "Hits Of Lata Mangeshkar"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Retro Bollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bolly fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hungama Bollywood Dil Se"
+              }
+            },
+            {
+              "name": {
+                "value": "Mirchi Love"
+              }
+            },
+            {
+              "name": {
+                "value": "New Hits Of Bollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "Bombay Beats Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "MY CLUB Remix",
+                "synonyms": [
+                  "m. y. c. l. u. b. Remix"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rafi hit songs"
+              }
+            },
+            {
+              "name": {
+                "value": "Kumar Sanu Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Free FM Top India",
+                "synonyms": [
+                  "Free f. m. Top India"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Hotstar"
+              }
+            },
+            {
+              "name": {
+                "value": "Madhur Sangeet Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Aaj Tak News Radio Live"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood classic songs"
+              }
+            },
+            {
+              "name": {
+                "value": "bollywooddance"
+              }
+            },
+            {
+              "name": {
+                "value": "KJ Yesudas Malayalam radio",
+                "synonyms": [
+                  "k. j. Yesudas Malayalam radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mirchi masti"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Udaan"
+              }
+            },
+            {
+              "name": {
+                "value": "Goldy Mukesh"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gaana"
+              }
+            },
+            {
+              "name": {
+                "value": "airtelugu"
+              }
+            },
+            {
+              "name": {
+                "value": "Kalai Fm TAMIL",
+                "synonyms": [
+                  "Kalai Fm t. a. m. i. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mohammed Rafi"
+              }
+            },
+            {
+              "name": {
+                "value": "tamil melodies"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood SAD Songs",
+                "synonyms": [
+                  "Bollywood s. a. d. Songs"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KS Chitra",
+                "synonyms": [
+                  "k. s. Chitra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "shreyaghosal"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio asikakana"
+              }
+            },
+            {
+              "name": {
+                "value": "BEST of AR Rahman Tamil Songs",
+                "synonyms": [
+                  "b. e. s. t. of a. r. Rahman Tamil Songs"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mirchi USA",
+                "synonyms": [
+                  "Radio Mirchi u. s. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mirchi Lucknow"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Maharani"
+              }
+            },
+            {
+              "name": {
+                "value": "Mohabbat Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Hits Of Kishor Kumar"
+              }
+            },
+            {
+              "name": {
+                "value": "Desi Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Mohammed Aziz Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "SVBC TTD Radio",
+                "synonyms": [
+                  "s. v. b. c. t. t. d. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Classic Radio Bhakti Sangeet"
+              }
+            },
+            {
+              "name": {
+                "value": "sun tamil radio"
+              }
+            },
+            {
+              "name": {
+                "value": "airmalayalam"
+              }
+            },
+            {
+              "name": {
+                "value": "Tune India Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Tamil Panpalai Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Fever FM",
+                "synonyms": [
+                  "Fever f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Raagam AIR",
+                "synonyms": [
+                  "Raagam a. i. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Digital Malayali"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sangam Krishna"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sangam Shri Ram"
+              }
+            },
+            {
+              "name": {
+                "value": "Vividh Bharati FM in Hyderabad",
+                "synonyms": [
+                  "Vividh Bharati f. m. in Hyderabad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Namkin"
+              }
+            },
+            {
+              "name": {
+                "value": "Chillwave Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood Alka yagnik"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sangam Ganesha"
+              }
+            },
+            {
+              "name": {
+                "value": "Bhojpuri Songs"
+              }
+            },
+            {
+              "name": {
+                "value": "Harman Beats"
+              }
+            },
+            {
+              "name": {
+                "value": "My Bengali"
+              }
+            },
+            {
+              "name": {
+                "value": "Vividh Bharati Bengaluru"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Kodai FM",
+                "synonyms": [
+                  "a. i. r. Kodai f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Goldy Cool"
+              }
+            },
+            {
+              "name": {
+                "value": "Mixify Bollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "Tamil Sun FM",
+                "synonyms": [
+                  "Tamil Sun f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "big fm tamil"
+              }
+            },
+            {
+              "name": {
+                "value": "M S Viswanathan FM",
+                "synonyms": [
+                  "M S Viswanathan f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MixiFy Evergreen Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "FM City",
+                "synonyms": [
+                  "f. m. City"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ananthapurifm"
+              }
+            },
+            {
+              "name": {
+                "value": "Shahimsha Online radio"
+              }
+            },
+            {
+              "name": {
+                "value": "evergreen tamil radio"
+              }
+            },
+            {
+              "name": {
+                "value": "latamangeshkarradio"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Kozhikode Real FM",
+                "synonyms": [
+                  "a. i. r. Kozhikode Real f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Harris Jayaraj FM",
+                "synonyms": [
+                  "Harris Jayaraj f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Replay NEWS हिन्दी",
+                "synonyms": [
+                  "Replay n. e. w. s. हिन्दी"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Maria India"
+              }
+            },
+            {
+              "name": {
+                "value": "Maayboli Marathi"
+              }
+            },
+            {
+              "name": {
+                "value": "radiobadal"
+              }
+            },
+            {
+              "name": {
+                "value": "tamil latest hits radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Anbu FM Malayalam",
+                "synonyms": [
+                  "Anbu f. m. Malayalam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sai Telugu"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Jagriti FM",
+                "synonyms": [
+                  "Radio Jagriti f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sangam Shiva"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rang"
+              }
+            },
+            {
+              "name": {
+                "value": "jamshedpur"
+              }
+            },
+            {
+              "name": {
+                "value": "Tamil Old Hits FM",
+                "synonyms": [
+                  "Tamil Old Hits f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lyca Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio SD FM",
+                "synonyms": [
+                  "Radio s. d. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Kolkata Geetanjali",
+                "synonyms": [
+                  "a. i. r. Kolkata Geetanjali"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sai Global Harmony Bhajan"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood Shahrukh khan"
+              }
+            },
+            {
+              "name": {
+                "value": "RedFlow"
+              }
+            },
+            {
+              "name": {
+                "value": "JN FM Tamil Classic",
+                "synonyms": [
+                  "j. n. f. m. Tamil Classic"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mukesh Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "friendstamilfm"
+              }
+            },
+            {
+              "name": {
+                "value": "tamilragam"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Kolhapur",
+                "synonyms": [
+                  "a. i. r. Kolhapur"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "lobos bollywood radio"
+              }
+            },
+            {
+              "name": {
+                "value": "RadioNev"
+              }
+            },
+            {
+              "name": {
+                "value": "Akashvani Hyderabad"
+              }
+            },
+            {
+              "name": {
+                "value": "Akashvani FM Rainbow Kolkata",
+                "synonyms": [
+                  "Akashvani f. m. Rainbow Kolkata"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Jazz"
+              }
+            },
+            {
+              "name": {
+                "value": "Sakkath Radio Kannada"
+              }
+            },
+            {
+              "name": {
+                "value": "indianlinkradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Manpasand"
+              }
+            },
+            {
+              "name": {
+                "value": "Fm Rainbow Hyderabad"
+              }
+            },
+            {
+              "name": {
+                "value": "bollywoodandbeyond"
+              }
+            },
+            {
+              "name": {
+                "value": "Suno Sharda"
+              }
+            },
+            {
+              "name": {
+                "value": "Akashvani Visakhapatnam"
+              }
+            },
+            {
+              "name": {
+                "value": "kannadahits"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR FM Gold Kolkata",
+                "synonyms": [
+                  "a. i. r. f. m. Gold Kolkata"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "vagai tamil fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Chennai live"
+              }
+            },
+            {
+              "name": {
+                "value": "aakashvani"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Choklate"
+              }
+            },
+            {
+              "name": {
+                "value": "ibctamil"
+              }
+            },
+            {
+              "name": {
+                "value": "aby tamil fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Free FM Rock Bombay",
+                "synonyms": [
+                  "Free f. m. Rock Bombay"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "mixify"
+              }
+            },
+            {
+              "name": {
+                "value": "Bol Punjabi Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Vanavilfm Radio Maestro"
+              }
+            },
+            {
+              "name": {
+                "value": "Shaiva Lahari"
+              }
+            },
+            {
+              "name": {
+                "value": "Aural Radio Kerala"
+              }
+            },
+            {
+              "name": {
+                "value": "ap FM",
+                "synonyms": [
+                  "ap f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bhakti Sagar durga maa"
+              }
+            },
+            {
+              "name": {
+                "value": "instrumental music radio"
+              }
+            },
+            {
+              "name": {
+                "value": "chitrahitsmalayalam"
+              }
+            },
+            {
+              "name": {
+                "value": "Bhagavad Gita Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "BritAsia Radio Punjabi"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Tuticorin",
+                "synonyms": [
+                  "a. i. r. Tuticorin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Akashvani Kodaikanal"
+              }
+            },
+            {
+              "name": {
+                "value": "Goldy Blast"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio AMR Kannada",
+                "synonyms": [
+                  "Radio a. m. r. Kannada"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bollywoodmuziq"
+              }
+            },
+            {
+              "name": {
+                "value": "Anbu FM Hindi",
+                "synonyms": [
+                  "Anbu f. m. Hindi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Easy Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Agra Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Spice FM",
+                "synonyms": [
+                  "Spice f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tamil hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Suno Tamil"
+              }
+            },
+            {
+              "name": {
+                "value": "TMS Radio",
+                "synonyms": [
+                  "t. m. s. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rimjhim"
+              }
+            },
+            {
+              "name": {
+                "value": "goldenvoiceradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Goldy Garba"
+              }
+            },
+            {
+              "name": {
+                "value": "TAMIL Radio",
+                "synonyms": [
+                  "t. a. m. i. l. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bhaktiworld Media Hanuman Ji"
+              }
+            },
+            {
+              "name": {
+                "value": "Sneh bhojpuri"
+              }
+            },
+            {
+              "name": {
+                "value": "tamil amuthu trichy radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Mixify Hindi Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Rangeela Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Gurbani Kirtan"
+              }
+            },
+            {
+              "name": {
+                "value": "tamil amuthu madurai radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Quarantine Kolkata"
+              }
+            },
+            {
+              "name": {
+                "value": "VB Telugu Hyderabad",
+                "synonyms": [
+                  "v. b. Telugu Hyderabad"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AIR FM Rainbow Delhi",
+                "synonyms": [
+                  "a. i. r. f. m. Rainbow Delhi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sanskrit Bharati"
+              }
+            },
+            {
+              "name": {
+                "value": "Aakashvani Kannur"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Paramankurichi Tamil"
+              }
+            },
+            {
+              "name": {
+                "value": "Bolly FM",
+                "synonyms": [
+                  "Bolly f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bhaktisudha"
+              }
+            },
+            {
+              "name": {
+                "value": "cityfmtamil"
+              }
+            },
+            {
+              "name": {
+                "value": "West Indian Vibes Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio wow bollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "radio jn"
+              }
+            },
+            {
+              "name": {
+                "value": "malayalambhakthiradio"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Puducherry FM",
+                "synonyms": [
+                  "a. i. r. Puducherry f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Suno FM",
+                "synonyms": [
+                  "Radio Suno f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Madhoshi"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sangwari"
+              }
+            },
+            {
+              "name": {
+                "value": "daBaba Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Asianet"
+              }
+            },
+            {
+              "name": {
+                "value": "pollachifm"
+              }
+            },
+            {
+              "name": {
+                "value": "chillaxfm"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood Workout"
+              }
+            },
+            {
+              "name": {
+                "value": "fmrainbowkannada"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Bangalore",
+                "synonyms": [
+                  "a. i. r. Bangalore"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "bollywood Sonu nigam"
+              }
+            },
+            {
+              "name": {
+                "value": "Namm radio Kannada"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Saptarang"
+              }
+            },
+            {
+              "name": {
+                "value": "sooriyanfm"
+              }
+            },
+            {
+              "name": {
+                "value": "RED FM Toronto FM",
+                "synonyms": [
+                  "r. e. d. f. m. Toronto f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "tamil amuthu bakthi radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Sangeet Samvaad"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kochi"
+              }
+            },
+            {
+              "name": {
+                "value": "Bhaktiworld Media Sai Baba"
+              }
+            },
+            {
+              "name": {
+                "value": "bollywoodmix"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Krishna"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Active FM",
+                "synonyms": [
+                  "Radio Active f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "VSVP Tech FM",
+                "synonyms": [
+                  "v. s. v. p. Tech f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "malayalammusic"
+              }
+            },
+            {
+              "name": {
+                "value": "friendstamilchatfm"
+              }
+            },
+            {
+              "name": {
+                "value": "HawaMahal Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Brisvaani Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "radiomadhuban"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Nagercoil",
+                "synonyms": [
+                  "a. i. r. Nagercoil"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Covai FM",
+                "synonyms": [
+                  "Covai f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mohanlal hits"
+              }
+            },
+            {
+              "name": {
+                "value": "tamilcomedyradio"
+              }
+            },
+            {
+              "name": {
+                "value": "sunriseradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Vijayfm"
+              }
+            },
+            {
+              "name": {
+                "value": "aaha radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Macfest FM Tiruvalla",
+                "synonyms": [
+                  "Radio Macfest f. m. Tiruvalla"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Live Gurbani Sri Darbar Sahib"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Afsana"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kesari FM",
+                "synonyms": [
+                  "Radio Kesari f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Girmit Kannada"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Azad"
+              }
+            },
+            {
+              "name": {
+                "value": "Bollywood Shaharukh KHAN",
+                "synonyms": [
+                  "Bollywood Shaharukh k. h. a. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Luminous Radio Hindi"
+              }
+            },
+            {
+              "name": {
+                "value": "tamil amuthu mellisai radio"
+              }
+            },
+            {
+              "name": {
+                "value": "radiokeralam"
+              }
+            },
+            {
+              "name": {
+                "value": "Shuddh Desi Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "indifun"
+              }
+            },
+            {
+              "name": {
+                "value": "Rocker Radio Geetmala"
+              }
+            },
+            {
+              "name": {
+                "value": "vasantha ragam fm"
+              }
+            },
+            {
+              "name": {
+                "value": "tamilrockyfm"
+              }
+            },
+            {
+              "name": {
+                "value": "bakthi malai radio"
+              }
+            },
+            {
+              "name": {
+                "value": "NP Radio",
+                "synonyms": [
+                  "n. p. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Punjabi Virsa"
+              }
+            },
+            {
+              "name": {
+                "value": "abeeradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Vrishti"
+              }
+            },
+            {
+              "name": {
+                "value": "Suryan FM Chennai",
+                "synonyms": [
+                  "Suryan f. m. Chennai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "DesiZone Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sai Gayathri Mantra"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Malayalam",
+                "synonyms": [
+                  "f. m. Malayalam"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Tamil Catholic Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bangla Net"
+              }
+            },
+            {
+              "name": {
+                "value": "g tamil fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Anbu FM Kannada",
+                "synonyms": [
+                  "Anbu f. m. Kannada"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "itamilmedia"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Madurai FM",
+                "synonyms": [
+                  "a. i. r. Madurai f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Risham Punjabi"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Olive"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Parbhani fm"
+              }
+            },
+            {
+              "name": {
+                "value": "aural oldies"
+              }
+            },
+            {
+              "name": {
+                "value": "desiworld"
+              }
+            },
+            {
+              "name": {
+                "value": "airtamil"
+              }
+            },
+            {
+              "name": {
+                "value": "tubetamilfm"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Naya Andaz"
+              }
+            },
+            {
+              "name": {
+                "value": "radiomattoli"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio AmchiKONKANI"
+              }
+            },
+            {
+              "name": {
+                "value": "tamil amuthu sivakasi radio"
+              }
+            },
+            {
+              "name": {
+                "value": "vadivelucomedyradio"
+              }
+            },
+            {
+              "name": {
+                "value": "Kalabhavan Mani Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "pranayamradio"
+              }
+            },
+            {
+              "name": {
+                "value": "vividh bharati chennai"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Shyamlatal"
+              }
+            },
+            {
+              "name": {
+                "value": "Tamil Murasam FM",
+                "synonyms": [
+                  "Tamil Murasam f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sai Shiva Panchakshari"
+              }
+            },
+            {
+              "name": {
+                "value": "Jap Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Ujala Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Hindvani FM",
+                "synonyms": [
+                  "Hindvani f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Olive Retro"
+              }
+            },
+            {
+              "name": {
+                "value": "retrobollywood"
+              }
+            },
+            {
+              "name": {
+                "value": "sangeetmalaradio"
+              }
+            },
+            {
+              "name": {
+                "value": "mellisai fm"
+              }
+            },
+            {
+              "name": {
+                "value": "radiodil"
+              }
+            },
+            {
+              "name": {
+                "value": "Panjab Radio UK",
+                "synonyms": [
+                  "Panjab Radio u. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jesus Radio Malayalam"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Malabar"
+              }
+            },
+            {
+              "name": {
+                "value": "Ahalia FM",
+                "synonyms": [
+                  "Ahalia f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Raja Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "AIR Coimbatore AM Khz",
+                "synonyms": [
+                  "a. i. r. Coimbatore a. m. Khz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Universal Health Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Akashvani Devikulam"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sangam Meditation"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bhojpuriya"
+              }
+            },
+            {
+              "name": {
+                "value": "auralmelodics"
+              }
+            },
+            {
+              "name": {
+                "value": "Taj FM",
+                "synonyms": [
+                  "Taj f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vanavilfm ARR Radio",
+                "synonyms": [
+                  "Vanavilfm a. r. r. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gyansthali FM",
+                "synonyms": [
+                  "Radio Gyansthali f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio DS mumbai",
+                "synonyms": [
+                  "Radio d. s. mumbai"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jaipur radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Chinar"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Khushbu"
+              }
+            },
+            {
+              "name": {
+                "value": "Heartbeat FM radio",
+                "synonyms": [
+                  "Heartbeat f. m. radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hari Rama's Happy Eternal Miv"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nagpur Live"
+              }
+            },
+            {
+              "name": {
+                "value": "Air Dharmapuri"
+              }
+            },
+            {
+              "name": {
+                "value": "Divyavani"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

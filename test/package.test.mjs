@@ -123,7 +123,9 @@ test('sample utterances: unique across intents, words only (numbers spelled out)
       }
     }
     // the play intent's carrier phrases are the language's own
-    assert.deepEqual(lm.intents.find((i) => i.name === 'PlayStationIntent').samples, [...MODEL[lang].play, ...MODEL[lang].bare]);
+    // (Japanese: tools/build.mjs puts a space on each side of a slot, as the console's build needs)
+    const unspaced = (x) => (lang === 'ja' ? x.replace(/\s*(\{[^}]*\})\s*/g, '$1') : x);
+    assert.deepEqual(lm.intents.find((i) => i.name === 'PlayStationIntent').samples.map(unspaced), [...MODEL[lang].play, ...MODEL[lang].bare].map(unspaced));
   }
 });
 
@@ -161,7 +163,9 @@ test('example phrases: three, the first opens the skill, each one-shot is a samp
       const m = oneShot.map((r) => r.exec(p)).find(Boolean);
       assert.ok(m, `${locale}: "${p}" is no one-shot form`);
       const said = norm(m[1]);
-      const hit = samples.find((s) => new RegExp(`^${norm(s).replace(/[.*+?^$()[\]\\|]/g, '\\$&').replace(/\\?\{[^}]*\\?\}/g, '.+')}$`, 'u').test(said));
+      // (Japanese: the spaces around a slot are the console's, not words a listener says)
+      const bare = (x) => (L.lang === 'ja' ? x.replace(/\s*(\{[^}]*\})\s*/g, '$1') : x);
+      const hit = samples.find((s) => new RegExp(`^${bare(norm(s)).replace(/[.*+?^$()[\]\\|]/g, '\\$&').replace(/\\?\{[^}]*\\?\}/g, '.+')}$`, 'u').test(said));
       assert.ok(hit, `${locale}: "${m[1]}" matches no sample utterance`);
     }
     for (const p of phrases) {

@@ -154,7 +154,16 @@ const main = async () => {
   const dir = path.join(PKG, 'interactionModels', 'custom');
   fs.mkdirSync(dir, {recursive: true});
   for (const locale of Object.keys(LOCALES)) {
-    fs.writeFileSync(path.join(dir, `${locale}.json`), `${JSON.stringify(interactionModel(locale, lists[LOCALES[locale].home]), null, 2)}\n`);
+    const model = interactionModel(locale, lists[LOCALES[locale].home]);
+    // (Japanese: a slot needs a space on each side, or the console's build fails with "Parsing error in sample")
+    if (locale === 'ja-JP') {
+      const space = (x) => x.replace(/\s*\{(\w+)\}\s*/g, ' {$1} ').replace(/\s+/g, ' ').trim();
+      for (const it of model.interactionModel.languageModel.intents) {
+        if (it.samples) it.samples = [...new Set(it.samples.map(space))];
+        for (const sl of it.slots || []) if (sl.samples) sl.samples = [...new Set(sl.samples.map(space))];
+      }
+    }
+    fs.writeFileSync(path.join(dir, `${locale}.json`), `${JSON.stringify(model, null, 2)}\n`);
   }
   for (const f of fs.readdirSync(dir)) if (!LOCALES[f.replace(/\.json$/, '')]) fs.unlinkSync(path.join(dir, f));
   // 4. the manifest

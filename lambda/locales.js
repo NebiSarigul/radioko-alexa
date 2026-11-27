@@ -22,7 +22,7 @@ const LOCALES = {
   'es-MX': {lang: 'es', cc: 'MX', home: 'mx', near: ['us', 'es', 'co', 'ar', 'cl', 'pe', 'gt'], ex: ['W Radio', 'Alfa'], genre: 'noticias'},
   'es-US': {lang: 'es', cc: 'US', home: 'us', near: ['mx', 'pr', 'es', 'co', 'do', 'sv'], ex: ['Exa FM', 'KEXP'], genre: 'jazz'},
   'it-IT': {lang: 'it', cc: 'IT', home: 'it', near: ['ch', 'sm', 'va', 'mt'], ex: ['Radio Deejay', 'Virgin Radio'], genre: 'jazz'},
-  'ja-JP': {lang: 'ja', cc: 'JP', home: 'jp', near: ['us', 'uk'], ex: ['FM世田谷', 'NHKワールド'], genre: 'ジャズ'},
+  'ja-JP': {lang: 'ja', cc: 'JP', home: 'jp', near: ['us', 'uk'], ex: ['FM世田谷', 'シティポップ'], genre: 'ジャズ'},
   'pt-BR': {lang: 'pt', cc: 'BR', home: 'br', near: ['pt', 'ao', 'mz', 'cv'], ex: ['Kiss FM', 'Rádio Gaúcha'], genre: 'rock'},
   'nl-NL': {lang: 'nl', cc: 'NL', home: 'nl', near: ['be', 'sr'], ex: ['Qmusic', 'Sky Radio'], genre: 'jazz'},
   'ar-SA': {lang: 'ar', cc: 'SA', home: 'sa', near: ['ae', 'kw', 'qa', 'bh', 'om', 'eg', 'jo', 'lb', 'ma', 'dz', 'tn', 'iq'], ex: ['MBC FM', 'إذاعة القرآن الكريم']},

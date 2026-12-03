@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "rádios do mundo",
+      "invocationName": "rádios mundiais",
       "intents": [
         {
           "name": "PlayStationIntent",

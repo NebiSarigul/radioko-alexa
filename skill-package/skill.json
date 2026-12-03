@@ -126,11 +126,11 @@
         "hi-IN": {
           "name": "radioko",
           "summary": "दुनिया भर के रेडियो स्टेशन लाइव: स्टेशन का नाम लीजिए, और radioko उसे चला देगा।",
-          "description": "radioko दुनिया भर के हज़ारों रेडियो स्टेशन Alexa पर लाइव लाता है। स्टेशन का नाम लीजिए, और radioko उस स्टेशन की लाइव स्ट्रीम चला देगा।\n\nऐसे कहिए:\n\"Alexa, दुनिया के रेडियो खोलो और Radio Mirchi चलाओ\"\n\"Alexa, दुनिया के रेडियो खोलो और Big FM चलाओ\"\n\"Alexa, दुनिया के रेडियो खोलो\"\n\nradioko पहले भारत के स्टेशन खोजता है, फिर दूसरे देशों के। स्टेशन चलते समय \"Alexa, अगला\" या \"Alexa, पिछला\" कहकर उसी देश के सबसे ज़्यादा सुने जाने वाले दूसरे स्टेशन पर जाइए, और \"Alexa, पॉज़\" या \"Alexa, बंद करो\" कहकर बंद कीजिए।\n\nकोई अकाउंट नहीं, कोई सब्सक्रिप्शन नहीं, कोई विज्ञापन नहीं। radioko आपके बारे में कुछ भी सेव नहीं करता: न आपने क्या माँगा, न आपने क्या सुना।\n\nradioko इंटरनेट रेडियो स्टेशनों की एक मुफ़्त डायरेक्टरी है: radioko.com.",
+          "description": "radioko दुनिया भर के हज़ारों रेडियो स्टेशन Alexa पर लाइव लाता है। स्टेशन का नाम लीजिए, और radioko उस स्टेशन की लाइव स्ट्रीम चला देगा।\n\nऐसे कहिए:\n\"Alexa, विश्व रेडियो खोलो और Radio Mirchi चलाओ\"\n\"Alexa, विश्व रेडियो खोलो और Big FM चलाओ\"\n\"Alexa, विश्व रेडियो खोलो\"\n\nradioko पहले भारत के स्टेशन खोजता है, फिर दूसरे देशों के। स्टेशन चलते समय \"Alexa, अगला\" या \"Alexa, पिछला\" कहकर उसी देश के सबसे ज़्यादा सुने जाने वाले दूसरे स्टेशन पर जाइए, और \"Alexa, पॉज़\" या \"Alexa, बंद करो\" कहकर बंद कीजिए।\n\nकोई अकाउंट नहीं, कोई सब्सक्रिप्शन नहीं, कोई विज्ञापन नहीं। radioko आपके बारे में कुछ भी सेव नहीं करता: न आपने क्या माँगा, न आपने क्या सुना।\n\nradioko इंटरनेट रेडियो स्टेशनों की एक मुफ़्त डायरेक्टरी है: radioko.com.",
           "examplePhrases": [
-            "Alexa, दुनिया के रेडियो खोलो",
-            "Alexa, दुनिया के रेडियो खोलो और Radio Mirchi चलाओ",
-            "Alexa, दुनिया के रेडियो खोलो और Big FM चलाओ"
+            "Alexa, विश्व रेडियो खोलो",
+            "Alexa, विश्व रेडियो खोलो और Radio Mirchi चलाओ",
+            "Alexa, विश्व रेडियो खोलो और Big FM चलाओ"
           ],
           "keywords": [
             "रेडियो",
@@ -149,11 +149,11 @@
         "de-DE": {
           "name": "radioko",
           "summary": "Radiosender aus aller Welt live: Frag nach einem Sender, seiner Frequenz oder einer Musikrichtung, und radioko spielt ihn.",
-          "description": "radioko bringt Tausende Radiosender aus aller Welt live auf Alexa. Frag nach einem Sender, nach seiner Frequenz oder nach einer Musikrichtung wie Jazz, und radioko spielt den Livestream des Senders.\n\nSag zum Beispiel:\n\"Alexa, öffne Radios der Welt und spiele Deutschlandfunk.\"\n\"Alexa, öffne Radios der Welt und spiele Antenne Bayern.\"\n\"Alexa, öffne Radios der Welt und spiele Jazz.\"\n\nradioko sucht den Sender zuerst in Deutschland, dann in Österreich, der Schweiz und weiteren Ländern, so findest du auch Sender aus dem Ausland. Während ein Sender läuft, wechselst du mit \"Alexa, weiter\" oder \"Alexa, zurück\" zum nächsten der meistgehörten Sender desselben Landes; \"Alexa, Pause\" oder \"Alexa, stopp\" beendet die Wiedergabe, und \"Alexa, frag Radios der Welt, was läuft\" nennt dir den Sender.\n\nKein Konto, kein Abo, keine Werbung. radioko speichert nichts über dich: weder was du fragst noch was du hörst.\n\nradioko ist ein kostenloses Verzeichnis von Internetradiosendern: radioko.com.",
+          "description": "radioko bringt Tausende Radiosender aus aller Welt live auf Alexa. Frag nach einem Sender, nach seiner Frequenz oder nach einer Musikrichtung wie Jazz, und radioko spielt den Livestream des Senders.\n\nSag zum Beispiel:\n\"Alexa, öffne Weltweite Radiosender und spiele Deutschlandfunk.\"\n\"Alexa, öffne Weltweite Radiosender und spiele Antenne Bayern.\"\n\"Alexa, öffne Weltweite Radiosender und spiele Jazz.\"\n\nradioko sucht den Sender zuerst in Deutschland, dann in Österreich, der Schweiz und weiteren Ländern, so findest du auch Sender aus dem Ausland. Während ein Sender läuft, wechselst du mit \"Alexa, weiter\" oder \"Alexa, zurück\" zum nächsten der meistgehörten Sender desselben Landes; \"Alexa, Pause\" oder \"Alexa, stopp\" beendet die Wiedergabe, und \"Alexa, frag Weltweite Radiosender, was läuft\" nennt dir den Sender.\n\nKein Konto, kein Abo, keine Werbung. radioko speichert nichts über dich: weder was du fragst noch was du hörst.\n\nradioko ist ein kostenloses Verzeichnis von Internetradiosendern: radioko.com.",
           "examplePhrases": [
-            "Alexa, öffne Radios der Welt.",
-            "Alexa, öffne Radios der Welt und spiele Deutschlandfunk.",
-            "Alexa, öffne Radios der Welt und spiele Antenne Bayern."
+            "Alexa, öffne Weltweite Radiosender.",
+            "Alexa, öffne Weltweite Radiosender und spiele Deutschlandfunk.",
+            "Alexa, öffne Weltweite Radiosender und spiele Antenne Bayern."
           ],
           "keywords": [
             "Radio",
@@ -172,11 +172,11 @@
         "fr-FR": {
           "name": "radioko",
           "summary": "Des stations de radio du monde entier en direct : demandez une station par son nom, sa fréquence ou un style, et radioko la diffuse.",
-          "description": "radioko apporte à Alexa des milliers de stations de radio du monde entier, en direct. Demandez une station par son nom, sa fréquence ou un style comme le jazz, et radioko diffuse le flux en direct de la station.\n\nDites par exemple :\n« Alexa, ouvre Radios du monde et mets France Inter. »\n« Alexa, ouvre Radios du monde et mets FIP. »\n« Alexa, ouvre Radios du monde et mets jazz. »\n\nradioko cherche la station d'abord en France, puis dans d'autres pays : vous pouvez aussi écouter des stations de l'étranger. Pendant l'écoute, dites « Alexa, suivant » ou « Alexa, précédent » pour passer à une autre des stations les plus écoutées du même pays, « Alexa, pause » ou « Alexa, stop » pour arrêter.\n\nPas de compte, pas d'abonnement, pas de publicité. radioko ne conserve rien sur vous : ni ce que vous demandez, ni ce que vous écoutez.\n\nradioko est un annuaire gratuit de radios sur internet : radioko.com.",
+          "description": "radioko apporte à Alexa des milliers de stations de radio du monde entier, en direct. Demandez une station par son nom, sa fréquence ou un style comme le jazz, et radioko diffuse le flux en direct de la station.\n\nDites par exemple :\n« Alexa, ouvre Radios mondiales et mets France Inter. »\n« Alexa, ouvre Radios mondiales et mets FIP. »\n« Alexa, ouvre Radios mondiales et mets jazz. »\n\nradioko cherche la station d'abord en France, puis dans d'autres pays : vous pouvez aussi écouter des stations de l'étranger. Pendant l'écoute, dites « Alexa, suivant » ou « Alexa, précédent » pour passer à une autre des stations les plus écoutées du même pays, « Alexa, pause » ou « Alexa, stop » pour arrêter.\n\nPas de compte, pas d'abonnement, pas de publicité. radioko ne conserve rien sur vous : ni ce que vous demandez, ni ce que vous écoutez.\n\nradioko est un annuaire gratuit de radios sur internet : radioko.com.",
           "examplePhrases": [
-            "Alexa, ouvre Radios du monde.",
-            "Alexa, ouvre Radios du monde et mets France Inter.",
-            "Alexa, ouvre Radios du monde et mets FIP."
+            "Alexa, ouvre Radios mondiales.",
+            "Alexa, ouvre Radios mondiales et mets France Inter.",
+            "Alexa, ouvre Radios mondiales et mets FIP."
           ],
           "keywords": [
             "radio",
@@ -187,7 +187,7 @@
             "FM",
             "actualités",
             "musique",
-            "radios du monde"
+            "radios mondiales"
           ],
           "smallIconUri": "file://assets/images/small-icon.png",
           "largeIconUri": "file://assets/images/large-icon.png"
@@ -195,11 +195,11 @@
         "fr-CA": {
           "name": "radioko",
           "summary": "Des stations de radio du monde entier en direct : demandez une station par son nom, sa fréquence ou un style, et radioko la diffuse.",
-          "description": "radioko apporte à Alexa des milliers de stations de radio du monde entier, en direct. Demandez une station par son nom, sa fréquence ou un style comme le jazz, et radioko diffuse le flux en direct de la station.\n\nDites par exemple :\n« Alexa, ouvre Radios du monde et mets Ici Première. »\n« Alexa, ouvre Radios du monde et mets Rouge FM. »\n« Alexa, ouvre Radios du monde et mets jazz. »\n\nradioko cherche la station d'abord au Canada, puis dans d'autres pays : vous pouvez aussi écouter des stations de l'étranger. Pendant l'écoute, dites « Alexa, suivant » ou « Alexa, précédent » pour passer à une autre des stations les plus écoutées du même pays, « Alexa, pause » ou « Alexa, stop » pour arrêter.\n\nPas de compte, pas d'abonnement, pas de publicité. radioko ne conserve rien sur vous : ni ce que vous demandez, ni ce que vous écoutez.\n\nradioko est un annuaire gratuit de radios sur internet : radioko.com.",
+          "description": "radioko apporte à Alexa des milliers de stations de radio du monde entier, en direct. Demandez une station par son nom, sa fréquence ou un style comme le jazz, et radioko diffuse le flux en direct de la station.\n\nDites par exemple :\n« Alexa, ouvre Radios mondiales et mets Ici Première. »\n« Alexa, ouvre Radios mondiales et mets Rouge FM. »\n« Alexa, ouvre Radios mondiales et mets jazz. »\n\nradioko cherche la station d'abord au Canada, puis dans d'autres pays : vous pouvez aussi écouter des stations de l'étranger. Pendant l'écoute, dites « Alexa, suivant » ou « Alexa, précédent » pour passer à une autre des stations les plus écoutées du même pays, « Alexa, pause » ou « Alexa, stop » pour arrêter.\n\nPas de compte, pas d'abonnement, pas de publicité. radioko ne conserve rien sur vous : ni ce que vous demandez, ni ce que vous écoutez.\n\nradioko est un annuaire gratuit de radios sur internet : radioko.com.",
           "examplePhrases": [
-            "Alexa, ouvre Radios du monde.",
-            "Alexa, ouvre Radios du monde et mets Ici Première.",
-            "Alexa, ouvre Radios du monde et mets Rouge FM."
+            "Alexa, ouvre Radios mondiales.",
+            "Alexa, ouvre Radios mondiales et mets Ici Première.",
+            "Alexa, ouvre Radios mondiales et mets Rouge FM."
           ],
           "keywords": [
             "radio",
@@ -210,7 +210,7 @@
             "FM",
             "actualités",
             "musique",
-            "radios du monde"
+            "radios mondiales"
           ],
           "smallIconUri": "file://assets/images/small-icon.png",
           "largeIconUri": "file://assets/images/large-icon.png"
@@ -218,11 +218,11 @@
         "es-ES": {
           "name": "radioko",
           "summary": "Emisoras de radio de todo el mundo en directo: pide una emisora por su nombre, su frecuencia o un estilo, y radioko la reproduce.",
-          "description": "radioko lleva a Alexa miles de emisoras de radio de todo el mundo, en directo. Pide una emisora por su nombre, su frecuencia o un estilo como el jazz, y radioko reproduce la señal en directo de la emisora.\n\nPrueba a decir:\n\"Alexa, abre Radios del mundo y pon Cadena SER.\"\n\"Alexa, abre Radios del mundo y pon Los 40.\"\n\"Alexa, abre Radios del mundo y pon flamenco.\"\n\nradioko busca primero la emisora en España y después en otros países, así que también puedes escuchar emisoras del extranjero. Mientras suena, di \"Alexa, siguiente\" o \"Alexa, anterior\" para pasar a otra de las emisoras más escuchadas del mismo país, y \"Alexa, pausa\" o \"Alexa, para\" para detenerla.\n\nSin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.\n\nradioko es un directorio gratuito de emisoras de radio por internet: radioko.com.",
+          "description": "radioko lleva a Alexa miles de emisoras de radio de todo el mundo, en directo. Pide una emisora por su nombre, su frecuencia o un estilo como el jazz, y radioko reproduce la señal en directo de la emisora.\n\nPrueba a decir:\n\"Alexa, abre Radios mundiales y pon Cadena SER.\"\n\"Alexa, abre Radios mundiales y pon Los 40.\"\n\"Alexa, abre Radios mundiales y pon flamenco.\"\n\nradioko busca primero la emisora en España y después en otros países, así que también puedes escuchar emisoras del extranjero. Mientras suena, di \"Alexa, siguiente\" o \"Alexa, anterior\" para pasar a otra de las emisoras más escuchadas del mismo país, y \"Alexa, pausa\" o \"Alexa, para\" para detenerla.\n\nSin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.\n\nradioko es un directorio gratuito de emisoras de radio por internet: radioko.com.",
           "examplePhrases": [
-            "Alexa, abre Radios del mundo.",
-            "Alexa, abre Radios del mundo y pon Cadena SER.",
-            "Alexa, abre Radios del mundo y pon Los 40."
+            "Alexa, abre Radios mundiales.",
+            "Alexa, abre Radios mundiales y pon Cadena SER.",
+            "Alexa, abre Radios mundiales y pon Los 40."
           ],
           "keywords": [
             "radio",
@@ -241,11 +241,11 @@
         "es-MX": {
           "name": "radioko",
           "summary": "Estaciones de radio de todo el mundo en vivo: pide una estación por su nombre, su frecuencia o un estilo, y radioko la reproduce.",
-          "description": "radioko lleva a Alexa miles de estaciones de radio de todo el mundo, en vivo. Pide una estación por su nombre, su frecuencia o un estilo, como noticias, y radioko reproduce la señal en vivo de la estación.\n\nPrueba decir:\n\"Alexa, abre Radios del mundo y pon W Radio.\"\n\"Alexa, abre Radios del mundo y pon Alfa.\"\n\"Alexa, abre Radios del mundo y pon noticias.\"\n\nradioko busca primero la estación en México y después en otros países, así que también puedes escuchar estaciones del extranjero. Mientras suena, di \"Alexa, siguiente\" o \"Alexa, anterior\" para pasar a otra de las estaciones más escuchadas del mismo país, y \"Alexa, pausa\" o \"Alexa, para\" para detenerla.\n\nSin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.\n\nradioko es un directorio gratuito de estaciones de radio por internet: radioko.com.",
+          "description": "radioko lleva a Alexa miles de estaciones de radio de todo el mundo, en vivo. Pide una estación por su nombre, su frecuencia o un estilo, como noticias, y radioko reproduce la señal en vivo de la estación.\n\nPrueba decir:\n\"Alexa, abre Radios mundiales y pon W Radio.\"\n\"Alexa, abre Radios mundiales y pon Alfa.\"\n\"Alexa, abre Radios mundiales y pon noticias.\"\n\nradioko busca primero la estación en México y después en otros países, así que también puedes escuchar estaciones del extranjero. Mientras suena, di \"Alexa, siguiente\" o \"Alexa, anterior\" para pasar a otra de las estaciones más escuchadas del mismo país, y \"Alexa, pausa\" o \"Alexa, para\" para detenerla.\n\nSin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.\n\nradioko es un directorio gratuito de estaciones de radio por internet: radioko.com.",
           "examplePhrases": [
-            "Alexa, abre Radios del mundo.",
-            "Alexa, abre Radios del mundo y pon W Radio.",
-            "Alexa, abre Radios del mundo y pon Alfa."
+            "Alexa, abre Radios mundiales.",
+            "Alexa, abre Radios mundiales y pon W Radio.",
+            "Alexa, abre Radios mundiales y pon Alfa."
           ],
           "keywords": [
             "radio",
@@ -264,11 +264,11 @@
         "es-US": {
           "name": "radioko",
           "summary": "Estaciones de radio de todo el mundo en vivo: pide una estación por su nombre, su frecuencia o un estilo, y radioko la reproduce.",
-          "description": "radioko lleva a Alexa miles de estaciones de radio de todo el mundo, en vivo. Pide una estación por su nombre, su frecuencia o un estilo como el jazz, y radioko reproduce la señal en vivo de la estación.\n\nPrueba decir:\n\"Alexa, abre Radios del mundo y pon Exa FM.\"\n\"Alexa, abre Radios del mundo y pon KEXP.\"\n\"Alexa, abre Radios del mundo y pon jazz.\"\n\nradioko busca primero la estación en Estados Unidos y después en México y otros países, así que también puedes escuchar estaciones del extranjero. Mientras suena, di \"Alexa, siguiente\" o \"Alexa, anterior\" para pasar a otra de las estaciones más escuchadas del mismo país, y \"Alexa, pausa\" o \"Alexa, para\" para detenerla.\n\nSin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.\n\nradioko es un directorio gratuito de estaciones de radio por internet: radioko.com.",
+          "description": "radioko lleva a Alexa miles de estaciones de radio de todo el mundo, en vivo. Pide una estación por su nombre, su frecuencia o un estilo como el jazz, y radioko reproduce la señal en vivo de la estación.\n\nPrueba decir:\n\"Alexa, abre Radios mundiales y pon Exa FM.\"\n\"Alexa, abre Radios mundiales y pon KEXP.\"\n\"Alexa, abre Radios mundiales y pon jazz.\"\n\nradioko busca primero la estación en Estados Unidos y después en México y otros países, así que también puedes escuchar estaciones del extranjero. Mientras suena, di \"Alexa, siguiente\" o \"Alexa, anterior\" para pasar a otra de las estaciones más escuchadas del mismo país, y \"Alexa, pausa\" o \"Alexa, para\" para detenerla.\n\nSin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.\n\nradioko es un directorio gratuito de estaciones de radio por internet: radioko.com.",
           "examplePhrases": [
-            "Alexa, abre Radios del mundo.",
-            "Alexa, abre Radios del mundo y pon Exa FM.",
-            "Alexa, abre Radios del mundo y pon KEXP."
+            "Alexa, abre Radios mundiales.",
+            "Alexa, abre Radios mundiales y pon Exa FM.",
+            "Alexa, abre Radios mundiales y pon KEXP."
           ],
           "keywords": [
             "radio",
@@ -287,11 +287,11 @@
         "it-IT": {
           "name": "radioko",
           "summary": "Stazioni radio di tutto il mondo in diretta: chiedi una stazione per nome, frequenza o genere, e radioko la fa partire.",
-          "description": "radioko porta su Alexa migliaia di stazioni radio di tutto il mondo, in diretta. Chiedi una stazione per nome, per frequenza o per genere, come il jazz, e radioko riproduce lo streaming in diretta della stazione.\n\nProva a dire:\n\"Alexa, apri Radio dal mondo e metti Radio Deejay.\"\n\"Alexa, apri Radio dal mondo e metti Virgin Radio.\"\n\"Alexa, apri Radio dal mondo e metti jazz.\"\n\nradioko cerca la stazione prima in Italia, poi in altri paesi, così puoi ascoltare anche stazioni dall'estero. Durante l'ascolto di' \"Alexa, avanti\" o \"Alexa, indietro\" per passare a un'altra delle stazioni più ascoltate dello stesso paese, e \"Alexa, pausa\" o \"Alexa, stop\" per fermarla.\n\nNessun account, nessun abbonamento, nessuna pubblicità. radioko non conserva nulla su di te: né quello che chiedi né quello che ascolti.\n\nradioko è un elenco gratuito di stazioni radio su internet: radioko.com.",
+          "description": "radioko porta su Alexa migliaia di stazioni radio di tutto il mondo, in diretta. Chiedi una stazione per nome, per frequenza o per genere, come il jazz, e radioko riproduce lo streaming in diretta della stazione.\n\nProva a dire:\n\"Alexa, apri Radio mondiali e metti Radio Deejay.\"\n\"Alexa, apri Radio mondiali e metti Virgin Radio.\"\n\"Alexa, apri Radio mondiali e metti jazz.\"\n\nradioko cerca la stazione prima in Italia, poi in altri paesi, così puoi ascoltare anche stazioni dall'estero. Durante l'ascolto di' \"Alexa, avanti\" o \"Alexa, indietro\" per passare a un'altra delle stazioni più ascoltate dello stesso paese, e \"Alexa, pausa\" o \"Alexa, stop\" per fermarla.\n\nNessun account, nessun abbonamento, nessuna pubblicità. radioko non conserva nulla su di te: né quello che chiedi né quello che ascolti.\n\nradioko è un elenco gratuito di stazioni radio su internet: radioko.com.",
           "examplePhrases": [
-            "Alexa, apri Radio dal mondo.",
-            "Alexa, apri Radio dal mondo e metti Radio Deejay.",
-            "Alexa, apri Radio dal mondo e metti Virgin Radio."
+            "Alexa, apri Radio mondiali.",
+            "Alexa, apri Radio mondiali e metti Radio Deejay.",
+            "Alexa, apri Radio mondiali e metti Virgin Radio."
           ],
           "keywords": [
             "radio",
@@ -302,7 +302,7 @@
             "FM",
             "notizie",
             "musica",
-            "radio dal mondo"
+            "radio mondiali"
           ],
           "smallIconUri": "file://assets/images/small-icon.png",
           "largeIconUri": "file://assets/images/large-icon.png"
@@ -332,12 +332,12 @@
         },
         "pt-BR": {
           "name": "radioko",
-          "summary": "Rádios do mundo todo ao vivo: peça uma rádio pelo nome, pela frequência ou por um estilo, e o radioko toca.",
-          "description": "O radioko leva para a Alexa milhares de rádios do mundo todo, ao vivo. Peça uma rádio pelo nome, pela frequência ou por um estilo, como rock, e o radioko toca a transmissão ao vivo da própria rádio.\n\nExperimente dizer:\n\"Alexa, abra Rádios do mundo e toque Kiss FM.\"\n\"Alexa, abra Rádios do mundo e toque Rádio Gaúcha.\"\n\"Alexa, abra Rádios do mundo e toque rock.\"\n\nO radioko procura a rádio primeiro no Brasil, depois em outros países, então você também pode ouvir rádios do exterior. Enquanto uma rádio toca, diga \"Alexa, próxima\" ou \"Alexa, anterior\" para ir para outra das rádios mais ouvidas do mesmo país, e \"Alexa, pausar\" ou \"Alexa, parar\" para parar.\n\nSem conta, sem assinatura e sem anúncios. O radioko não guarda nada sobre você: nem o que você pede, nem o que você ouve.\n\nO radioko é um diretório gratuito de rádios na internet: radioko.com.",
+          "summary": "Rádios mundiais todo ao vivo: peça uma rádio pelo nome, pela frequência ou por um estilo, e o radioko toca.",
+          "description": "O radioko leva para a Alexa milhares de rádios mundiais todo, ao vivo. Peça uma rádio pelo nome, pela frequência ou por um estilo, como rock, e o radioko toca a transmissão ao vivo da própria rádio.\n\nExperimente dizer:\n\"Alexa, abra Rádios mundiais e toque Kiss FM.\"\n\"Alexa, abra Rádios mundiais e toque Rádio Gaúcha.\"\n\"Alexa, abra Rádios mundiais e toque rock.\"\n\nO radioko procura a rádio primeiro no Brasil, depois em outros países, então você também pode ouvir rádios do exterior. Enquanto uma rádio toca, diga \"Alexa, próxima\" ou \"Alexa, anterior\" para ir para outra das rádios mais ouvidas do mesmo país, e \"Alexa, pausar\" ou \"Alexa, parar\" para parar.\n\nSem conta, sem assinatura e sem anúncios. O radioko não guarda nada sobre você: nem o que você pede, nem o que você ouve.\n\nO radioko é um diretório gratuito de rádios na internet: radioko.com.",
           "examplePhrases": [
-            "Alexa, abra Rádios do mundo.",
-            "Alexa, abra Rádios do mundo e toque Kiss FM.",
-            "Alexa, abra Rádios do mundo e toque Rádio Gaúcha."
+            "Alexa, abra Rádios mundiais.",
+            "Alexa, abra Rádios mundiais e toque Kiss FM.",
+            "Alexa, abra Rádios mundiais e toque Rádio Gaúcha."
           ],
           "keywords": [
             "rádio",
@@ -348,7 +348,7 @@
             "FM",
             "notícias",
             "música",
-            "rádios do mundo"
+            "rádios mundiais"
           ],
           "smallIconUri": "file://assets/images/small-icon.png",
           "largeIconUri": "file://assets/images/large-icon.png"
@@ -356,11 +356,11 @@
         "nl-NL": {
           "name": "radioko",
           "summary": "Live radiozenders van over de hele wereld: vraag een zender op naam, frequentie of genre, en radioko speelt hem af.",
-          "description": "radioko brengt duizenden radiozenders van over de hele wereld live naar Alexa. Vraag een zender op naam, op frequentie of op genre, zoals jazz, en radioko speelt de livestream van de zender af.\n\nZeg bijvoorbeeld:\n\"Alexa, open Radiozenders van de wereld en speel Qmusic.\"\n\"Alexa, open Radiozenders van de wereld en speel Sky Radio.\"\n\"Alexa, open Radiozenders van de wereld en speel jazz.\"\n\nradioko zoekt de zender eerst in Nederland, daarna in België en andere landen, zodat je ook naar zenders uit het buitenland kunt luisteren. Terwijl een zender speelt, zeg je \"Alexa, volgende\" of \"Alexa, vorige\" voor een andere van de meest beluisterde zenders van hetzelfde land, en \"Alexa, pauze\" of \"Alexa, stop\" om te stoppen.\n\nGeen account, geen abonnement, geen advertenties. radioko bewaart niets over jou: niet wat je vraagt en niet waar je naar luistert.\n\nradioko is een gratis overzicht van internetradiozenders: radioko.com.",
+          "description": "radioko brengt duizenden radiozenders van over de hele wereld live naar Alexa. Vraag een zender op naam, op frequentie of op genre, zoals jazz, en radioko speelt de livestream van de zender af.\n\nZeg bijvoorbeeld:\n\"Alexa, open Wereldwijde radiozenders en speel Qmusic.\"\n\"Alexa, open Wereldwijde radiozenders en speel Sky Radio.\"\n\"Alexa, open Wereldwijde radiozenders en speel jazz.\"\n\nradioko zoekt de zender eerst in Nederland, daarna in België en andere landen, zodat je ook naar zenders uit het buitenland kunt luisteren. Terwijl een zender speelt, zeg je \"Alexa, volgende\" of \"Alexa, vorige\" voor een andere van de meest beluisterde zenders van hetzelfde land, en \"Alexa, pauze\" of \"Alexa, stop\" om te stoppen.\n\nGeen account, geen abonnement, geen advertenties. radioko bewaart niets over jou: niet wat je vraagt en niet waar je naar luistert.\n\nradioko is een gratis overzicht van internetradiozenders: radioko.com.",
           "examplePhrases": [
-            "Alexa, open Radiozenders van de wereld.",
-            "Alexa, open Radiozenders van de wereld en speel Qmusic.",
-            "Alexa, open Radiozenders van de wereld en speel Sky Radio."
+            "Alexa, open Wereldwijde radiozenders.",
+            "Alexa, open Wereldwijde radiozenders en speel Qmusic.",
+            "Alexa, open Wereldwijde radiozenders en speel Sky Radio."
           ],
           "keywords": [
             "radio",
@@ -402,7 +402,7 @@
       },
       "isAvailableWorldwide": true,
       "distributionCountries": [],
-      "testingInstructions": "No account or setup is needed. Open the skill (\"Alexa, open Radioko\"; the invocation name is \"radioko\" in English and Arabic, and \"radios der welt\", \"radios du monde\", \"radios del mundo\", \"radio dal mondo\", \"rádios do mundo\", \"radiozenders van de wereld\", \"दुनिया के रेडियो\" and \"世界のラジオ\" (the world's radios) in German, French, Spanish, Italian, Portuguese, Dutch, Hindi and Japanese) and ask for a station: \"play KEXP\" (en-US), \"play LBC\" (en-GB), \"spiele Deutschlandfunk\" (de-DE), \"mets France Inter\" (fr-FR), \"pon Cadena SER\" (es-ES), \"metti Radio Deejay\" (it-IT), \"toque Kiss FM\" (pt-BR), \"speel Qmusic\" (nl-NL), \"FM世田谷をかけて\" (ja-JP). One-shot: \"Alexa, ask Radioko to play KEXP\". A station name alone also works as the answer to \"Which station would you like?\". The skill plays each station's own public live stream with the AudioPlayer interface (an http-only station through radioko's HTTPS relay), so playback needs a device that plays audio. While a station plays: \"next\" and \"previous\" move to the neighbouring station of the same country in radioko's ranking; \"pause\", \"resume\", \"stop\" and \"cancel\" work as usual; \"what's playing\" or \"repeat\" says the station's name; loop and shuffle say that they are not possible on live radio, and \"start over\" reconnects the station. radioko (the English and Arabic invocation name and the skill name) is our own brand, the name of our website radioko.com (whose privacy policy and terms this listing links) and of our apps on Google Play (com.radioko.app), the Microsoft Store, the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons. The skill stores no data about users and has no ads.",
+      "testingInstructions": "No account or setup is needed. Open the skill (\"Alexa, open Radioko\"; the invocation name is \"radioko\" in English and Arabic, and \"weltweite radiosender\", \"radios mondiales\", \"radios mundiales\", \"radio mondiali\", \"rádios mundiais\", \"wereldwijde radiozenders\", \"विश्व रेडियो\" and \"世界のラジオ\" (the world's radios) in German, French, Spanish, Italian, Portuguese, Dutch, Hindi and Japanese) and ask for a station: \"play KEXP\" (en-US), \"play LBC\" (en-GB), \"spiele Deutschlandfunk\" (de-DE), \"mets France Inter\" (fr-FR), \"pon Cadena SER\" (es-ES), \"metti Radio Deejay\" (it-IT), \"toque Kiss FM\" (pt-BR), \"speel Qmusic\" (nl-NL), \"FM世田谷をかけて\" (ja-JP). One-shot: \"Alexa, ask Radioko to play KEXP\". A station name alone also works as the answer to \"Which station would you like?\". The skill plays each station's own public live stream with the AudioPlayer interface (an http-only station through radioko's HTTPS relay), so playback needs a device that plays audio. While a station plays: \"next\" and \"previous\" move to the neighbouring station of the same country in radioko's ranking; \"pause\", \"resume\", \"stop\" and \"cancel\" work as usual; \"what's playing\" or \"repeat\" says the station's name; loop and shuffle say that they are not possible on live radio, and \"start over\" reconnects the station. radioko (the English and Arabic invocation name and the skill name) is our own brand, the name of our website radioko.com (whose privacy policy and terms this listing links) and of our apps on Google Play (com.radioko.app), the Microsoft Store, the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons. The skill stores no data about users and has no ads.",
       "category": "STREAMING_SERVICE"
     },
     "apis": {

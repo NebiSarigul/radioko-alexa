@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radiozenders van de wereld",
+      "invocationName": "wereldwijde radiozenders",
       "intents": [
         {
           "name": "PlayStationIntent",

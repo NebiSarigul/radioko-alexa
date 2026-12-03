@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "दुनिया के रेडियो",
+      "invocationName": "विश्व रेडियो",
       "intents": [
         {
           "name": "PlayStationIntent",

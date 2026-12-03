@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radioko",
+      "invocationName": "radios du monde",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -125,6 +125,30 @@
           "values": [
             {
               "name": {
+                "value": "CJAD",
+                "synonyms": [
+                  "c. j. a. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "JAZZ",
+                "synonyms": [
+                  "j. a. z. z."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHED",
+                "synonyms": [
+                  "c. h. e. d."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "CFIQ Global News Radio Toronto ON",
                 "synonyms": [
                   "c. f. i. q. Global News Radio Toronto o. n."
@@ -133,9 +157,17 @@
             },
             {
               "name": {
-                "value": "CKNW",
+                "value": "CHFI Toronto",
                 "synonyms": [
-                  "c. k. n. w."
+                  "c. h. f. i. Toronto"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CINA FM Windsor ON",
+                "synonyms": [
+                  "c. i. n. a. f. m. Windsor o. n."
                 ]
               }
             },
@@ -157,33 +189,46 @@
             },
             {
               "name": {
-                "value": "CHOI Radio X Quebec City QC",
+                "value": "Flow CKFG FM Toronto",
                 "synonyms": [
-                  "c. h. o. i. Radio X Quebec City q. c."
+                  "Flow c. k. f. g. f. m. Toronto"
                 ]
               }
             },
             {
               "name": {
-                "value": "CILQ Toronto",
+                "value": "CKOT FM Giant FM classic rock",
                 "synonyms": [
-                  "c. i. l. q. Toronto"
+                  "c. k. o. t. f. m. Giant f. m. classic rock"
                 ]
               }
             },
             {
               "name": {
-                "value": "CHFI Toronto",
+                "value": "Radio Canada Ici Première"
+              }
+            },
+            {
+              "name": {
+                "value": "CFOX Vancouver BC",
                 "synonyms": [
-                  "c. h. f. i. Toronto"
+                  "c. f. o. x. Vancouver b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "JAZZ",
+                "value": "CKYR FM Red FM Calgary AB",
                 "synonyms": [
-                  "j. a. z. z."
+                  "c. k. y. r. f. m. Red f. m. Calgary a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJSL CJ Estevan SK",
+                "synonyms": [
+                  "c. j. s. l. c. j. Estevan s. k."
                 ]
               }
             },
@@ -194,23 +239,186 @@
             },
             {
               "name": {
-                "value": "CHMB Mainstream Broadcasting Corporation",
+                "value": "CJUV FM Sunny Lacombe AB",
                 "synonyms": [
-                  "c. h. m. b. Mainstream Broadcasting Corporation"
+                  "c. j. u. v. f. m. Sunny Lacombe a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFYX FM Rimouski QC",
+                "value": "CHOK Sarnia ON",
                 "synonyms": [
-                  "c. f. y. x. f. m. Rimouski q. c."
+                  "c. h. o. k. Sarnia o. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Canada Ici Première"
+                "value": "CFNV AM Montreal QC",
+                "synonyms": [
+                  "c. f. n. v. a. m. Montreal q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHPO FM Country Portage la Prairie MB",
+                "synonyms": [
+                  "c. h. p. o. f. m. Country Portage la Prairie m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIBM FM Riviere du Loup QC",
+                "synonyms": [
+                  "c. i. b. m. f. m. Riviere du Loup q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKLP Moose FM Parry Sound ON",
+                "synonyms": [
+                  "c. k. l. p. Moose f. m. Parry Sound o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJQM FM Country Sault Ste Marie ON",
+                "synonyms": [
+                  "c. j. q. m. f. m. Country Sault Ste Marie o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJPE County FM Picton Ontario",
+                "synonyms": [
+                  "c. j. p. e. County f. m. Picton Ontario"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJJR JR Country Vancouver BC",
+                "synonyms": [
+                  "c. j. j. r. j. r. Country Vancouver b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFIX FM Rouge FM Saguenay QC",
+                "synonyms": [
+                  "c. f. i. x. f. m. Rouge f. m. Saguenay q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKNG FM The Chuck Edmonton AB",
+                "synonyms": [
+                  "c. k. n. g. f. m. The Chuck Edmonton a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Lounge CHPQ FM Parksville",
+                "synonyms": [
+                  "The Lounge c. h. p. q. f. m. Parksville"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIFA FM",
+                "synonyms": [
+                  "c. i. f. a. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJMD Levis QC",
+                "synonyms": [
+                  "c. j. m. d. Levis q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJAQ Jack Calgary AB",
+                "synonyms": [
+                  "c. j. a. q. Jack Calgary a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHLW FM The Bear Barriere BC",
+                "synonyms": [
+                  "c. h. l. w. f. m. The Bear Barriere b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHOI Radio X Quebec City QC",
+                "synonyms": [
+                  "c. h. o. i. Radio X Quebec City q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Coast CKOA FM",
+                "synonyms": [
+                  "The Coast c. k. o. a. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKYQ Hit Country Plessisville",
+                "synonyms": [
+                  "c. k. y. q. Hit Country Plessisville"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFNI Coast AM Port Hardy BC",
+                "synonyms": [
+                  "c. f. n. i. Coast a. m. Port Hardy b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFBC Saint John NB",
+                "synonyms": [
+                  "c. f. b. c. Saint John n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJAV FM The Peak Port Alberni BC",
+                "synonyms": [
+                  "c. j. a. v. f. m. The Peak Port Alberni b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CILQ Toronto",
+                "synonyms": [
+                  "c. i. l. q. Toronto"
+                ]
               }
             },
             {
@@ -231,435 +439,9 @@
             },
             {
               "name": {
-                "value": "FM Montreal",
+                "value": "CJRP FM Alive FM Saint John Canada",
                 "synonyms": [
-                  "f. m. Montreal"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFMI Rock New Westminster BC",
-                "synonyms": [
-                  "c. f. m. i. Rock New Westminster b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKYE FM Red FM Vancouver BC",
-                "synonyms": [
-                  "c. k. y. e. f. m. Red f. m. Vancouver b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJOB Winnipeg MB",
-                "synonyms": [
-                  "c. j. o. b. Winnipeg m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHQR Global News Radio",
-                "synonyms": [
-                  "c. h. q. r. Global News Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHKT FairChild",
-                "synonyms": [
-                  "c. h. k. t. FairChild"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CISN Country Edmonton AB",
-                "synonyms": [
-                  "c. i. s. n. Country Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHAH My Radio Edmonton AB",
-                "synonyms": [
-                  "c. h. a. h. My Radio Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CINA FM Windsor ON",
-                "synonyms": [
-                  "c. i. n. a. f. m. Windsor o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHUM TSN Toronto",
-                "synonyms": [
-                  "c. h. u. m. t. s. n. Toronto"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKUA Radio Network",
-                "synonyms": [
-                  "c. k. u. a. Radio Network"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFMC Saskatoon SK",
-                "synonyms": [
-                  "c. f. m. c. Saskatoon s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFIX FM Rouge FM Saguenay QC",
-                "synonyms": [
-                  "c. f. i. x. f. m. Rouge f. m. Saguenay q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKIA Radio Urbaine Quebec City QC",
-                "synonyms": [
-                  "c. k. i. a. Radio Urbaine Quebec City q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKOM News Talk",
-                "synonyms": [
-                  "c. k. o. m. News Talk"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJRK FM East FM Toronto ON",
-                "synonyms": [
-                  "c. j. r. k. f. m. East f. m. Toronto o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHYZ Universite Laval",
-                "synonyms": [
-                  "c. h. y. z. Universite Laval"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFMK Big Kingston ON",
-                "synonyms": [
-                  "c. f. m. k. Big Kingston o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHED",
-                "synonyms": [
-                  "c. h. e. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cariboo Country"
-              }
-            },
-            {
-              "name": {
-                "value": "CHOZ FM OZ FM St John's NL",
-                "synonyms": [
-                  "c. h. o. z. f. m. o. z. f. m. St John's n. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHOC",
-                "synonyms": [
-                  "c. h. o. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKRO FM Radio Péninsule",
-                "synonyms": [
-                  "c. k. r. o. f. m. Radio Péninsule"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJOT Boom Ottawa ON",
-                "synonyms": [
-                  "c. j. o. t. Boom Ottawa o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKYR FM Red FM Calgary AB",
-                "synonyms": [
-                  "c. k. y. r. f. m. Red f. m. Calgary a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CISM MHz FM Université de Montréal QC",
-                "synonyms": [
-                  "c. i. s. m. MHz f. m. Université de Montréal q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFQM MAX FM Moncton NB",
-                "synonyms": [
-                  "c. f. q. m. m. a. x. f. m. Moncton n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJAD",
-                "synonyms": [
-                  "c. j. a. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJKR Power Winnipeg MB",
-                "synonyms": [
-                  "c. j. k. r. Power Winnipeg m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFEX X Calgary AB",
-                "synonyms": [
-                  "c. f. e. x. X Calgary a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFLT Jack Dartmouth NS",
-                "synonyms": [
-                  "c. f. l. t. Jack Dartmouth n. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFGO TSN Ottawa ON",
-                "synonyms": [
-                  "c. f. g. o. t. s. n. Ottawa o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "BPM",
-                "synonyms": [
-                  "b. p. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Lounge CHPQ FM Parksville",
-                "synonyms": [
-                  "The Lounge c. h. p. q. f. m. Parksville"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJED FM The River Niagara Falls ON",
-                "synonyms": [
-                  "c. j. e. d. f. m. The River Niagara Falls o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJMD Levis QC",
-                "synonyms": [
-                  "c. j. m. d. Levis q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKDR FM Dryden ON",
-                "synonyms": [
-                  "c. k. d. r. f. m. Dryden o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFAR Your Radio Flin Flon",
-                "synonyms": [
-                  "c. f. a. r. Your Radio Flin Flon"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKQV FM Vermillion Bay ON",
-                "synonyms": [
-                  "c. k. q. v. f. m. Vermillion Bay o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKBZ FM B Kamloops BC",
-                "synonyms": [
-                  "c. k. b. z. f. m. B Kamloops b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKWW",
-                "synonyms": [
-                  "c. k. w. w."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WKND",
-                "synonyms": [
-                  "w. k. n. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIOC Ocean Victoria BC",
-                "synonyms": [
-                  "c. i. o. c. Ocean Victoria b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKOT FM Giant FM classic rock",
-                "synonyms": [
-                  "c. k. o. t. f. m. Giant f. m. classic rock"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJAI Island Radio",
-                "synonyms": [
-                  "c. j. a. i. Island Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Pakistan Toronto"
-              }
-            },
-            {
-              "name": {
-                "value": "CKDJ FM Algonquin College Ottawa ON",
-                "synonyms": [
-                  "c. k. d. j. f. m. Algonquin College Ottawa o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFRA News Talk Radio Ottawa ON",
-                "synonyms": [
-                  "c. f. r. a. News Talk Radio Ottawa o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJRQ FM Rock Sudbury ON",
-                "synonyms": [
-                  "c. j. r. q. f. m. Rock Sudbury o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKBT The Beat Kitchener ON",
-                "synonyms": [
-                  "c. k. b. t. The Beat Kitchener o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJME News Talk",
-                "synonyms": [
-                  "c. j. m. e. News Talk"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKKI KIC Country Montreal QC",
-                "synonyms": [
-                  "c. k. k. i. k. i. c. Country Montreal q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJJR JR Country Vancouver BC",
-                "synonyms": [
-                  "c. j. j. r. j. r. Country Vancouver b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFCH Country North Bay ON",
-                "synonyms": [
-                  "c. f. c. h. Country North Bay o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKBW FM Bridgewater",
-                "synonyms": [
-                  "c. k. b. w. f. m. Bridgewater"
+                  "c. j. r. p. f. m. Alive f. m. Saint John Canada"
                 ]
               }
             },
@@ -673,89 +455,22 @@
             },
             {
               "name": {
-                "value": "Radio VM",
+                "value": "CFLT Jack Dartmouth NS",
                 "synonyms": [
-                  "Radio v. m."
+                  "c. f. l. t. Jack Dartmouth n. s."
                 ]
               }
             },
             {
               "name": {
-                "value": "CJLO Concordia University Montreal QC",
-                "synonyms": [
-                  "c. j. l. o. Concordia University Montreal q. c."
-                ]
+                "value": "Cariboo Country"
               }
             },
             {
               "name": {
-                "value": "CFWF The Wolf Regina SK",
+                "value": "BPM",
                 "synonyms": [
-                  "c. f. w. f. The Wolf Regina s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKAU FM Radio Kushapetsheken",
-                "synonyms": [
-                  "c. k. a. u. f. m. Radio Kushapetsheken"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHYR MIX Leamington ON",
-                "synonyms": [
-                  "c. h. y. r. m. i. x. Leamington o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKHZ FM Hot Country Halifax NS",
-                "synonyms": [
-                  "c. k. h. z. f. m. Hot Country Halifax n. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKAY Coast FM Nanaimo BC",
-                "synonyms": [
-                  "c. k. a. y. Coast f. m. Nanaimo b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJMR Mississauga ON",
-                "synonyms": [
-                  "c. j. m. r. Mississauga o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKOB FM Mauricie Trois Rivieres QC",
-                "synonyms": [
-                  "c. k. o. b. f. m. Mauricie Trois Rivieres q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKBN VIA FM Bécancour QC",
-                "synonyms": [
-                  "c. k. b. n. v. i. a. f. m. Bécancour q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHKS FM Cool Sarnia ON",
-                "synonyms": [
-                  "c. h. k. s. f. m. Cool Sarnia o. n."
+                  "b. p. m."
                 ]
               }
             },
@@ -769,518 +484,9 @@
             },
             {
               "name": {
-                "value": "CJOJ FM Hits FM Belleville ON",
-                "synonyms": [
-                  "c. j. o. j. f. m. Hits f. m. Belleville o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKNB Campbellton NB",
-                "synonyms": [
-                  "c. k. n. b. Campbellton n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHFG Cree Radio Chisasibi QC",
-                "synonyms": [
-                  "c. h. f. g. Cree Radio Chisasibi q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHLC FM Baie Comeau",
-                "synonyms": [
-                  "c. h. l. c. f. m. Baie Comeau"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJKL FM Kirkland Lake ON",
-                "synonyms": [
-                  "c. j. k. l. f. m. Kirkland Lake o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKYQ Hit Country Plessisville",
-                "synonyms": [
-                  "c. k. y. q. Hit Country Plessisville"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHWF FM The Wolf Nanaimo BC",
-                "synonyms": [
-                  "c. h. w. f. f. m. The Wolf Nanaimo b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CINB FM",
-                "synonyms": [
-                  "c. i. n. b. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHYM",
-                "synonyms": [
-                  "c. h. y. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKMW FM Country Winkler MB",
-                "synonyms": [
-                  "c. k. m. w. f. m. Country Winkler m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CICW FM The Grand",
-                "synonyms": [
-                  "c. i. c. w. f. m. The Grand"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFRY Portage La Prairie MB",
-                "synonyms": [
-                  "c. f. r. y. Portage La Prairie m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CION FM Radio Galilee",
-                "synonyms": [
-                  "c. i. o. n. f. m. Radio Galilee"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFPS FM The Bruce Port Elgin ON",
-                "synonyms": [
-                  "c. f. p. s. f. m. The Bruce Port Elgin o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKGS Hit Country Saguenay QC",
-                "synonyms": [
-                  "c. k. g. s. Hit Country Saguenay q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHPB Moose FM Cochrane ON",
-                "synonyms": [
-                  "c. h. p. b. Moose f. m. Cochrane o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIKT FM Rewind Radio",
-                "synonyms": [
-                  "c. i. k. t. f. m. Rewind Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHME FM Les Escoumins QC",
-                "synonyms": [
-                  "c. h. m. e. f. m. Les Escoumins q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Zoomer Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "CJSF",
-                "synonyms": [
-                  "c. j. s. f."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "VOCM",
-                "synonyms": [
-                  "v. o. c. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKJS",
-                "synonyms": [
-                  "c. k. j. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIXL Giant FM Classic Rock",
-                "synonyms": [
-                  "c. i. x. l. Giant f. m. Classic Rock"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFYT Dawson City YT",
-                "synonyms": [
-                  "c. f. y. t. Dawson City y. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHIR FM Gulf Islands Community Radio",
-                "synonyms": [
-                  "c. h. i. r. f. m. Gulf Islands Community Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHES Erin Radio ON",
-                "synonyms": [
-                  "c. h. e. s. Erin Radio o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFOX Vancouver BC",
-                "synonyms": [
-                  "c. f. o. x. Vancouver b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKRY Country Calgary AB",
-                "synonyms": [
-                  "c. k. r. y. Country Calgary a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJSD Rock Thunder Bay ON",
-                "synonyms": [
-                  "c. j. s. d. Rock Thunder Bay o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CITR University of British Columbia Vancouver BC",
-                "synonyms": [
-                  "c. i. t. r. University of British Columbia Vancouver b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJYC Kool Saint John NB",
-                "synonyms": [
-                  "c. j. y. c. Kool Saint John n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFAX",
-                "synonyms": [
-                  "c. f. a. x."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJCW Sussex NB",
-                "synonyms": [
-                  "c. j. c. w. Sussex n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFWD CRUZ FM Saskatoon SK",
-                "synonyms": [
-                  "c. f. w. d. c. r. u. z. f. m. Saskatoon s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHNS The Wave Halifax NS",
-                "synonyms": [
-                  "c. h. n. s. The Wave Halifax n. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFCY Charlottetown PE",
-                "synonyms": [
-                  "c. f. c. y. Charlottetown p. e."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJUK FM The Bay Thunder Bay ON",
-                "synonyms": [
-                  "c. j. u. k. f. m. The Bay Thunder Bay o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHIN Radio",
-                "synonyms": [
-                  "c. h. i. n. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Flow CKFG FM Toronto",
-                "synonyms": [
-                  "Flow c. k. f. g. f. m. Toronto"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJAB FM Energie Saguenay Lac Saint Jean Saguenay QC",
-                "synonyms": [
-                  "c. j. a. b. f. m. Energie Saguenay Lac Saint Jean Saguenay q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHUP Soft Rock Calgary AB",
-                "synonyms": [
-                  "c. h. u. p. Soft Rock Calgary a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKWM Magic Kentville NS",
-                "synonyms": [
-                  "c. k. w. m. Magic Kentville n. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJXY Burlington ON",
-                "synonyms": [
-                  "c. j. x. y. Burlington o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHHA Voces Latinas Toronto ON",
-                "synonyms": [
-                  "c. h. h. a. Voces Latinas Toronto o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIXK MIX Owen Sound ON",
-                "synonyms": [
-                  "c. i. x. k. m. i. x. Owen Sound o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFWN Northumberland Cobourg ON",
-                "synonyms": [
-                  "c. f. w. n. Northumberland Cobourg o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHKX KX Hamilton ON",
-                "synonyms": [
-                  "c. h. k. x. k. x. Hamilton o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHNL Radio NL Kamloops BC",
-                "synonyms": [
-                  "c. h. n. l. Radio n. l. Kamloops b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHOK Sarnia ON",
-                "synonyms": [
-                  "c. h. o. k. Sarnia o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHEZ",
-                "synonyms": [
-                  "c. h. e. z."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKNG FM The Chuck Edmonton AB",
-                "synonyms": [
-                  "c. k. n. g. f. m. The Chuck Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKWF The Wolf Peterborough",
-                "synonyms": [
-                  "c. k. w. f. The Wolf Peterborough"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKTP FM The Wolf Fredericton NB",
-                "synonyms": [
-                  "c. k. t. p. f. m. The Wolf Fredericton n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIQB Big Barrie ON",
-                "synonyms": [
-                  "c. i. q. b. Big Barrie o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKCW Moncton NB",
-                "synonyms": [
-                  "c. k. c. w. Moncton n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHAB Moose Jaw SK",
-                "synonyms": [
-                  "c. h. a. b. Moose Jaw s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFBW BWR Hanover ON",
-                "synonyms": [
-                  "c. f. b. w. b. w. r. Hanover o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Moose FM Haliburton CFZN",
-                "synonyms": [
-                  "Moose f. m. Haliburton c. f. z. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHFM Calgary AB",
-                "synonyms": [
-                  "c. h. f. m. Calgary a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIUP FM Up Edmonton AB",
-                "synonyms": [
-                  "c. i. u. p. f. m. Up Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHFT CRUZ FM Fort McMurray AB",
-                "synonyms": [
-                  "c. h. f. t. c. r. u. z. f. m. Fort McMurray a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJJM Moose FM Espanola ON",
-                "synonyms": [
-                  "c. j. j. m. Moose f. m. Espanola o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHRN Radio Humsafar Montreal QC",
-                "synonyms": [
-                  "c. h. r. n. Radio Humsafar Montreal q. c."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "CJSW University of Calgary AB",
                 "synonyms": [
                   "c. j. s. w. University of Calgary a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIGL MIX Belleville ON",
-                "synonyms": [
-                  "c. i. g. l. m. i. x. Belleville o. n."
                 ]
               }
             },
@@ -1294,214 +500,9 @@
             },
             {
               "name": {
-                "value": "CIWV FM Wave Vancouver BC",
-                "synonyms": [
-                  "c. i. w. v. f. m. Wave Vancouver b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFMU McMaster University Radio",
-                "synonyms": [
-                  "c. f. m. u. McMaster University Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKWS Fresh Radio Kingston ON",
-                "synonyms": [
-                  "c. k. w. s. Fresh Radio Kingston o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJAX Jack Vancouver BC",
-                "synonyms": [
-                  "c. j. a. x. Jack Vancouver b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFMF Fermont QC",
-                "synonyms": [
-                  "c. f. m. f. Fermont q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFGP Rock Grande Prairie AB",
-                "synonyms": [
-                  "c. f. g. p. Rock Grande Prairie a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIUT",
-                "synonyms": [
-                  "c. i. u. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIAT FM Cat Country Assiniboia SK",
-                "synonyms": [
-                  "c. i. a. t. f. m. Cat Country Assiniboia s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFNV AM Montreal QC",
-                "synonyms": [
-                  "c. f. n. v. a. m. Montreal q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJUV FM Sunny Lacombe AB",
-                "synonyms": [
-                  "c. j. u. v. f. m. Sunny Lacombe a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJOC Classic Hits Lethbridge AB",
-                "synonyms": [
-                  "c. j. o. c. Classic Hits Lethbridge a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFBX The X Thompson Rivers University",
-                "synonyms": [
-                  "c. f. b. x. The X Thompson Rivers University"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHTM Arctic Radio Thompson",
-                "synonyms": [
-                  "c. h. t. m. Arctic Radio Thompson"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CITI",
-                "synonyms": [
-                  "c. i. t. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKJM FM",
-                "synonyms": [
-                  "c. k. j. m. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "CKDV Rewind Radio Prince George BC",
                 "synonyms": [
                   "c. k. d. v. Rewind Radio Prince George b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKLZ FM The Lizard Kelowna BC",
-                "synonyms": [
-                  "c. k. l. z. f. m. The Lizard Kelowna b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Hawk"
-              }
-            },
-            {
-              "name": {
-                "value": "CFQX FM Country Winnipeg MB",
-                "synonyms": [
-                  "c. f. q. x. f. m. Country Winnipeg m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFOB FM The Border Fort Frances ON",
-                "synonyms": [
-                  "c. f. o. b. f. m. The Border Fort Frances o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKMR FM More Country Strathmore AB",
-                "synonyms": [
-                  "c. k. m. r. f. m. More Country Strathmore a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHMN Mountain FM Canmore AB",
-                "synonyms": [
-                  "c. h. m. n. Mountain f. m. Canmore a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFAI FM Edmundston",
-                "synonyms": [
-                  "c. f. a. i. f. m. Edmundston"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKVE FM Cove FM Halifax NS",
-                "synonyms": [
-                  "c. k. v. e. f. m. Cove f. m. Halifax n. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKBF FM BFBS Canada CFB Suffield AB",
-                "synonyms": [
-                  "c. k. b. f. f. m. b. f. b. s. Canada c. f. b. Suffield a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKFX FM Rock North Bay ON",
-                "synonyms": [
-                  "c. k. f. x. f. m. Rock North Bay o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHPO FM Country Portage la Prairie MB",
-                "synonyms": [
-                  "c. h. p. o. f. m. Country Portage la Prairie m. b."
                 ]
               }
             },
@@ -1515,25 +516,382 @@
             },
             {
               "name": {
+                "value": "CHSJ FM Country Saint John NB",
+                "synonyms": [
+                  "c. h. s. j. f. m. Country Saint John n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKVX FM Country Kindersley SK",
+                "synonyms": [
+                  "c. k. v. x. f. m. Country Kindersley s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CITM FM Mix FM Ottawa",
+                "synonyms": [
+                  "c. i. t. m. f. m. Mix f. m. Ottawa"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKGS Hit Country Saguenay QC",
+                "synonyms": [
+                  "c. k. g. s. Hit Country Saguenay q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFBK Moose FM Huntsville ON",
+                "synonyms": [
+                  "c. f. b. k. Moose f. m. Huntsville o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "VOCM",
+                "synonyms": [
+                  "v. o. c. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHOP FM Pickering College Newmarket",
+                "synonyms": [
+                  "c. h. o. p. f. m. Pickering College Newmarket"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHQR Global News Radio",
+                "synonyms": [
+                  "c. h. q. r. Global News Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFMK Big Kingston ON",
+                "synonyms": [
+                  "c. f. m. k. Big Kingston o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKTP FM The Wolf Fredericton NB",
+                "synonyms": [
+                  "c. k. t. p. f. m. The Wolf Fredericton n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKAY Coast FM Nanaimo BC",
+                "synonyms": [
+                  "c. k. a. y. Coast f. m. Nanaimo b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHOD GO FM Cornwall ON",
+                "synonyms": [
+                  "c. h. o. d. g. o. f. m. Cornwall o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIMY FM MyFM Pembroke ON",
+                "synonyms": [
+                  "c. i. m. y. f. m. MyFM Pembroke o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJOJ FM Hits FM Belleville ON",
+                "synonyms": [
+                  "c. j. o. j. f. m. Hits f. m. Belleville o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Montreal",
+                "synonyms": [
+                  "f. m. Montreal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIAT FM Cat Country Assiniboia SK",
+                "synonyms": [
+                  "c. i. a. t. f. m. Cat Country Assiniboia s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJRY Shinefm",
+                "synonyms": [
+                  "c. j. r. y. Shinefm"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFNA Country FM Bonnyville AB",
+                "synonyms": [
+                  "c. f. n. a. Country f. m. Bonnyville a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFDC FM Country Shelburne ON",
+                "synonyms": [
+                  "c. f. d. c. f. m. Country Shelburne o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJLF LIFE Barrie ON",
+                "synonyms": [
+                  "c. j. l. f. l. i. f. e. Barrie o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHMT Country FM Timmins ON",
+                "synonyms": [
+                  "c. h. m. t. Country f. m. Timmins o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJVR FM Melfort",
+                "synonyms": [
+                  "c. j. v. r. f. m. Melfort"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHRM FM Matane QC",
+                "synonyms": [
+                  "c. h. r. m. f. m. Matane q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHPB Moose FM Cochrane ON",
+                "synonyms": [
+                  "c. h. p. b. Moose f. m. Cochrane o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIQC FM The River Campbell River BC",
+                "synonyms": [
+                  "c. i. q. c. f. m. The River Campbell River b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFSL Weyburn SK",
+                "synonyms": [
+                  "c. f. s. l. Weyburn s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJIB FM Beach Radio Vernon BC",
+                "synonyms": [
+                  "c. j. i. b. f. m. Beach Radio Vernon b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHEV FM Valley Radio",
+                "synonyms": [
+                  "c. h. e. v. f. m. Valley Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKQV FM Vermillion Bay ON",
+                "synonyms": [
+                  "c. k. q. v. f. m. Vermillion Bay o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJEL FM Eagle Winkler MB",
+                "synonyms": [
+                  "c. j. e. l. f. m. Eagle Winkler m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIMA FM South Simcoe Alliston ON",
+                "synonyms": [
+                  "c. i. m. a. f. m. South Simcoe Alliston o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKSE Rock Estevan SK",
+                "synonyms": [
+                  "c. k. s. e. Rock Estevan s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJSN Shaunavon SK",
+                "synonyms": [
+                  "c. j. s. n. Shaunavon s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKBG Amherstburg ON",
+                "synonyms": [
+                  "c. k. b. g. Amherstburg o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJRO Carlsbad Spring Ontario",
+                "synonyms": [
+                  "c. j. r. o. Carlsbad Spring Ontario"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Pakistan Toronto"
+              }
+            },
+            {
+              "name": {
+                "value": "CKUA Radio Network",
+                "synonyms": [
+                  "c. k. u. a. Radio Network"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHMB Mainstream Broadcasting Corporation",
+                "synonyms": [
+                  "c. h. m. b. Mainstream Broadcasting Corporation"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKRM Regina SK",
+                "synonyms": [
+                  "c. k. r. m. Regina s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJBB The Train Englehart ON",
+                "synonyms": [
+                  "c. j. b. b. The Train Englehart o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFYX FM Rimouski QC",
+                "synonyms": [
+                  "c. f. y. x. f. m. Rimouski q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKIA Radio Urbaine Quebec City QC",
+                "synonyms": [
+                  "c. k. i. a. Radio Urbaine Quebec City q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJCY Medicine Hat AB",
+                "synonyms": [
+                  "c. j. c. y. Medicine Hat a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKMB KOOL FM Barrie ON",
+                "synonyms": [
+                  "c. k. m. b. k. o. o. l. f. m. Barrie o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHTT KISS Victoria BC",
+                "synonyms": [
+                  "c. h. t. t. k. i. s. s. Victoria b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKLZ FM The Lizard Kelowna BC",
+                "synonyms": [
+                  "c. k. l. z. f. m. The Lizard Kelowna b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHCQ FM Cool Belleville ON",
+                "synonyms": [
+                  "c. h. c. q. f. m. Cool Belleville o. n."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "CHAT FM Medicine Hat AB",
                 "synonyms": [
                   "c. h. a. t. f. m. Medicine Hat a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFPW Coast FM Powell River BC",
-                "synonyms": [
-                  "c. f. p. w. Coast f. m. Powell River b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJRB Boissevain MB",
-                "synonyms": [
-                  "c. j. r. b. Boissevain m. b."
                 ]
               }
             },
@@ -1547,17 +905,9 @@
             },
             {
               "name": {
-                "value": "CFLO FM Mont Laurier Riviere Rouge QC",
+                "value": "CFMM FM Power Prince Albert SK",
                 "synonyms": [
-                  "c. f. l. o. f. m. Mont Laurier Riviere Rouge q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHSJ FM Country Saint John NB",
-                "synonyms": [
-                  "c. h. s. j. f. m. Country Saint John n. b."
+                  "c. f. m. m. f. m. Power Prince Albert s. k."
                 ]
               }
             },
@@ -1579,57 +929,41 @@
             },
             {
               "name": {
-                "value": "CKVX FM Country Kindersley SK",
+                "value": "CKMW FM Country Winkler MB",
                 "synonyms": [
-                  "c. k. v. x. f. m. Country Kindersley s. k."
+                  "c. k. m. w. f. m. Country Winkler m. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFJU Route Kedgewick NB",
+                "value": "CKKS FM Sonic Chilliwack BC",
                 "synonyms": [
-                  "c. f. j. u. Route Kedgewick n. b."
+                  "c. k. k. s. f. m. Sonic Chilliwack b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CIBM FM Riviere du Loup QC",
+                "value": "CKLQ Q Country Brandon MB",
                 "synonyms": [
-                  "c. i. b. m. f. m. Riviere du Loup q. c."
+                  "c. k. l. q. Q Country Brandon m. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFMH FM Local University of New Brunswick",
+                "value": "Faith CHJX",
                 "synonyms": [
-                  "c. f. m. h. f. m. Local University of New Brunswick"
+                  "Faith c. h. j. x."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFRZ FM Walpole Island First Nation ON",
+                "value": "CHDR FM Rewind Radio Cranbrook BC",
                 "synonyms": [
-                  "c. f. r. z. f. m. Walpole Island First Nation o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHJM Mix Saint Georges QC",
-                "synonyms": [
-                  "c. h. j. m. Mix Saint Georges q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJSU FM Sun FM Duncan BC",
-                "synonyms": [
-                  "c. j. s. u. f. m. Sun f. m. Duncan b. c."
+                  "c. h. d. r. f. m. Rewind Radio Cranbrook b. c."
                 ]
               }
             },
@@ -1643,22 +977,6 @@
             },
             {
               "name": {
-                "value": "CHTG FM The Grand Caledonia ON",
-                "synonyms": [
-                  "c. h. t. g. f. m. The Grand Caledonia o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHMT Country FM Timmins ON",
-                "synonyms": [
-                  "c. h. m. t. Country f. m. Timmins o. n."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "CKLM FM The Goat Lloydminster AB",
                 "synonyms": [
                   "c. k. l. m. f. m. The Goat Lloydminster a. b."
@@ -1667,145 +985,65 @@
             },
             {
               "name": {
-                "value": "CJVR FM Melfort",
+                "value": "CION FM Radio Galilee",
                 "synonyms": [
-                  "c. j. v. r. f. m. Melfort"
+                  "c. i. o. n. f. m. Radio Galilee"
                 ]
               }
             },
             {
               "name": {
-                "value": "CJAQ Jack Calgary AB",
+                "value": "CFAR Your Radio Flin Flon",
                 "synonyms": [
-                  "c. j. a. q. Jack Calgary a. b."
+                  "c. f. a. r. Your Radio Flin Flon"
                 ]
               }
             },
             {
               "name": {
-                "value": "CJEM Frontiere FM Edmunston NB",
+                "value": "CKBI Prince Albert SK",
                 "synonyms": [
-                  "c. j. e. m. Frontiere f. m. Edmunston n. b."
+                  "c. k. b. i. Prince Albert s. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "CIMG FM The Eagle Swift Current SK",
+                "value": "CHLB FM Wild Lethbridge AB",
                 "synonyms": [
-                  "c. i. m. g. f. m. The Eagle Swift Current s. k."
+                  "c. h. l. b. f. m. Wild Lethbridge a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFUZ FM Peach City Radio Penticton BC",
+                "value": "CKFT Mix Fort Saskatchewan AB",
                 "synonyms": [
-                  "c. f. u. z. f. m. Peach City Radio Penticton b. c."
+                  "c. k. f. t. Mix Fort Saskatchewan a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CHNV FM The Bridge Nelson BC",
+                "value": "CIDD Carlyle Lake SK",
                 "synonyms": [
-                  "c. h. n. v. f. m. The Bridge Nelson b. c."
+                  "c. i. d. d. Carlyle Lake s. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "CIQC FM The River Campbell River BC",
+                "value": "CJCA The Light",
                 "synonyms": [
-                  "c. i. q. c. f. m. The River Campbell River b. c."
+                  "c. j. c. a. The Light"
                 ]
               }
             },
             {
               "name": {
-                "value": "CKMQ FM Merritt BC",
+                "value": "CKLD Plaisir Thetford Mines QC",
                 "synonyms": [
-                  "c. k. m. q. f. m. Merritt b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKPC Lite",
-                "synonyms": [
-                  "c. k. p. c. Lite"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CISQ Mountain FM Squamish BC",
-                "synonyms": [
-                  "c. i. s. q. Mountain f. m. Squamish b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJWV Oldies FM",
-                "synonyms": [
-                  "c. j. w. v. Oldies f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKVL FM LaSalle QC",
-                "synonyms": [
-                  "c. k. v. l. f. m. LaSalle q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJLM FM O Joliette QC",
-                "synonyms": [
-                  "c. j. l. m. f. m. O Joliette q. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CHBZ Wild Cranbrook BC",
-                "synonyms": [
-                  "c. h. b. z. Wild Cranbrook b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJIB FM Beach Radio Vernon BC",
-                "synonyms": [
-                  "c. j. i. b. f. m. Beach Radio Vernon b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKWV FM The Wave Nanaimo BC",
-                "synonyms": [
-                  "c. k. w. v. f. m. The Wave Nanaimo b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIWN The River Mount Forest ON",
-                "synonyms": [
-                  "c. i. w. n. The River Mount Forest o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKVM La Voix du Témiscamingue",
-                "synonyms": [
-                  "c. k. v. m. La Voix du Témiscamingue"
+                  "c. k. l. d. Plaisir Thetford Mines q. c."
                 ]
               }
             },
@@ -1814,22 +1052,6 @@
                 "value": "CJPG FM Mix Portage la Prairie MB",
                 "synonyms": [
                   "c. j. p. g. f. m. Mix Portage la Prairie m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKUV FM The Eagle Okotoks AB",
-                "synonyms": [
-                  "c. k. u. v. f. m. The Eagle Okotoks a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFBG Moose FM Bracebridge ON",
-                "synonyms": [
-                  "c. f. b. g. Moose f. m. Bracebridge o. n."
                 ]
               }
             },
@@ -1851,25 +1073,9 @@
             },
             {
               "name": {
-                "value": "CFAM Altona MB",
+                "value": "CKCE FM Today Radio Calgary AB",
                 "synonyms": [
-                  "c. f. a. m. Altona m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFIT FM Air Airdrie AB",
-                "synonyms": [
-                  "c. f. i. t. f. m. Air Airdrie a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFBK Moose FM Huntsville ON",
-                "synonyms": [
-                  "c. f. b. k. Moose f. m. Huntsville o. n."
+                  "c. k. c. e. f. m. Today Radio Calgary a. b."
                 ]
               }
             },
@@ -1883,17 +1089,9 @@
             },
             {
               "name": {
-                "value": "CKXL FM Envol FM Saint Boniface MB",
+                "value": "CFRV FM KISS Lethbridge AB",
                 "synonyms": [
-                  "c. k. x. l. f. m. Envol f. m. Saint Boniface m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJSL CJ Estevan SK",
-                "synonyms": [
-                  "c. j. s. l. c. j. Estevan s. k."
+                  "c. f. r. v. f. m. k. i. s. s. Lethbridge a. b."
                 ]
               }
             },
@@ -1907,33 +1105,449 @@
             },
             {
               "name": {
-                "value": "CIKZ Country Kitchener ON",
+                "value": "CFSM FM Cranbrook BC",
                 "synonyms": [
-                  "c. i. k. z. Country Kitchener o. n."
+                  "c. f. s. m. f. m. Cranbrook b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFRU",
+                "value": "CFCR Saskatoon Community Radio",
                 "synonyms": [
-                  "c. f. r. u."
+                  "c. f. c. r. Saskatoon Community Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "CJSN Shaunavon SK",
+                "value": "CHIR FM Gulf Islands Community Radio",
                 "synonyms": [
-                  "c. j. s. n. Shaunavon s. k."
+                  "c. h. i. r. f. m. Gulf Islands Community Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "CHGK FM Day FM Stratford ON",
+                "value": "CJAI Island Radio",
                 "synonyms": [
-                  "c. h. g. k. f. m. Day f. m. Stratford o. n."
+                  "c. j. a. i. Island Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJYC Kool Saint John NB",
+                "synonyms": [
+                  "c. j. y. c. Kool Saint John n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIRV Toronto ON",
+                "synonyms": [
+                  "c. i. r. v. Toronto o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHEZ",
+                "synonyms": [
+                  "c. h. e. z."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKHZ FM Hot Country Halifax NS",
+                "synonyms": [
+                  "c. k. h. z. f. m. Hot Country Halifax n. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHAB Moose Jaw SK",
+                "synonyms": [
+                  "c. h. a. b. Moose Jaw s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Moose FM Haliburton CFZN",
+                "synonyms": [
+                  "Moose f. m. Haliburton c. f. z. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIOC Ocean Victoria BC",
+                "synonyms": [
+                  "c. i. o. c. Ocean Victoria b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJJM Moose FM Espanola ON",
+                "synonyms": [
+                  "c. j. j. m. Moose f. m. Espanola o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKQC Country Abbotsford BC",
+                "synonyms": [
+                  "c. k. q. c. Country Abbotsford b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIWV FM Wave Vancouver BC",
+                "synonyms": [
+                  "c. i. w. v. f. m. Wave Vancouver b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CILG FM Country Moose Jaw SK",
+                "synonyms": [
+                  "c. i. l. g. f. m. Country Moose Jaw s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIXX The X London",
+                "synonyms": [
+                  "c. i. x. x. The X London"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJNB Saskatchewan Country",
+                "synonyms": [
+                  "c. j. n. b. Saskatchewan Country"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CITI",
+                "synonyms": [
+                  "c. i. t. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKJM FM",
+                "synonyms": [
+                  "c. k. j. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKGN Kapuskasing",
+                "synonyms": [
+                  "c. k. g. n. Kapuskasing"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFQX FM Country Winnipeg MB",
+                "synonyms": [
+                  "c. f. q. x. f. m. Country Winnipeg m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFAI FM Edmundston",
+                "synonyms": [
+                  "c. f. a. i. f. m. Edmundston"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKMR FM More Country Strathmore AB",
+                "synonyms": [
+                  "c. k. m. r. f. m. More Country Strathmore a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHNC FM New Carlisle",
+                "synonyms": [
+                  "c. h. n. c. f. m. New Carlisle"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKBF FM BFBS Canada CFB Suffield AB",
+                "synonyms": [
+                  "c. k. b. f. f. m. b. f. b. s. Canada c. f. b. Suffield a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJMX FM KISS Sudbury ON",
+                "synonyms": [
+                  "c. j. m. x. f. m. k. i. s. s. Sudbury o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKFX FM Rock North Bay ON",
+                "synonyms": [
+                  "c. k. f. x. f. m. Rock North Bay o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFPW Coast FM Powell River BC",
+                "synonyms": [
+                  "c. f. p. w. Coast f. m. Powell River b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKMO Orangeville ON",
+                "synonyms": [
+                  "c. k. m. o. Orangeville o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CINB FM",
+                "synonyms": [
+                  "c. i. n. b. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKNO FM Now Edmonton AB",
+                "synonyms": [
+                  "c. k. n. o. f. m. Now Edmonton a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKWD FM Wild Calgary AB",
+                "synonyms": [
+                  "c. k. w. d. f. m. Wild Calgary a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJLI The Light",
+                "synonyms": [
+                  "c. j. l. i. The Light"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHWK FM JR Country Chilliwack BC",
+                "synonyms": [
+                  "c. h. w. k. f. m. j. r. Country Chilliwack b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJNS FM Meadow Lake SK",
+                "synonyms": [
+                  "c. j. n. s. f. m. Meadow Lake s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJXR Country Steinbach MB",
+                "synonyms": [
+                  "c. j. x. r. Country Steinbach m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIDG FM Rebel Ottawa ON",
+                "synonyms": [
+                  "c. i. d. g. f. m. Rebel Ottawa o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFXN Jet FM North Bay ON",
+                "synonyms": [
+                  "c. f. x. n. Jet f. m. North Bay o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJGB FM LITE Meaford ON",
+                "synonyms": [
+                  "c. j. g. b. f. m. l. i. t. e. Meaford o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKDR FM Dryden ON",
+                "synonyms": [
+                  "c. k. d. r. f. m. Dryden o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIMG FM The Eagle Swift Current SK",
+                "synonyms": [
+                  "c. i. m. g. f. m. The Eagle Swift Current s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CISQ Mountain FM Squamish BC",
+                "synonyms": [
+                  "c. i. s. q. Mountain f. m. Squamish b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKLK FM The Lake Grimsby ON",
+                "synonyms": [
+                  "c. k. l. k. f. m. The Lake Grimsby o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKMN FM",
+                "synonyms": [
+                  "c. k. m. n. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFCP Jet FM Courtenay BC",
+                "synonyms": [
+                  "c. f. c. p. Jet f. m. Courtenay b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHUB FM Big Red Deer AB",
+                "synonyms": [
+                  "c. h. u. b. f. m. Big Red Deer a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHWY FM Big Weyburn SK",
+                "synonyms": [
+                  "c. h. w. y. f. m. Big Weyburn s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIKT FM Rewind Radio",
+                "synonyms": [
+                  "c. i. k. t. f. m. Rewind Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJQQ Rock Timmins ON",
+                "synonyms": [
+                  "c. j. q. q. Rock Timmins o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHBO Bolt FM Humboldt SK",
+                "synonyms": [
+                  "c. h. b. o. Bolt f. m. Humboldt s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKAP Moose FM Kapuskasing ON",
+                "synonyms": [
+                  "c. k. a. p. Moose f. m. Kapuskasing o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHPD De Brigj Radio Aylmer ON",
+                "synonyms": [
+                  "c. h. p. d. De Brigj Radio Aylmer o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKRO FM Radio Péninsule",
+                "synonyms": [
+                  "c. k. r. o. f. m. Radio Péninsule"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJAR Arctic Radio The Pas",
+                "synonyms": [
+                  "c. j. a. r. Arctic Radio The Pas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKJS",
+                "synonyms": [
+                  "c. k. j. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKXS FM",
+                "synonyms": [
+                  "c. k. x. s. f. m."
                 ]
               }
             },
@@ -1947,33 +1561,9 @@
             },
             {
               "name": {
-                "value": "CKBG Amherstburg ON",
-                "synonyms": [
-                  "c. k. b. g. Amherstburg o. n."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "CIUX FM Hits Uxbridge ON",
                 "synonyms": [
                   "c. i. u. x. f. m. Hits Uxbridge o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKDM Dauphin Manitoba",
-                "synonyms": [
-                  "c. k. d. m. Dauphin Manitoba"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKDU FM",
-                "synonyms": [
-                  "c. k. d. u. f. m."
                 ]
               }
             },
@@ -1987,17 +1577,630 @@
             },
             {
               "name": {
-                "value": "CJML FM FM Milton ON",
+                "value": "CHMS Moose FM Bancroft",
                 "synonyms": [
-                  "c. j. m. l. f. m. f. m. Milton o. n."
+                  "c. h. m. s. Moose f. m. Bancroft"
                 ]
               }
             },
             {
               "name": {
-                "value": "CHOP FM Pickering College Newmarket",
+                "value": "CJUK FM The Bay Thunder Bay ON",
                 "synonyms": [
-                  "c. h. o. p. f. m. Pickering College Newmarket"
+                  "c. j. u. k. f. m. The Bay Thunder Bay o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFCH Country North Bay ON",
+                "synonyms": [
+                  "c. f. c. h. Country North Bay o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJCB Sydney NS",
+                "synonyms": [
+                  "c. j. c. b. Sydney n. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJRW Spud FM Summerside PE",
+                "synonyms": [
+                  "c. j. r. w. Spud f. m. Summerside p. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIUT",
+                "synonyms": [
+                  "c. i. u. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHOC",
+                "synonyms": [
+                  "c. h. o. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJOC Classic Hits Lethbridge AB",
+                "synonyms": [
+                  "c. j. o. c. Classic Hits Lethbridge a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHLC FM Baie Comeau",
+                "synonyms": [
+                  "c. h. l. c. f. m. Baie Comeau"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKCL FM Classical Winnipeg MB",
+                "synonyms": [
+                  "c. k. c. l. f. m. Classical Winnipeg m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJKL FM Kirkland Lake ON",
+                "synonyms": [
+                  "c. j. k. l. f. m. Kirkland Lake o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJCD FM True North FM Yellowknife NT",
+                "synonyms": [
+                  "c. j. c. d. f. m. True North f. m. Yellowknife n. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHBW Rewind Radio",
+                "synonyms": [
+                  "c. h. b. w. Rewind Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHWF FM The Wolf Nanaimo BC",
+                "synonyms": [
+                  "c. h. w. f. f. m. The Wolf Nanaimo b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJHD Beach Radio North Battleford SK",
+                "synonyms": [
+                  "c. j. h. d. Beach Radio North Battleford s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKPP Moose FM Prescott ON",
+                "synonyms": [
+                  "c. k. p. p. Moose f. m. Prescott o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKNI The Bend Moncton NB",
+                "synonyms": [
+                  "c. k. n. i. The Bend Moncton n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHQX FM Beach Radio Prince Albert SK",
+                "synonyms": [
+                  "c. h. q. x. f. m. Beach Radio Prince Albert s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHJM Mix Saint Georges QC",
+                "synonyms": [
+                  "c. h. j. m. Mix Saint Georges q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CICW FM The Grand",
+                "synonyms": [
+                  "c. i. c. w. f. m. The Grand"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJEM Frontiere FM Edmunston NB",
+                "synonyms": [
+                  "c. j. e. m. Frontiere f. m. Edmunston n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFRY Portage La Prairie MB",
+                "synonyms": [
+                  "c. f. r. y. Portage La Prairie m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKBD Day FM Lethbridge AB",
+                "synonyms": [
+                  "c. k. b. d. Day f. m. Lethbridge a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIXM FM Whitecourt AB",
+                "synonyms": [
+                  "c. i. x. m. f. m. Whitecourt a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKNW",
+                "synonyms": [
+                  "c. k. n. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHNV FM The Bridge Nelson BC",
+                "synonyms": [
+                  "c. h. n. v. f. m. The Bridge Nelson b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIMS FM Balmoral",
+                "synonyms": [
+                  "c. i. m. s. f. m. Balmoral"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFBO Plus Dieppe NB",
+                "synonyms": [
+                  "c. f. b. o. Plus Dieppe n. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHHR FM MHz",
+                "synonyms": [
+                  "c. h. h. r. f. m. MHz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKVL FM LaSalle QC",
+                "synonyms": [
+                  "c. k. v. l. f. m. LaSalle q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHBZ Wild Cranbrook BC",
+                "synonyms": [
+                  "c. h. b. z. Wild Cranbrook b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJCQ FM North Battleford SK",
+                "synonyms": [
+                  "c. j. c. q. f. m. North Battleford s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIVH FM The Goat Vanderhoof BC",
+                "synonyms": [
+                  "c. i. v. h. f. m. The Goat Vanderhoof b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIKZ Country Kitchener ON",
+                "synonyms": [
+                  "c. i. k. z. Country Kitchener o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJSF",
+                "synonyms": [
+                  "c. j. s. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFOI Foi FM Québec City Québec",
+                "synonyms": [
+                  "c. f. o. i. Foi f. m. Québec City Québec"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJRK FM East FM Toronto ON",
+                "synonyms": [
+                  "c. j. r. k. f. m. East f. m. Toronto o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHUM TSN Toronto",
+                "synonyms": [
+                  "c. h. u. m. t. s. n. Toronto"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJRQ FM Rock Sudbury ON",
+                "synonyms": [
+                  "c. j. r. q. f. m. Rock Sudbury o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKBT The Beat Kitchener ON",
+                "synonyms": [
+                  "c. k. b. t. The Beat Kitchener o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio VM",
+                "synonyms": [
+                  "Radio v. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHAH My Radio Edmonton AB",
+                "synonyms": [
+                  "c. h. a. h. My Radio Edmonton a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKAU FM Radio Kushapetsheken",
+                "synonyms": [
+                  "c. k. a. u. f. m. Radio Kushapetsheken"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKMH Rock Medicine Hat AB",
+                "synonyms": [
+                  "c. k. m. h. Rock Medicine Hat a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKOB FM Mauricie Trois Rivieres QC",
+                "synonyms": [
+                  "c. k. o. b. f. m. Mauricie Trois Rivieres q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHFM Calgary AB",
+                "synonyms": [
+                  "c. h. f. m. Calgary a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKSR Star Chilliwack BC",
+                "synonyms": [
+                  "c. k. s. r. Star Chilliwack b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHYK Le Loup Timmins",
+                "synonyms": [
+                  "c. h. y. k. Le Loup Timmins"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHTM Arctic Radio Thompson",
+                "synonyms": [
+                  "c. h. t. m. Arctic Radio Thompson"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHBN FM KISS Edmonton AB",
+                "synonyms": [
+                  "c. h. b. n. f. m. k. i. s. s. Edmonton a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHST FM Jack London ON",
+                "synonyms": [
+                  "c. h. s. t. f. m. Jack London o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Hawk"
+              }
+            },
+            {
+              "name": {
+                "value": "CKVE FM Cove FM Halifax NS",
+                "synonyms": [
+                  "c. k. v. e. f. m. Cove f. m. Halifax n. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHUR FM KISS North Bay ON",
+                "synonyms": [
+                  "c. h. u. r. f. m. k. i. s. s. North Bay o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJXX FM Big Country Grand Prairie AB",
+                "synonyms": [
+                  "c. j. x. x. f. m. Big Country Grand Prairie a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHAS FM KISS Sault Ste Marie ON",
+                "synonyms": [
+                  "c. h. a. s. f. m. k. i. s. s. Sault Ste Marie o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CIBW Big West Country",
+                "synonyms": [
+                  "c. i. b. w. Big West Country"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHVN FM",
+                "synonyms": [
+                  "c. h. v. n. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKDJ FM Algonquin College Ottawa ON",
+                "synonyms": [
+                  "c. k. d. j. f. m. Algonquin College Ottawa o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJBZ FM B Lethbridge AB",
+                "synonyms": [
+                  "c. j. b. z. f. m. B Lethbridge a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFTA Tantramar FM Amherst NS",
+                "synonyms": [
+                  "c. f. t. a. Tantramar f. m. Amherst n. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CILT FM Mix Steinbach MB",
+                "synonyms": [
+                  "c. i. l. t. f. m. Mix Steinbach m. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKMQ FM Merritt BC",
+                "synonyms": [
+                  "c. k. m. q. f. m. Merritt b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CJLM FM O Joliette QC",
+                "synonyms": [
+                  "c. j. l. m. f. m. O Joliette q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFXO FM Sun Country High River AB",
+                "synonyms": [
+                  "c. f. x. o. f. m. Sun Country High River a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKWV FM The Wave Nanaimo BC",
+                "synonyms": [
+                  "c. k. w. v. f. m. The Wave Nanaimo b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFDA Victoriaville QC",
+                "synonyms": [
+                  "c. f. d. a. Victoriaville q. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKUV FM The Eagle Okotoks AB",
+                "synonyms": [
+                  "c. k. u. v. f. m. The Eagle Okotoks a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFBG Moose FM Bracebridge ON",
+                "synonyms": [
+                  "c. f. b. g. Moose f. m. Bracebridge o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKSW Swift Current SK",
+                "synonyms": [
+                  "c. k. s. w. Swift Current s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFIT FM Air Airdrie AB",
+                "synonyms": [
+                  "c. f. i. t. f. m. Air Airdrie a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKRC FM Magic Weyburn SK",
+                "synonyms": [
+                  "c. k. r. c. f. m. Magic Weyburn s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFRU",
+                "synonyms": [
+                  "c. f. r. u."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKWW",
+                "synonyms": [
+                  "c. k. w. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHGK FM Day FM Stratford ON",
+                "synonyms": [
+                  "c. h. g. k. f. m. Day f. m. Stratford o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHQC FM FM",
+                "synonyms": [
+                  "c. h. q. c. f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CILE FM",
+                "synonyms": [
+                  "c. i. l. e. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WKND",
+                "synonyms": [
+                  "w. k. n. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Viva Rimouski CJOI FM",
+                "synonyms": [
+                  "Viva Rimouski c. j. o. i. f. m."
                 ]
               }
             },
@@ -2019,14 +2222,6 @@
             },
             {
               "name": {
-                "value": "CHMS Moose FM Bancroft",
-                "synonyms": [
-                  "c. h. m. s. Moose f. m. Bancroft"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "CIPU Shubie FM Sipekne'katik Shubencadie Nova Scotia",
                 "synonyms": [
                   "c. i. p. u. Shubie f. m. Sipekne'katik Shubencadie Nova Scotia"
@@ -2035,265 +2230,25 @@
             },
             {
               "name": {
-                "value": "CISB Sandy Bay Manitoba",
+                "value": "CHKT FairChild",
                 "synonyms": [
-                  "c. i. s. b. Sandy Bay Manitoba"
+                  "c. h. k. t. FairChild"
                 ]
               }
             },
             {
               "name": {
-                "value": "CJRO Carlsbad Spring Ontario",
+                "value": "CFMI Rock New Westminster BC",
                 "synonyms": [
-                  "c. j. r. o. Carlsbad Spring Ontario"
+                  "c. f. m. i. Rock New Westminster b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKYC Country Owen Sound ON",
+                "value": "CKWM Magic Kentville NS",
                 "synonyms": [
-                  "c. k. y. c. Country Owen Sound o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFCO Country",
-                "synonyms": [
-                  "c. f. c. o. Country"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFVR Mix Fort McMurray AB",
-                "synonyms": [
-                  "c. f. v. r. Mix Fort McMurray a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJDJ Rock Saskatoon SK",
-                "synonyms": [
-                  "c. j. d. j. Rock Saskatoon s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKCK Jack FM Regina SK",
-                "synonyms": [
-                  "c. k. c. k. Jack f. m. Regina s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKEA CRUZ FM Edmonton AB",
-                "synonyms": [
-                  "c. k. e. a. c. r. u. z. f. m. Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKTB News Talk",
-                "synonyms": [
-                  "c. k. t. b. News Talk"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJWW Country Saskatoon SK",
-                "synonyms": [
-                  "c. j. w. w. Country Saskatoon s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKDK Country Woodstock ON",
-                "synonyms": [
-                  "c. k. d. k. Country Woodstock o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKQB JUMP Ottawa ON",
-                "synonyms": [
-                  "c. k. q. b. j. u. m. p. Ottawa o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJKX New Country FM",
-                "synonyms": [
-                  "c. j. k. x. New Country f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKLO Classic Rock FM London ON",
-                "synonyms": [
-                  "c. k. l. o. Classic Rock f. m. London o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKRM Regina SK",
-                "synonyms": [
-                  "c. k. r. m. Regina s. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKLB Yellowknife NT",
-                "synonyms": [
-                  "c. k. l. b. Yellowknife n. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJOY Greatest Hits Guelph ON",
-                "synonyms": [
-                  "c. j. o. y. Greatest Hits Guelph o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJSR University of Alberta Edmonton AB",
-                "synonyms": [
-                  "c. j. s. r. University of Alberta Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJBB The Train Englehart ON",
-                "synonyms": [
-                  "c. j. b. b. The Train Englehart o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFAN The River Miramichi NB",
-                "synonyms": [
-                  "c. f. a. n. The River Miramichi n. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJSP CJWF Windsor's Country Leamington ON",
-                "synonyms": [
-                  "c. j. s. p. c. j. w. f. Windsor's Country Leamington o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CISF Pulse FM Surrey BC",
-                "synonyms": [
-                  "c. i. s. f. Pulse f. m. Surrey b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJBQ Belleville ON",
-                "synonyms": [
-                  "c. j. b. q. Belleville o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKRW The Rush Whitehorse YT",
-                "synonyms": [
-                  "c. k. r. w. The Rush Whitehorse y. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJSS Boom Cornwall ON",
-                "synonyms": [
-                  "c. j. s. s. Boom Cornwall o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJRP FM Alive FM Saint John Canada",
-                "synonyms": [
-                  "c. j. r. p. f. m. Alive f. m. Saint John Canada"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFRO Vancouver Cooperative Radio",
-                "synonyms": [
-                  "c. f. r. o. Vancouver Cooperative Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CFFF Trent Radio Peterborough ON",
-                "synonyms": [
-                  "c. f. f. f. Trent Radio Peterborough o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CIRV Toronto ON",
-                "synonyms": [
-                  "c. i. r. v. Toronto o. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJCB Sydney NS",
-                "synonyms": [
-                  "c. j. c. b. Sydney n. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJQC Queen's County Community Radio",
-                "synonyms": [
-                  "c. j. q. c. Queen's County Community Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CJNW Hot Edmonton AB",
-                "synonyms": [
-                  "c. j. n. w. Hot Edmonton a. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CKLW AM Windsor ON",
-                "synonyms": [
-                  "c. k. l. w. a. m. Windsor o. n."
+                  "c. k. w. m. Magic Kentville n. s."
                 ]
               }
             },
@@ -2307,201 +2262,249 @@
             },
             {
               "name": {
-                "value": "Valley Heritage Radio CJHR",
+                "value": "CIUP FM Up Edmonton AB",
                 "synonyms": [
-                  "Valley Heritage Radio c. j. h. r."
+                  "c. i. u. p. f. m. Up Edmonton a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CIHR Heart FM Woodstock ON",
+                "value": "CKY KISS Winnipeg MB",
                 "synonyms": [
-                  "c. i. h. r. Heart f. m. Woodstock o. n."
+                  "c. k. y. k. i. s. s. Winnipeg m. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CHFX FX Halifax NS",
+                "value": "CHFG Cree Radio Chisasibi QC",
                 "synonyms": [
-                  "c. h. f. x. f. x. Halifax n. s."
+                  "c. h. f. g. Cree Radio Chisasibi q. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKDO Oshawa ON",
+                "value": "CFGP Rock Grande Prairie AB",
                 "synonyms": [
-                  "c. k. d. o. Oshawa o. n."
+                  "c. f. g. p. Rock Grande Prairie a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CJMK Cool FM Saskatoon SK",
+                "value": "CJRX Rock Lethbridge AB",
                 "synonyms": [
-                  "c. j. m. k. Cool f. m. Saskatoon s. k."
+                  "c. j. r. x. Rock Lethbridge a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CJRW Spud FM Summerside PE",
+                "value": "CHMN Mountain FM Canmore AB",
                 "synonyms": [
-                  "c. j. r. w. Spud f. m. Summerside p. e."
+                  "c. h. m. n. Mountain f. m. Canmore a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CJDV Dave Rocks Kitchener ON",
+                "value": "CKVV Juice FM Kemptville ON",
                 "synonyms": [
-                  "c. j. d. v. Dave Rocks Kitchener o. n."
+                  "c. k. v. v. Juice f. m. Kemptville o. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "CHLQ Charlottetown PE",
+                "value": "CFLX La radio communautaire de l'estrie",
                 "synonyms": [
-                  "c. h. l. q. Charlottetown p. e."
+                  "c. f. l. x. La radio communautaire de l'estrie"
                 ]
               }
             },
             {
               "name": {
-                "value": "CIZL Regina SK",
+                "value": "CFDV FM Rewind Radio",
                 "synonyms": [
-                  "c. i. z. l. Regina s. k."
+                  "c. f. d. v. f. m. Rewind Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "CKLU Laurentian University",
+                "value": "CKQQ FM Beach Radio Kelowna BC",
                 "synonyms": [
-                  "c. k. l. u. Laurentian University"
+                  "c. k. q. q. f. m. Beach Radio Kelowna b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKPK FM Vancouver BC",
+                "value": "CHYM",
                 "synonyms": [
-                  "c. k. p. k. f. m. Vancouver b. c."
+                  "c. h. y. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKUW University of Winnipeg MB",
+                "value": "CFRZ FM Walpole Island First Nation ON",
                 "synonyms": [
-                  "c. k. u. w. University of Winnipeg m. b."
+                  "c. f. r. z. f. m. Walpole Island First Nation o. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "CFLZ FM More FM Fort Erie ON",
+                "value": "CJAW FM Mix Moose Jaw SK",
                 "synonyms": [
-                  "c. f. l. z. f. m. More f. m. Fort Erie o. n."
+                  "c. j. a. w. f. m. Mix Moose Jaw s. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "CJSB Swan River MB",
+                "value": "CKJH Beach Radio Melfort SK",
                 "synonyms": [
-                  "c. j. s. b. Swan River m. b."
+                  "c. k. j. h. Beach Radio Melfort s. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKMH Rock Medicine Hat AB",
+                "value": "CFRC FM Kingston",
                 "synonyms": [
-                  "c. k. m. h. Rock Medicine Hat a. b."
+                  "c. f. r. c. f. m. Kingston"
                 ]
               }
             },
             {
               "name": {
-                "value": "CFGX Sarnia ON",
+                "value": "CJRL FM The Lake Kenora ON",
                 "synonyms": [
-                  "c. f. g. x. Sarnia o. n."
+                  "c. j. r. l. f. m. The Lake Kenora o. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKGE The Rock Oshawa ON",
+                "value": "CFSF Moose FM Sturgeon Falls ON",
                 "synonyms": [
-                  "c. k. g. e. The Rock Oshawa o. n."
+                  "c. f. s. f. Moose f. m. Sturgeon Falls o. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "CKPR Thunder Bay ON",
+                "value": "CFMY FM My Medicine Hat AB",
                 "synonyms": [
-                  "c. k. p. r. Thunder Bay o. n."
+                  "c. f. m. y. f. m. My Medicine Hat a. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CHOD GO FM Cornwall ON",
+                "value": "CKQR FM The Goat Castlegar BC",
                 "synonyms": [
-                  "c. h. o. d. g. o. f. m. Cornwall o. n."
+                  "c. k. q. r. f. m. The Goat Castlegar b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CIUR FM Now Country Winnipeg MB",
+                "value": "CKBZ FM B Kamloops BC",
                 "synonyms": [
-                  "c. i. u. r. f. m. Now Country Winnipeg m. b."
+                  "c. k. b. z. f. m. B Kamloops b. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "CJGX Yorkton SK",
+                "value": "CKDM Dauphin Manitoba",
                 "synonyms": [
-                  "c. j. g. x. Yorkton s. k."
+                  "c. k. d. m. Dauphin Manitoba"
                 ]
               }
             },
             {
               "name": {
-                "value": "CKDH Amherst NS",
+                "value": "CISB Sandy Bay Manitoba",
                 "synonyms": [
-                  "c. k. d. h. Amherst n. s."
+                  "c. i. s. b. Sandy Bay Manitoba"
                 ]
               }
             },
             {
               "name": {
-                "value": "CKNX AM Wingham ON",
+                "value": "CJOB Winnipeg MB",
                 "synonyms": [
-                  "c. k. n. x. a. m. Wingham o. n."
+                  "c. j. o. b. Winnipeg m. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "CIOK K Saint John NB",
+                "value": "CHYZ Universite Laval",
                 "synonyms": [
-                  "c. i. o. k. K Saint John n. b."
+                  "c. h. y. z. Universite Laval"
                 ]
               }
             },
             {
               "name": {
-                "value": "CJCY Medicine Hat AB",
+                "value": "CKQB JUMP Ottawa ON",
                 "synonyms": [
-                  "c. j. c. y. Medicine Hat a. b."
+                  "c. k. q. b. j. u. m. p. Ottawa o. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFMC Saskatoon SK",
+                "synonyms": [
+                  "c. f. m. c. Saskatoon s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFCY Charlottetown PE",
+                "synonyms": [
+                  "c. f. c. y. Charlottetown p. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CFWF The Wolf Regina SK",
+                "synonyms": [
+                  "c. f. w. f. The Wolf Regina s. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKWF The Wolf Peterborough",
+                "synonyms": [
+                  "c. k. w. f. The Wolf Peterborough"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CHOZ FM OZ FM St John's NL",
+                "synonyms": [
+                  "c. h. o. z. f. m. o. z. f. m. St John's n. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CKBN VIA FM Bécancour QC",
+                "synonyms": [
+                  "c. k. b. n. v. i. a. f. m. Bécancour q. c."
                 ]
               }
             }

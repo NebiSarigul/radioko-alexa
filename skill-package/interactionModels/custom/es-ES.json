@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radioko",
+      "invocationName": "radios del mundo",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -142,11 +142,6 @@
             },
             {
               "name": {
-                "value": "Radio Todo noticias"
-              }
-            },
-            {
-              "name": {
                 "value": "ONDA CERO",
                 "synonyms": [
                   "o. n. d. a. c. e. r. o."
@@ -155,35 +150,12 @@
             },
             {
               "name": {
+                "value": "Radio Todo noticias"
+              }
+            },
+            {
+              "name": {
                 "value": "Cadena Dial"
-              }
-            },
-            {
-              "name": {
-                "value": "Los Dance"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Global Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Kiss FM España",
-                "synonyms": [
-                  "Kiss f. m. España"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Malaga"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Marca"
               }
             },
             {
@@ -196,15 +168,38 @@
             },
             {
               "name": {
-                "value": "Loca FM",
+                "value": "Los Dance"
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss FM España",
                 "synonyms": [
-                  "Loca f. m."
+                  "Kiss f. m. España"
                 ]
               }
             },
             {
               "name": {
-                "value": "Radiolé"
+                "value": "Radio Marca"
+              }
+            },
+            {
+              "name": {
+                "value": "Ibiza Global Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Malaga"
+              }
+            },
+            {
+              "name": {
+                "value": "RNE Radio",
+                "synonyms": [
+                  "r. n. e. Radio"
+                ]
               }
             },
             {
@@ -217,6 +212,11 @@
             },
             {
               "name": {
+                "value": "Radiolé"
+              }
+            },
+            {
+              "name": {
                 "value": "COPE Cartagena",
                 "synonyms": [
                   "c. o. p. e. Cartagena"
@@ -225,9 +225,24 @@
             },
             {
               "name": {
-                "value": "RNE Radio",
+                "value": "Radio Marca Barcelona"
+              }
+            },
+            {
+              "name": {
+                "value": "Catalunya Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser"
+              }
+            },
+            {
+              "name": {
+                "value": "Loca FM",
                 "synonyms": [
-                  "r. n. e. Radio"
+                  "Loca f. m."
                 ]
               }
             },
@@ -241,7 +256,7 @@
             },
             {
               "name": {
-                "value": "Catalunya Radio"
+                "value": "Radio María España"
               }
             },
             {
@@ -254,32 +269,12 @@
             },
             {
               "name": {
-                "value": "MegaStarFM"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio María España"
-              }
-            },
-            {
-              "name": {
-                "value": "Canal Fiesta Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Marca Barcelona"
-              }
-            },
-            {
-              "name": {
                 "value": "Onda Cero Sevilla"
+              }
+            },
+            {
+              "name": {
+                "value": "MegaStarFM"
               }
             },
             {
@@ -292,259 +287,17 @@
             },
             {
               "name": {
+                "value": "Canal Fiesta Radio"
+              }
+            },
+            {
+              "name": {
                 "value": "Radio Exterior de España"
               }
             },
             {
               "name": {
-                "value": "Cadena SER Coruña",
-                "synonyms": [
-                  "Cadena s. e. r. Coruña"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Zaragoza",
-                "synonyms": [
-                  "r. n. e. Zaragoza"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Valencia"
-              }
-            },
-            {
-              "name": {
-                "value": "Flamenco Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Albacete",
-                "synonyms": [
-                  "c. o. p. e. Albacete"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Euskadi Irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Gijón"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena SER Radio Vigo",
-                "synonyms": [
-                  "Cadena s. e. r. Radio Vigo"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Gijón",
-                "synonyms": [
-                  "c. o. p. e. Gijón"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "OndaCERO Murcia"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Euskadi"
-              }
-            },
-            {
-              "name": {
-                "value": "Gaztea Irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Canal Sur Radio Sevilla"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Las Palmas"
-              }
-            },
-            {
-              "name": {
-                "value": "SER Radio Zaragoza",
-                "synonyms": [
-                  "s. e. r. Radio Zaragoza"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Bilbao"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Cádiz"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Clásica"
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Ràdio",
-                "synonyms": [
-                  "r. n. e. Ràdio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "OndaCero Mallorca"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Intereconomía"
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Valencia",
-                "synonyms": [
-                  "c. o. p. e. Valencia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Ondacero Granada"
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Tenerife",
-                "synonyms": [
-                  "c. o. p. e. Tenerife"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Andalucía Información Sevilla"
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Murcia",
-                "synonyms": [
-                  "r. n. e. Murcia"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Onda Cero Huelva"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Flaixbac"
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Alicante",
-                "synonyms": [
-                  "c. o. p. e. Alicante"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Santiago de Compostela"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Vigo"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Radio León"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena SER Pontevedra",
-                "synonyms": [
-                  "Cadena s. e. r. Pontevedra"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Alzira ràdio FM",
-                "synonyms": [
-                  "Alzira ràdio f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Canal Sur radio Granada"
-              }
-            },
-            {
-              "name": {
-                "value": "Los Sur"
-              }
-            },
-            {
-              "name": {
-                "value": "Ondacero Cartagena"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero A Coruña"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Radio Galicia"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Barcelona"
-              }
-            },
-            {
-              "name": {
-                "value": "Euskalerria Irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena SER Radio San Sebastián",
-                "synonyms": [
-                  "Cadena s. e. r. Radio San Sebastián"
-                ]
               }
             },
             {
@@ -557,33 +310,28 @@
             },
             {
               "name": {
-                "value": "À Punt"
+                "value": "Onda Cero Barcelona"
               }
             },
             {
               "name": {
-                "value": "Onda Cero Badajoz"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena SER Radio Salamanca",
+                "value": "Cadena SER Coruña",
                 "synonyms": [
-                  "Cadena s. e. r. Radio Salamanca"
+                  "Cadena s. e. r. Coruña"
                 ]
               }
             },
             {
               "name": {
-                "value": "Cadena SER Jaén",
-                "synonyms": [
-                  "Cadena s. e. r. Jaén"
-                ]
+                "value": "Onda Cero Valencia"
               }
             },
             {
               "name": {
-                "value": "OndaCero Castellón"
+                "value": "Cadena SER Radio Vigo",
+                "synonyms": [
+                  "Cadena s. e. r. Radio Vigo"
+                ]
               }
             },
             {
@@ -596,10 +344,149 @@
             },
             {
               "name": {
-                "value": "Cadena SER Extremadura",
+                "value": "Radio Euskadi"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Cádiz"
+              }
+            },
+            {
+              "name": {
+                "value": "Ondacero Granada"
+              }
+            },
+            {
+              "name": {
+                "value": "Los Sur"
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Valencia",
                 "synonyms": [
-                  "Cadena s. e. r. Extremadura"
+                  "c. o. p. e. Valencia"
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Bilbao"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Las Palmas"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Vigo"
+              }
+            },
+            {
+              "name": {
+                "value": "Euskadi Irratia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Galega"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Las Palmas"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Jaén",
+                "synonyms": [
+                  "Cadena s. e. r. Jaén"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Radio San Sebastián",
+                "synonyms": [
+                  "Cadena s. e. r. Radio San Sebastián"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "À Punt"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Intereconomía"
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Albacete",
+                "synonyms": [
+                  "c. o. p. e. Albacete"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RNE Murcia",
+                "synonyms": [
+                  "r. n. e. Murcia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Pontevedra",
+                "synonyms": [
+                  "Cadena s. e. r. Pontevedra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Alicante",
+                "synonyms": [
+                  "c. o. p. e. Alicante"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Europa FM",
+                "synonyms": [
+                  "Europa f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Flamenco Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "RNE Zaragoza",
+                "synonyms": [
+                  "r. n. e. Zaragoza"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Tenerife"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Gijón"
               }
             },
             {
@@ -609,15 +496,76 @@
             },
             {
               "name": {
-                "value": "Cadena SER Palencia",
+                "value": "Cadena SER Radio Ferrol",
                 "synonyms": [
-                  "Cadena s. e. r. Palencia"
+                  "Cadena s. e. r. Radio Ferrol"
                 ]
               }
             },
             {
               "name": {
                 "value": "Onda Madrid"
+              }
+            },
+            {
+              "name": {
+                "value": "RNE Ràdio",
+                "synonyms": [
+                  "r. n. e. Ràdio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Canal Sur radio Granada"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Córdoba"
+              }
+            },
+            {
+              "name": {
+                "value": "Ser Soria"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Radio Nordes"
+              }
+            },
+            {
+              "name": {
+                "value": "Canal Sur Radio Sevilla"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Santiago de Compostela"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Zaragoza"
+              }
+            },
+            {
+              "name": {
+                "value": "Eguzki Irratia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Cantabria"
+              }
+            },
+            {
+              "name": {
+                "value": "SER Catalunya",
+                "synonyms": [
+                  "s. e. r. Catalunya"
+                ]
               }
             },
             {
@@ -635,12 +583,54 @@
             },
             {
               "name": {
-                "value": "Radio Galega"
+                "value": "Radio Estel"
               }
             },
             {
               "name": {
-                "value": "Onda Cero Tenerife"
+                "value": "Ondacero Cartagena"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Córdoba"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Santander"
+              }
+            },
+            {
+              "name": {
+                "value": "LOS Lanzarote",
+                "synonyms": [
+                  "l. o. s. Lanzarote"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Radio Zaragoza",
+                "synonyms": [
+                  "s. e. r. Radio Zaragoza"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Extremadura",
+                "synonyms": [
+                  "Cadena s. e. r. Extremadura"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Asturias",
+                "synonyms": [
+                  "s. e. r. Asturias"
+                ]
               }
             },
             {
@@ -653,7 +643,90 @@
             },
             {
               "name": {
-                "value": "Onda Cero Santander"
+                "value": "Onda Cero A Coruña"
+              }
+            },
+            {
+              "name": {
+                "value": "Euskalerria Irratia"
+              }
+            },
+            {
+              "name": {
+                "value": "Alzira ràdio FM",
+                "synonyms": [
+                  "Alzira ràdio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Flaixbac"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Palencia",
+                "synonyms": [
+                  "Cadena s. e. r. Palencia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RNE Radio Huesca",
+                "synonyms": [
+                  "r. n. e. Radio Huesca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Badajoz"
+              }
+            },
+            {
+              "name": {
+                "value": "Gaztea Irratia"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Valladolid"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Radio Salamanca",
+                "synonyms": [
+                  "Cadena s. e. r. Radio Salamanca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "OndaCero Castellón"
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Vigo",
+                "synonyms": [
+                  "c. o. p. e. Vigo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radiolé Costa de la Luz"
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Tenerife",
+                "synonyms": [
+                  "c. o. p. e. Tenerife"
+                ]
               }
             },
             {
@@ -668,89 +741,23 @@
             },
             {
               "name": {
-                "value": "Cadena Ser Radio Elda"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Pontevedra"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Guadix"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Cinca"
-              }
-            },
-            {
-              "name": {
-                "value": "SER Asturias",
+                "value": "COPE Bilbao",
                 "synonyms": [
-                  "s. e. r. Asturias"
+                  "c. o. p. e. Bilbao"
                 ]
               }
             },
             {
               "name": {
-                "value": "Cadena Ser Córdoba"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena SER Radio Ferrol",
+                "value": "COPE Huelva",
                 "synonyms": [
-                  "Cadena s. e. r. Radio Ferrol"
+                  "c. o. p. e. Huelva"
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Zamora"
-              }
-            },
-            {
-              "name": {
-                "value": "Ser Soria"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Córdoba"
-              }
-            },
-            {
-              "name": {
-                "value": "Eguzki Irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Valladolid"
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Radio Barcelona",
-                "synonyms": [
-                  "r. n. e. Radio Barcelona"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena SER Radio Bierzo",
-                "synonyms": [
-                  "Cadena s. e. r. Radio Bierzo"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Castellón"
+                "value": "Onda Cero Alcázar de San Juan"
               }
             },
             {
@@ -763,10 +770,402 @@
             },
             {
               "name": {
+                "value": "SER Albacete",
+                "synonyms": [
+                  "s. e. r. Albacete"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Ferrol",
+                "synonyms": [
+                  "c. o. p. e. Ferrol"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Girona",
+                "synonyms": [
+                  "c. o. p. e. Girona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Tarragona",
+                "synonyms": [
+                  "c. o. p. e. Tarragona"
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "COPE",
                 "synonyms": [
                   "c. o. p. e."
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Radio Galicia"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Guadix"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Clásica"
+              }
+            },
+            {
+              "name": {
+                "value": "OndaCero Mallorca"
+              }
+            },
+            {
+              "name": {
+                "value": "RNE Radio Barcelona",
+                "synonyms": [
+                  "r. n. e. Radio Barcelona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Sagunto"
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Almería",
+                "synonyms": [
+                  "c. o. p. e. Almería"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Cáceres",
+                "synonyms": [
+                  "c. o. p. e. Cáceres"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Guadix"
+              }
+            },
+            {
+              "name": {
+                "value": "León"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Almería"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Cáceres"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero León"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Vilanova"
+              }
+            },
+            {
+              "name": {
+                "value": "SER Girona",
+                "synonyms": [
+                  "s. e. r. Girona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Radio Elda"
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Orense",
+                "synonyms": [
+                  "c. o. p. e. Orense"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Cuenca",
+                "synonyms": [
+                  "s. e. r. Cuenca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Pontevedra"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Castellón"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena SER Radio Bierzo",
+                "synonyms": [
+                  "Cadena s. e. r. Radio Bierzo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Zaragoza",
+                "synonyms": [
+                  "c. o. p. e. Zaragoza"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Canal Sur Radio Málaga"
+              }
+            },
+            {
+              "name": {
+                "value": "EITB Musika",
+                "synonyms": [
+                  "e. i. t. b. Musika"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Alcalá de Henares"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Algeciras"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Cuenca"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Guadalajara"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Ibiza y Formentera"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Jerez de la Frontera"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Lleida"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Madrid Sur"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Marbella"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Mérida"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Monforte de Lemos"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Oviedo"
+              }
+            },
+            {
+              "name": {
+                "value": "Radiolé Almería"
+              }
+            },
+            {
+              "name": {
+                "value": "SER Cáceres",
+                "synonyms": [
+                  "s. e. r. Cáceres"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Lleida",
+                "synonyms": [
+                  "s. e. r. Lleida"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Denia",
+                "synonyms": [
+                  "c. o. p. e. Denia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Badajoz",
+                "synonyms": [
+                  "c. o. p. e. Badajoz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Burgos",
+                "synonyms": [
+                  "c. o. p. e. Burgos"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Cuenca",
+                "synonyms": [
+                  "c. o. p. e. Cuenca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Guadix",
+                "synonyms": [
+                  "c. o. p. e. Guadix"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Jaén",
+                "synonyms": [
+                  "c. o. p. e. Jaén"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Lugo",
+                "synonyms": [
+                  "c. o. p. e. Lugo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Murcia",
+                "synonyms": [
+                  "c. o. p. e. Murcia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Pontevedra",
+                "synonyms": [
+                  "c. o. p. e. Pontevedra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Ribadeo",
+                "synonyms": [
+                  "c. o. p. e. Ribadeo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Santiago",
+                "synonyms": [
+                  "c. o. p. e. Santiago"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Castellón"
+              }
+            },
+            {
+              "name": {
+                "value": "SER Melilla",
+                "synonyms": [
+                  "s. e. r. Melilla"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Tarragona",
+                "synonyms": [
+                  "s. e. r. Tarragona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Teruel",
+                "synonyms": [
+                  "s. e. r. Teruel"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Ona de Sants Montjuïc"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Cinca"
+              }
+            },
+            {
+              "name": {
+                "value": "Cadena Ser Radio León"
               }
             },
             {
@@ -787,33 +1186,12 @@
             },
             {
               "name": {
-                "value": "Radio Estel"
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Radio Huesca",
-                "synonyms": [
-                  "r. n. e. Radio Huesca"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Cero Zaragoza"
+                "value": "Radio Zamora"
               }
             },
             {
               "name": {
                 "value": "Ser Segovia"
-              }
-            },
-            {
-              "name": {
-                "value": "LOS Lanzarote",
-                "synonyms": [
-                  "l. o. s. Lanzarote"
-                ]
               }
             },
             {
@@ -831,27 +1209,571 @@
             },
             {
               "name": {
-                "value": "Onda Cero Las Palmas"
+                "value": "Radio Andalucía Información"
               }
             },
             {
               "name": {
-                "value": "Cadena Ser Radio Nordes"
+                "value": "Onda Cero Puertollano"
               }
             },
             {
               "name": {
-                "value": "Onda Cero Sagunto"
+                "value": "COPE Gran Canaria",
+                "synonyms": [
+                  "c. o. p. e. Gran Canaria"
+                ]
               }
             },
             {
               "name": {
-                "value": "Radio Cantabria"
+                "value": "Canal Sur Radio Almería"
               }
             },
             {
               "name": {
-                "value": "Ona Mediterrània"
+                "value": "Canal Sur Radio Cádiz"
+              }
+            },
+            {
+              "name": {
+                "value": "Canal Sur Radio Córdoba"
+              }
+            },
+            {
+              "name": {
+                "value": "Canal Sur Radio Huelva"
+              }
+            },
+            {
+              "name": {
+                "value": "Canal Sur Radio Jaén"
+              }
+            },
+            {
+              "name": {
+                "value": "Almería"
+              }
+            },
+            {
+              "name": {
+                "value": "Poniente"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Albacete"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Alicante"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Alzira"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Baza"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Burgos"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Cangas del Narcea"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Ceuta"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Ciudad Real"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero El Ejido"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Elche"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Huesca"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Infiesto"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Jaén"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero La Rioja"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Luarca"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Lugo"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Marina Baixa"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Menorca"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Motril"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Palencia"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Pamplona"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Salamanca"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero San Sebastián"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Segovia"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Talavera de la Reina"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Teruel"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Valdepeñas"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Vega Baja"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Vitoria"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Yecla"
+              }
+            },
+            {
+              "name": {
+                "value": "Onda Cero Zamora"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Municipal de Tui"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nacional Asturias"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nacional Ceuta"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nacional La Rioja"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nacional Navarra"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Onda Cero Toledo"
+              }
+            },
+            {
+              "name": {
+                "value": "Asturias"
+              }
+            },
+            {
+              "name": {
+                "value": "Ceuta"
+              }
+            },
+            {
+              "name": {
+                "value": "La Rioja"
+              }
+            },
+            {
+              "name": {
+                "value": "Murcia"
+              }
+            },
+            {
+              "name": {
+                "value": "Navarra"
+              }
+            },
+            {
+              "name": {
+                "value": "SER Ávila",
+                "synonyms": [
+                  "s. e. r. Ávila"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Cádiz",
+                "synonyms": [
+                  "s. e. r. Cádiz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Ciudad Real",
+                "synonyms": [
+                  "s. e. r. Ciudad Real"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Guadalajara",
+                "synonyms": [
+                  "s. e. r. Guadalajara"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Huelva",
+                "synonyms": [
+                  "s. e. r. Huelva"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Ronda",
+                "synonyms": [
+                  "c. o. p. e. Ronda"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Ávila",
+                "synonyms": [
+                  "c. o. p. e. Ávila"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Avilés",
+                "synonyms": [
+                  "c. o. p. e. Avilés"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Cádiz",
+                "synonyms": [
+                  "c. o. p. e. Cádiz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Castellón",
+                "synonyms": [
+                  "c. o. p. e. Castellón"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Ciudad Real",
+                "synonyms": [
+                  "c. o. p. e. Ciudad Real"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE de la Sierra",
+                "synonyms": [
+                  "c. o. p. e. de la Sierra"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE El Ejido",
+                "synonyms": [
+                  "c. o. p. e. El Ejido"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Gijón",
+                "synonyms": [
+                  "c. o. p. e. Gijón"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Guadalajara",
+                "synonyms": [
+                  "c. o. p. e. Guadalajara"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Huesca",
+                "synonyms": [
+                  "c. o. p. e. Huesca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Jaca",
+                "synonyms": [
+                  "c. o. p. e. Jaca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Jerez",
+                "synonyms": [
+                  "c. o. p. e. Jerez"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE León",
+                "synonyms": [
+                  "c. o. p. e. León"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Lorca",
+                "synonyms": [
+                  "c. o. p. e. Lorca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Mallorca",
+                "synonyms": [
+                  "c. o. p. e. Mallorca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Menorca",
+                "synonyms": [
+                  "c. o. p. e. Menorca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Mérida",
+                "synonyms": [
+                  "c. o. p. e. Mérida"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Motril",
+                "synonyms": [
+                  "c. o. p. e. Motril"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Palencia",
+                "synonyms": [
+                  "c. o. p. e. Palencia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Pamplona",
+                "synonyms": [
+                  "c. o. p. e. Pamplona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Salamanca",
+                "synonyms": [
+                  "c. o. p. e. Salamanca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE San Sebastián",
+                "synonyms": [
+                  "c. o. p. e. San Sebastián"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Segovia",
+                "synonyms": [
+                  "c. o. p. e. Segovia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Soria",
+                "synonyms": [
+                  "c. o. p. e. Soria"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Teruel",
+                "synonyms": [
+                  "c. o. p. e. Teruel"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Toledo",
+                "synonyms": [
+                  "c. o. p. e. Toledo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Tudela",
+                "synonyms": [
+                  "c. o. p. e. Tudela"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Vinaròs",
+                "synonyms": [
+                  "c. o. p. e. Vinaròs"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "COPE Vitoria",
+                "synonyms": [
+                  "c. o. p. e. Vitoria"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Lugo",
+                "synonyms": [
+                  "s. e. r. Lugo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SER Ourense",
+                "synonyms": [
+                  "s. e. r. Ourense"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Nacional Melilla"
+              }
+            },
+            {
+              "name": {
+                "value": "Melilla"
               }
             },
             {
@@ -861,7 +1783,7 @@
             },
             {
               "name": {
-                "value": "Ràdio Olot"
+                "value": "Frontera Radio"
               }
             },
             {
@@ -871,7 +1793,7 @@
             },
             {
               "name": {
-                "value": "Tarragona Ràdio"
+                "value": "Ràdio Cornellà"
               }
             },
             {
@@ -881,22 +1803,27 @@
             },
             {
               "name": {
+                "value": "Radio Espiritrompa"
+              }
+            },
+            {
+              "name": {
+                "value": "Tarragona Ràdio"
+              }
+            },
+            {
+              "name": {
+                "value": "Ona Mediterrània"
+              }
+            },
+            {
+              "name": {
+                "value": "Alcúdia Ràdio"
+              }
+            },
+            {
+              "name": {
                 "value": "Ràdio Arenys"
-              }
-            },
-            {
-              "name": {
-                "value": "Bilbo Hiria irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Ràdio Capital de l'Empordà"
-              }
-            },
-            {
-              "name": {
-                "value": "Frontera Radio"
               }
             },
             {
@@ -909,17 +1836,27 @@
             },
             {
               "name": {
-                "value": "Alcúdia Ràdio"
+                "value": "Ràdio Olot"
               }
             },
             {
               "name": {
-                "value": "Radio Espiritrompa"
+                "value": "Ràdio Capital de l'Empordà"
               }
             },
             {
               "name": {
-                "value": "Ràdio Cornellà"
+                "value": "Ràdio Cubelles"
+              }
+            },
+            {
+              "name": {
+                "value": "Ràdio Sabadell"
+              }
+            },
+            {
+              "name": {
+                "value": "Bilbo Hiria irratia"
               }
             },
             {
@@ -937,10 +1874,7 @@
             },
             {
               "name": {
-                "value": "HITS",
-                "synonyms": [
-                  "h. i. t. s."
-                ]
+                "value": "Cadena Ser Madrid"
               }
             },
             {
@@ -950,7 +1884,10 @@
             },
             {
               "name": {
-                "value": "EsRadio"
+                "value": "HITS",
+                "synonyms": [
+                  "h. i. t. s."
+                ]
               }
             },
             {
@@ -960,7 +1897,27 @@
             },
             {
               "name": {
-                "value": "Cadena Ser Madrid"
+                "value": "EsRadio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Marca Madrid"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio España"
+              }
+            },
+            {
+              "name": {
+                "value": "Los Catalunya"
+              }
+            },
+            {
+              "name": {
+                "value": "ElectroDanceWorld Radio"
               }
             },
             {
@@ -973,94 +1930,7 @@
             },
             {
               "name": {
-                "value": "Los Catalunya"
-              }
-            },
-            {
-              "name": {
-                "value": "esRadio Asturias"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Valencia"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza X Radio"
-              }
-            },
-            {
-              "name": {
                 "value": "Absolute Chillout"
-              }
-            },
-            {
-              "name": {
-                "value": "ElectroDanceWorld Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Los Urban"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio BOB",
-                "synonyms": [
-                  "Radio b. o. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Marca Madrid"
-              }
-            },
-            {
-              "name": {
-                "value": "Free FM",
-                "synonyms": [
-                  "Free f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Europa FM Guipuzcoa",
-                "synonyms": [
-                  "Europa f. m. Guipuzcoa"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Santander",
-                "synonyms": [
-                  "c. o. p. e. Santander"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio España"
-              }
-            },
-            {
-              "name": {
-                "value": "Pure Ibiza Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Canal Sur Radio Andalucía"
-              }
-            },
-            {
-              "name": {
-                "value": "Absolute Hits"
               }
             },
             {
@@ -1069,814 +1939,6 @@
                 "synonyms": [
                   "c. o. p. e. Granada Sta Fe"
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Loca FM Deep Techno",
-                "synonyms": [
-                  "Loca f. m. Deep Techno"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Kiss Music FM",
-                "synonyms": [
-                  "Kiss Music f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Remember the music FM",
-                "synonyms": [
-                  "Remember the music f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Planeta Costa del Sol"
-              }
-            },
-            {
-              "name": {
-                "value": "Cafe del Mar Calm"
-              }
-            },
-            {
-              "name": {
-                "value": "BikiniFM"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Libertad"
-              }
-            },
-            {
-              "name": {
-                "value": "Atlántico Radio FM",
-                "synonyms": [
-                  "Atlántico Radio f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Café del Mar Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Deep House"
-              }
-            },
-            {
-              "name": {
-                "value": "Hits Spain"
-              }
-            },
-            {
-              "name": {
-                "value": "Buena FM",
-                "synonyms": [
-                  "Buena f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "LOCA FM TechHouse",
-                "synonyms": [
-                  "l. o. c. a. f. m. TechHouse"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "DEEP NU HOUSE Radio by SO SO",
-                "synonyms": [
-                  "d. e. e. p. n. u. h. o. u. s. e. Radio by s. o. s. o."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Remember Vip Techno"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Global Classics"
-              }
-            },
-            {
-              "name": {
-                "value": "Costa del Mar Chillout"
-              }
-            },
-            {
-              "name": {
-                "value": "Costa Del Mar Smooth Jazz"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Nature"
-              }
-            },
-            {
-              "name": {
-                "value": "Splash Dance"
-              }
-            },
-            {
-              "name": {
-                "value": "esRadio Galicia"
-              }
-            },
-            {
-              "name": {
-                "value": "Hits Ibiza"
-              }
-            },
-            {
-              "name": {
-                "value": "esRadio Orihuela del Tremedal"
-              }
-            },
-            {
-              "name": {
-                "value": "Perfect Deep House"
-              }
-            },
-            {
-              "name": {
-                "value": "Loca Progressive House"
-              }
-            },
-            {
-              "name": {
-                "value": "Catalunya Música"
-              }
-            },
-            {
-              "name": {
-                "value": "Adagio Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "HITS Classical",
-                "synonyms": [
-                  "h. i. t. s. Classical"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "AnimeRadio GAL",
-                "synonyms": [
-                  "AnimeRadio g. a. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Gozadera FM",
-                "synonyms": [
-                  "Gozadera f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Mambo Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Radios Relax"
-              }
-            },
-            {
-              "name": {
-                "value": "Jazz Radio Spain"
-              }
-            },
-            {
-              "name": {
-                "value": "Digital Hits FM",
-                "synonyms": [
-                  "Digital Hits f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Radio Network España"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Bluesflac"
-              }
-            },
-            {
-              "name": {
-                "value": "Loca FM Twchno",
-                "synonyms": [
-                  "Loca f. m. Twchno"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Sonica"
-              }
-            },
-            {
-              "name": {
-                "value": "Vaughan"
-              }
-            },
-            {
-              "name": {
-                "value": "Locafm Remember"
-              }
-            },
-            {
-              "name": {
-                "value": "Funky Corner Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Das Inselradio Malorca"
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Andalucía",
-                "synonyms": [
-                  "r. n. e. Andalucía"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Decada FM",
-                "synonyms": [
-                  "Decada f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Maxima Fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Hit radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Loca FM chillout",
-                "synonyms": [
-                  "Loca f. m. chillout"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Talk Radio Europe"
-              }
-            },
-            {
-              "name": {
-                "value": "Graba Radio Ibiza"
-              }
-            },
-            {
-              "name": {
-                "value": "Hola FM Costa Calma",
-                "synonyms": [
-                  "Hola f. m. Costa Calma"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "RTPA",
-                "synonyms": [
-                  "r. t. p. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Amor FM",
-                "synonyms": [
-                  "Amor f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "GTA SA K Rose",
-                "synonyms": [
-                  "g. t. a. s. a. K Rose"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Murta"
-              }
-            },
-            {
-              "name": {
-                "value": "COPE Asturias",
-                "synonyms": [
-                  "c. o. p. e. Asturias"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Plexus Hits PlexusRadio com"
-              }
-            },
-            {
-              "name": {
-                "value": "ALEX WOLF Radio",
-                "synonyms": [
-                  "a. l. e. x. w. o. l. f. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Loca FM Industrial",
-                "synonyms": [
-                  "Loca f. m. Industrial"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Granada"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Bilbao"
-              }
-            },
-            {
-              "name": {
-                "value": "Informa Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Disco Music Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Los Santander"
-              }
-            },
-            {
-              "name": {
-                "value": "Slow Radio laut fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Remember Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Swing latinos FM",
-                "synonyms": [
-                  "Swing latinos f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Moscatel FM Axarquía España",
-                "synonyms": [
-                  "Radio Moscatel f. m. Axarquía España"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Inolvidable FM",
-                "synonyms": [
-                  "Inolvidable f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Technolovers EDM",
-                "synonyms": [
-                  "Technolovers e. d. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Plaza Radio Valencia"
-              }
-            },
-            {
-              "name": {
-                "value": "delicious beach formentera lounge radio"
-              }
-            },
-            {
-              "name": {
-                "value": "esRadio Castilla y León"
-              }
-            },
-            {
-              "name": {
-                "value": "Capital Radio Madrid"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Live Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "La Indie"
-              }
-            },
-            {
-              "name": {
-                "value": "Flamenco Barcelona"
-              }
-            },
-            {
-              "name": {
-                "value": "staronlineradio"
-              }
-            },
-            {
-              "name": {
-                "value": "LOVE Radio LOVE radio",
-                "synonyms": [
-                  "l. o. v. e. Radio l. o. v. e. radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Sevillanas"
-              }
-            },
-            {
-              "name": {
-                "value": "Remember VIP Radio",
-                "synonyms": [
-                  "Remember v. i. p. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Holiday Gym FM",
-                "synonyms": [
-                  "Holiday Gym f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Misterio FM",
-                "synonyms": [
-                  "Misterio f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "iCat FM",
-                "synonyms": [
-                  "iCat f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Muy buena"
-              }
-            },
-            {
-              "name": {
-                "value": "Onda Vasca"
-              }
-            },
-            {
-              "name": {
-                "value": "Kiss FM Madrid",
-                "synonyms": [
-                  "Kiss f. m. Madrid"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Remember Last"
-              }
-            },
-            {
-              "name": {
-                "value": "Los Megaexitos"
-              }
-            },
-            {
-              "name": {
-                "value": "Radios Libres"
-              }
-            },
-            {
-              "name": {
-                "value": "Energía Flamenca"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Nervión"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Santander"
-              }
-            },
-            {
-              "name": {
-                "value": "Barcelona Old Hits PlexusRadio com"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Vilasound Ibiza FM",
-                "synonyms": [
-                  "Radio Vilasound Ibiza f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Murcia"
-              }
-            },
-            {
-              "name": {
-                "value": "Spektra FM Valencia",
-                "synonyms": [
-                  "Spektra f. m. Valencia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Loca Ambient"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Sierra Norte COPE",
-                "synonyms": [
-                  "Radio Sierra Norte c. o. p. e."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Sonica Club"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Voz"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza World Club Tour Channel"
-              }
-            },
-            {
-              "name": {
-                "value": "RNE Radio Galicia",
-                "synonyms": [
-                  "r. n. e. Radio Galicia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "copesal"
-              }
-            },
-            {
-              "name": {
-                "value": "esRadio Granada"
-              }
-            },
-            {
-              "name": {
-                "value": "Jazz Crusader"
-              }
-            },
-            {
-              "name": {
-                "value": "Splash Spa"
-              }
-            },
-            {
-              "name": {
-                "value": "Cafe del Mar Channel"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Radios Hits"
-              }
-            },
-            {
-              "name": {
-                "value": "Classic Old Time Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Zaragoza"
-              }
-            },
-            {
-              "name": {
-                "value": "Marca Valladolid"
-              }
-            },
-            {
-              "name": {
-                "value": "Mariskal Rock"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Malaga"
-              }
-            },
-            {
-              "name": {
-                "value": "Chanquete FM",
-                "synonyms": [
-                  "Chanquete f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "OpenLab Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Feel Good Radio Costa del Sol"
-              }
-            },
-            {
-              "name": {
-                "value": "Splash Coffee"
-              }
-            },
-            {
-              "name": {
-                "value": "Only Romantic Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Free FM X Mas",
-                "synonyms": [
-                  "Free f. m. X Mas"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "rockSateliteONE"
-              }
-            },
-            {
-              "name": {
-                "value": "Ibiza Sonica Balearic Sound"
-              }
-            },
-            {
-              "name": {
-                "value": "Ática FM",
-                "synonyms": [
-                  "Ática f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Onda CERO ALMERIA OM",
-                "synonyms": [
-                  "Onda c. e. r. o. ALMERIA o. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "DOOM Radio Beats to Rip Tear to",
-                "synonyms": [
-                  "d. o. o. m. Radio Beats to Rip Tear to"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Barcelona"
-              }
-            },
-            {
-              "name": {
-                "value": "Cadena Ser Mallorca"
-              }
-            },
-            {
-              "name": {
-                "value": "EITB Irratia",
-                "synonyms": [
-                  "e. i. t. b. Irratia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Splash"
-              }
-            },
-            {
-              "name": {
-                "value": "NEGOCIOS COM",
-                "synonyms": [
-                  "NEGOCIOS c. o. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Disco Melodia FM",
-                "synonyms": [
-                  "Radio Disco Melodia f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio MARCA Asturias",
-                "synonyms": [
-                  "Radio m. a. r. c. a. Asturias"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Free FM Classical",
-                "synonyms": [
-                  "Free f. m. Classical"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Hits Mallorca"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Pineda"
               }
             }
           ]

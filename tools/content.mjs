@@ -7,7 +7,10 @@
 export const SKILL_NAME = 'radioko';
 
 // Invocation names: the brand; Japanese and Arabic take their own script (Amazon's rules for those locales).
-export const INVOCATION = {en: 'radioko', de: 'radioko', fr: 'radioko', es: 'radioko', it: 'radioko', pt: 'radioko', nl: 'radioko', hi: 'radioko', ja: 'ラジオコ', ar: 'راديوكو'};
+// (3 Dec 2026: Amazon's certification refused "radioko" as a one-word name it hears badly in these languages, and in
+// Japanese as too close to the trademark "radiko"; the owner chose "the world's radios" in each: "Dünyanın radyoları";
+// en and ar kept "radioko", which passed)
+export const INVOCATION = {en: 'radioko', de: 'radios der welt', fr: 'radios du monde', es: 'radios del mundo', it: 'radio dal mondo', pt: 'rádios do mundo', nl: 'radiozenders van de wereld', hi: 'दुनिया के रेडियो', ja: '世界のラジオ', ar: 'راديوكو'};
 
 // play: with the station ({query}); bare: play without a station (the skill asks which); station: a station's name
 // alone, as the answer to "Which station?"; now: what is playing.
@@ -87,28 +90,28 @@ export const MODEL = {
 // part is a sample utterance of MODEL (the tests check), in a phrasing Amazon lists for the language.
 export const EXAMPLES = {
   en: ['Alexa, open Radioko.', 'Alexa, ask Radioko to play {ex1}.', 'Alexa, ask Radioko to play {genre}.'],
-  de: ['Alexa, öffne Radioko.', 'Alexa, öffne Radioko und spiele {ex1}.', 'Alexa, öffne Radioko und spiele {ex2}.'],
-  fr: ['Alexa, ouvre Radioko.', 'Alexa, ouvre Radioko et mets {ex1}.', 'Alexa, ouvre Radioko et mets {ex2}.'],
-  es: ['Alexa, abre Radioko.', 'Alexa, abre Radioko y pon {ex1}.', 'Alexa, abre Radioko y pon {ex2}.'],
-  it: ['Alexa, apri Radioko.', 'Alexa, apri Radioko e metti {ex1}.', 'Alexa, apri Radioko e metti {ex2}.'],
-  pt: ['Alexa, abra o Radioko.', 'Alexa, abra o Radioko e toque {ex1}.', 'Alexa, abra o Radioko e toque {ex2}.'],
-  nl: ['Alexa, open Radioko.', 'Alexa, open Radioko en speel {ex1}.', 'Alexa, open Radioko en speel {ex2}.'],
-  ja: ['アレクサ、ラジオコを開いて', 'アレクサ、ラジオコで{ex1}をかけて', 'アレクサ、ラジオコで{ex2}をかけて'],
-  hi: ['Alexa, Radioko खोलो', 'Alexa, Radioko खोलो और {ex1} चलाओ', 'Alexa, Radioko खोलो और {ex2} चलाओ'],
+  de: ['Alexa, öffne Radios der Welt.', 'Alexa, öffne Radios der Welt und spiele {ex1}.', 'Alexa, öffne Radios der Welt und spiele {ex2}.'],
+  fr: ['Alexa, ouvre Radios du monde.', 'Alexa, ouvre Radios du monde et mets {ex1}.', 'Alexa, ouvre Radios du monde et mets {ex2}.'],
+  es: ['Alexa, abre Radios del mundo.', 'Alexa, abre Radios del mundo y pon {ex1}.', 'Alexa, abre Radios del mundo y pon {ex2}.'],
+  it: ['Alexa, apri Radio dal mondo.', 'Alexa, apri Radio dal mondo e metti {ex1}.', 'Alexa, apri Radio dal mondo e metti {ex2}.'],
+  pt: ['Alexa, abra Rádios do mundo.', 'Alexa, abra Rádios do mundo e toque {ex1}.', 'Alexa, abra Rádios do mundo e toque {ex2}.'],
+  nl: ['Alexa, open Radiozenders van de wereld.', 'Alexa, open Radiozenders van de wereld en speel {ex1}.', 'Alexa, open Radiozenders van de wereld en speel {ex2}.'],
+  ja: ['アレクサ、世界のラジオを開いて', 'アレクサ、世界のラジオで{ex1}をかけて', 'アレクサ、世界のラジオで{ex2}をかけて'],
+  hi: ['Alexa, दुनिया के रेडियो खोलो', 'Alexa, दुनिया के रेडियो खोलो और {ex1} चलाओ', 'Alexa, दुनिया के रेडियो खोलो और {ex2} चलाओ'],
   ar: ['أليكسا، افتحي راديوكو', 'أليكسا، اطلبي من راديوكو تشغيل {ex1}', 'أليكسا، اطلبي من راديوكو تشغيل {ex2}'],
 };
 
 // How the example phrases are read back to a sample utterance (the tests): [launch-only patterns, one-shot patterns].
 export const EXAMPLE_FORMS = {
   en: [[/^Alexa, open Radioko\.$/], [/^Alexa, ask Radioko to (.+)\.$/, /^Alexa, open Radioko and (.+)\.$/]],
-  de: [[/^Alexa, öffne Radioko\.$/], [/^Alexa, öffne Radioko und (.+)\.$/]],
-  fr: [[/^Alexa, ouvre Radioko\.$/], [/^Alexa, ouvre Radioko et (.+)\.$/]],
-  es: [[/^Alexa, abre Radioko\.$/], [/^Alexa, abre Radioko y (.+)\.$/]],
-  it: [[/^Alexa, apri Radioko\.$/], [/^Alexa, apri Radioko e (.+)\.$/]],
-  pt: [[/^Alexa, abra o Radioko\.$/], [/^Alexa, abra o Radioko e (.+)\.$/]],
-  nl: [[/^Alexa, open Radioko\.$/], [/^Alexa, open Radioko en (.+)\.$/]],
-  ja: [[/^アレクサ、ラジオコを開いて$/], [/^アレクサ、ラジオコで(.+)$/]],
-  hi: [[/^Alexa, Radioko खोलो$/], [/^Alexa, Radioko खोलो और (.+)$/]],
+  de: [[/^Alexa, öffne Radios der Welt\.$/], [/^Alexa, öffne Radios der Welt und (.+)\.$/]],
+  fr: [[/^Alexa, ouvre Radios du monde\.$/], [/^Alexa, ouvre Radios du monde et (.+)\.$/]],
+  es: [[/^Alexa, abre Radios del mundo\.$/], [/^Alexa, abre Radios del mundo y (.+)\.$/]],
+  it: [[/^Alexa, apri Radio dal mondo\.$/], [/^Alexa, apri Radio dal mondo e (.+)\.$/]],
+  pt: [[/^Alexa, abra Rádios do mundo\.$/], [/^Alexa, abra Rádios do mundo e (.+)\.$/]],
+  nl: [[/^Alexa, open Radiozenders van de wereld\.$/], [/^Alexa, open Radiozenders van de wereld en (.+)\.$/]],
+  ja: [[/^アレクサ、世界のラジオを開いて$/], [/^アレクサ、世界のラジオで(.+)$/]],
+  hi: [[/^Alexa, दुनिया के रेडियो खोलो$/], [/^Alexa, दुनिया के रेडियो खोलो और (.+)$/]],
   ar: [[/^أليكسا، افتحي راديوكو$/], [/^أليكسا، اطلبي من راديوكو (.+)$/]],
 };
 
@@ -133,7 +136,7 @@ Try saying:
 
 radioko looks for the station in {country} first, then in other countries, so you can ask for stations from abroad too. While a station plays, say "Alexa, next" or "Alexa, previous" to move to the next of the most listened stations of the same country, "Alexa, pause" or "Alexa, stop" to stop, and "Alexa, ask Radioko what's playing" to hear the station's name.
 
-No account, no subscription and no ads. radioko keeps nothing about you: it does not store what you ask for or what you listen to. When a station listed in Radio Browser's open directory starts, radioko tells Radio Browser that it was played, as Radio Browser's terms ask; nothing about you is sent.
+No account, no subscription and no ads. radioko keeps nothing about you: it does not store what you ask for or what you listen to.
 
 radioko is a free directory of internet radio stations: radioko.com.`,
     keywords: ['radio', 'internet radio', 'live radio', 'radio stations', 'FM radio', 'AM radio', 'news radio', 'talk radio', 'music', 'world radio'],
@@ -144,13 +147,13 @@ radioko is a free directory of internet radio stations: radioko.com.`,
     description: `radioko bringt Tausende Radiosender aus aller Welt live auf Alexa. Frag nach einem Sender, nach seiner Frequenz oder nach einer Musikrichtung wie Jazz, und radioko spielt den Livestream des Senders.
 
 Sag zum Beispiel:
-"Alexa, öffne Radioko und spiele {ex1}."
-"Alexa, öffne Radioko und spiele {ex2}."
-"Alexa, öffne Radioko und spiele {genre}."
+"Alexa, öffne Radios der Welt und spiele {ex1}."
+"Alexa, öffne Radios der Welt und spiele {ex2}."
+"Alexa, öffne Radios der Welt und spiele {genre}."
 
-radioko sucht den Sender zuerst in {country}, dann in Österreich, der Schweiz und weiteren Ländern, so findest du auch Sender aus dem Ausland. Während ein Sender läuft, wechselst du mit "Alexa, weiter" oder "Alexa, zurück" zum nächsten der meistgehörten Sender desselben Landes; "Alexa, Pause" oder "Alexa, stopp" beendet die Wiedergabe, und "Alexa, frag Radioko, was läuft" nennt dir den Sender.
+radioko sucht den Sender zuerst in {country}, dann in Österreich, der Schweiz und weiteren Ländern, so findest du auch Sender aus dem Ausland. Während ein Sender läuft, wechselst du mit "Alexa, weiter" oder "Alexa, zurück" zum nächsten der meistgehörten Sender desselben Landes; "Alexa, Pause" oder "Alexa, stopp" beendet die Wiedergabe, und "Alexa, frag Radios der Welt, was läuft" nennt dir den Sender.
 
-Kein Konto, kein Abo, keine Werbung. radioko speichert nichts über dich: weder was du fragst noch was du hörst. Startet ein Sender aus dem offenen Verzeichnis Radio Browser, teilt radioko Radio Browser mit, dass er gespielt wurde, wie es die Bedingungen von Radio Browser verlangen; Daten über dich werden dabei nicht gesendet.
+Kein Konto, kein Abo, keine Werbung. radioko speichert nichts über dich: weder was du fragst noch was du hörst.
 
 radioko ist ein kostenloses Verzeichnis von Internetradiosendern: radioko.com.`,
     keywords: ['Radio', 'Internetradio', 'Webradio', 'Radiosender', 'Livestream', 'UKW', 'Nachrichten', 'Musik', 'Weltradio'],
@@ -161,13 +164,13 @@ radioko ist ein kostenloses Verzeichnis von Internetradiosendern: radioko.com.`,
     description: `radioko apporte à Alexa des milliers de stations de radio du monde entier, en direct. Demandez une station par son nom, sa fréquence ou un style comme le jazz, et radioko diffuse le flux en direct de la station.
 
 Dites par exemple :
-« Alexa, ouvre Radioko et mets {ex1}. »
-« Alexa, ouvre Radioko et mets {ex2}. »
-« Alexa, ouvre Radioko et mets {genre}. »
+« Alexa, ouvre Radios du monde et mets {ex1}. »
+« Alexa, ouvre Radios du monde et mets {ex2}. »
+« Alexa, ouvre Radios du monde et mets {genre}. »
 
 radioko cherche la station d'abord {country}, puis dans d'autres pays : vous pouvez aussi écouter des stations de l'étranger. Pendant l'écoute, dites « Alexa, suivant » ou « Alexa, précédent » pour passer à une autre des stations les plus écoutées du même pays, « Alexa, pause » ou « Alexa, stop » pour arrêter.
 
-Pas de compte, pas d'abonnement, pas de publicité. radioko ne conserve rien sur vous : ni ce que vous demandez, ni ce que vous écoutez. Quand une station de l'annuaire ouvert Radio Browser démarre, radioko indique à Radio Browser qu'elle a été écoutée, comme le demandent ses conditions ; rien vous concernant n'est envoyé.
+Pas de compte, pas d'abonnement, pas de publicité. radioko ne conserve rien sur vous : ni ce que vous demandez, ni ce que vous écoutez.
 
 radioko est un annuaire gratuit de radios sur internet : radioko.com.`,
     keywords: ['radio', 'radio en direct', 'webradio', 'radio internet', 'stations de radio', 'FM', 'actualités', 'musique', 'radios du monde'],
@@ -179,13 +182,13 @@ radioko est un annuaire gratuit de radios sur internet : radioko.com.`,
     description: `radioko lleva a Alexa miles de emisoras de radio de todo el mundo, en directo. Pide una emisora por su nombre, su frecuencia o un estilo como el jazz, y radioko reproduce la señal en directo de la emisora.
 
 Prueba a decir:
-"Alexa, abre Radioko y pon {ex1}."
-"Alexa, abre Radioko y pon {ex2}."
-"Alexa, abre Radioko y pon {genre}."
+"Alexa, abre Radios del mundo y pon {ex1}."
+"Alexa, abre Radios del mundo y pon {ex2}."
+"Alexa, abre Radios del mundo y pon {genre}."
 
 radioko busca primero la emisora en {country} y después en otros países, así que también puedes escuchar emisoras del extranjero. Mientras suena, di "Alexa, siguiente" o "Alexa, anterior" para pasar a otra de las emisoras más escuchadas del mismo país, y "Alexa, pausa" o "Alexa, para" para detenerla.
 
-Sin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas. Cuando empieza una emisora del directorio abierto Radio Browser, radioko le indica a Radio Browser que se escuchó, como piden sus condiciones; no se envía nada sobre ti.
+Sin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.
 
 radioko es un directorio gratuito de emisoras de radio por internet: radioko.com.`,
     keywords: ['radio', 'radio en directo', 'radio en vivo', 'radio por internet', 'emisoras', 'estaciones de radio', 'FM', 'noticias', 'música'],
@@ -196,13 +199,13 @@ radioko es un directorio gratuito de emisoras de radio por internet: radioko.com
         description: `radioko lleva a Alexa miles de estaciones de radio de todo el mundo, en vivo. Pide una estación por su nombre, su frecuencia o un estilo, como noticias, y radioko reproduce la señal en vivo de la estación.
 
 Prueba decir:
-"Alexa, abre Radioko y pon {ex1}."
-"Alexa, abre Radioko y pon {ex2}."
-"Alexa, abre Radioko y pon {genre}."
+"Alexa, abre Radios del mundo y pon {ex1}."
+"Alexa, abre Radios del mundo y pon {ex2}."
+"Alexa, abre Radios del mundo y pon {genre}."
 
 radioko busca primero la estación en {country} y después en otros países, así que también puedes escuchar estaciones del extranjero. Mientras suena, di "Alexa, siguiente" o "Alexa, anterior" para pasar a otra de las estaciones más escuchadas del mismo país, y "Alexa, pausa" o "Alexa, para" para detenerla.
 
-Sin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas. Cuando empieza una estación del directorio abierto Radio Browser, radioko le indica a Radio Browser que se escuchó, como piden sus condiciones; no se envía nada sobre ti.
+Sin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.
 
 radioko es un directorio gratuito de estaciones de radio por internet: radioko.com.`,
       },
@@ -211,13 +214,13 @@ radioko es un directorio gratuito de estaciones de radio por internet: radioko.c
         description: `radioko lleva a Alexa miles de estaciones de radio de todo el mundo, en vivo. Pide una estación por su nombre, su frecuencia o un estilo como el jazz, y radioko reproduce la señal en vivo de la estación.
 
 Prueba decir:
-"Alexa, abre Radioko y pon {ex1}."
-"Alexa, abre Radioko y pon {ex2}."
-"Alexa, abre Radioko y pon {genre}."
+"Alexa, abre Radios del mundo y pon {ex1}."
+"Alexa, abre Radios del mundo y pon {ex2}."
+"Alexa, abre Radios del mundo y pon {genre}."
 
 radioko busca primero la estación en {country} y después en México y otros países, así que también puedes escuchar estaciones del extranjero. Mientras suena, di "Alexa, siguiente" o "Alexa, anterior" para pasar a otra de las estaciones más escuchadas del mismo país, y "Alexa, pausa" o "Alexa, para" para detenerla.
 
-Sin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas. Cuando empieza una estación del directorio abierto Radio Browser, radioko le indica a Radio Browser que se escuchó, como piden sus condiciones; no se envía nada sobre ti.
+Sin cuenta, sin suscripción y sin anuncios. radioko no guarda nada sobre ti: ni lo que pides ni lo que escuchas.
 
 radioko es un directorio gratuito de estaciones de radio por internet: radioko.com.`,
       },
@@ -228,13 +231,13 @@ radioko es un directorio gratuito de estaciones de radio por internet: radioko.c
     description: `radioko porta su Alexa migliaia di stazioni radio di tutto il mondo, in diretta. Chiedi una stazione per nome, per frequenza o per genere, come il jazz, e radioko riproduce lo streaming in diretta della stazione.
 
 Prova a dire:
-"Alexa, apri Radioko e metti {ex1}."
-"Alexa, apri Radioko e metti {ex2}."
-"Alexa, apri Radioko e metti {genre}."
+"Alexa, apri Radio dal mondo e metti {ex1}."
+"Alexa, apri Radio dal mondo e metti {ex2}."
+"Alexa, apri Radio dal mondo e metti {genre}."
 
 radioko cerca la stazione prima in {country}, poi in altri paesi, così puoi ascoltare anche stazioni dall'estero. Durante l'ascolto di' "Alexa, avanti" o "Alexa, indietro" per passare a un'altra delle stazioni più ascoltate dello stesso paese, e "Alexa, pausa" o "Alexa, stop" per fermarla.
 
-Nessun account, nessun abbonamento, nessuna pubblicità. radioko non conserva nulla su di te: né quello che chiedi né quello che ascolti. Quando parte una stazione dell'elenco aperto Radio Browser, radioko comunica a Radio Browser che è stata ascoltata, come chiedono le sue condizioni; nulla su di te viene inviato.
+Nessun account, nessun abbonamento, nessuna pubblicità. radioko non conserva nulla su di te: né quello che chiedi né quello che ascolti.
 
 radioko è un elenco gratuito di stazioni radio su internet: radioko.com.`,
     keywords: ['radio', 'radio in diretta', 'web radio', 'radio internet', 'stazioni radio', 'FM', 'notizie', 'musica', 'radio dal mondo'],
@@ -245,13 +248,13 @@ radioko è un elenco gratuito di stazioni radio su internet: radioko.com.`,
     description: `O radioko leva para a Alexa milhares de rádios do mundo todo, ao vivo. Peça uma rádio pelo nome, pela frequência ou por um estilo, como rock, e o radioko toca a transmissão ao vivo da própria rádio.
 
 Experimente dizer:
-"Alexa, abra o Radioko e toque {ex1}."
-"Alexa, abra o Radioko e toque {ex2}."
-"Alexa, abra o Radioko e toque {genre}."
+"Alexa, abra Rádios do mundo e toque {ex1}."
+"Alexa, abra Rádios do mundo e toque {ex2}."
+"Alexa, abra Rádios do mundo e toque {genre}."
 
 O radioko procura a rádio primeiro {country}, depois em outros países, então você também pode ouvir rádios do exterior. Enquanto uma rádio toca, diga "Alexa, próxima" ou "Alexa, anterior" para ir para outra das rádios mais ouvidas do mesmo país, e "Alexa, pausar" ou "Alexa, parar" para parar.
 
-Sem conta, sem assinatura e sem anúncios. O radioko não guarda nada sobre você: nem o que você pede, nem o que você ouve. Quando começa a tocar uma rádio do diretório aberto Radio Browser, o radioko avisa o Radio Browser que ela foi ouvida, como pedem os termos dele; nada sobre você é enviado.
+Sem conta, sem assinatura e sem anúncios. O radioko não guarda nada sobre você: nem o que você pede, nem o que você ouve.
 
 O radioko é um diretório gratuito de rádios na internet: radioko.com.`,
     keywords: ['rádio', 'rádio ao vivo', 'rádio online', 'rádio na internet', 'estações de rádio', 'FM', 'notícias', 'música', 'rádios do mundo'],
@@ -262,32 +265,32 @@ O radioko é um diretório gratuito de rádios na internet: radioko.com.`,
     description: `radioko brengt duizenden radiozenders van over de hele wereld live naar Alexa. Vraag een zender op naam, op frequentie of op genre, zoals jazz, en radioko speelt de livestream van de zender af.
 
 Zeg bijvoorbeeld:
-"Alexa, open Radioko en speel {ex1}."
-"Alexa, open Radioko en speel {ex2}."
-"Alexa, open Radioko en speel {genre}."
+"Alexa, open Radiozenders van de wereld en speel {ex1}."
+"Alexa, open Radiozenders van de wereld en speel {ex2}."
+"Alexa, open Radiozenders van de wereld en speel {genre}."
 
 radioko zoekt de zender eerst in {country}, daarna in België en andere landen, zodat je ook naar zenders uit het buitenland kunt luisteren. Terwijl een zender speelt, zeg je "Alexa, volgende" of "Alexa, vorige" voor een andere van de meest beluisterde zenders van hetzelfde land, en "Alexa, pauze" of "Alexa, stop" om te stoppen.
 
-Geen account, geen abonnement, geen advertenties. radioko bewaart niets over jou: niet wat je vraagt en niet waar je naar luistert. Als een zender uit de open lijst van Radio Browser start, laat radioko Radio Browser weten dat hij is afgespeeld, zoals de voorwaarden van Radio Browser vragen; er wordt niets over jou verstuurd.
+Geen account, geen abonnement, geen advertenties. radioko bewaart niets over jou: niet wat je vraagt en niet waar je naar luistert.
 
 radioko is een gratis overzicht van internetradiozenders: radioko.com.`,
     keywords: ['radio', 'live radio', 'internetradio', 'webradio', 'radiozenders', 'FM', 'nieuws', 'muziek', 'wereldradio'],
     privacy: P('nl'), terms: TERMS('nl'),
   },
   ja: {
-    summary: '世界中のラジオ局をライブで。局の名前やジャンルを言うだけで、ラジオコが再生します。',
-    description: `ラジオコ（radioko）は、世界中の数千のラジオ局をアレクサでライブ再生するスキルです。局の名前やジャンルを言うと、その局のライブ配信を再生します。
+    summary: '世界中のラジオ局をライブで。局の名前やジャンルを言うだけで、世界のラジオが再生します。',
+    description: `「世界のラジオ」（radioko）は、世界中の数千のラジオ局をアレクサでライブ再生するスキルです。局の名前やジャンルを言うと、その局のライブ配信を再生します。
 
 話しかけてみましょう：
-「アレクサ、ラジオコで{ex1}をかけて」
-「アレクサ、ラジオコで{ex2}をかけて」
-「アレクサ、ラジオコを開いて」
+「アレクサ、世界のラジオで{ex1}をかけて」
+「アレクサ、世界のラジオで{ex2}をかけて」
+「アレクサ、世界のラジオを開いて」
 
-ラジオコは、まず{country}の局から探し、見つからなければほかの国の局から探します。再生中は「アレクサ、次」「アレクサ、前」で同じ国のよく聴かれている局に切り替え、「アレクサ、一時停止」「アレクサ、ストップ」で止められます。
+世界のラジオは、まず{country}の局から探し、見つからなければほかの国の局から探します。再生中は「アレクサ、次」「アレクサ、前」で同じ国のよく聴かれている局に切り替え、「アレクサ、一時停止」「アレクサ、ストップ」で止められます。
 
-アカウント登録、料金、広告はありません。ラジオコはあなたについて何も保存しません。頼んだ内容も、聴いた局も記録しません。オープンなラジオ局リストRadio Browserに載っている局の再生が始まると、Radio Browserの利用条件に従って、その局が再生されたことだけをRadio Browserに伝えます。あなたに関する情報は送りません。
+アカウント登録、料金、広告はありません。世界のラジオはあなたについて何も保存しません。頼んだ内容も、聴いた局も記録しません。
 
-ラジオコは、インターネットラジオ局の無料ディレクトリradioko.comのスキルです。`,
+世界のラジオは、インターネットラジオ局の無料ディレクトリradioko.comのスキルです。`,
     keywords: ['ラジオ', 'インターネットラジオ', 'ネットラジオ', 'ライブ', 'ラジオ局', 'FM', 'ニュース', '音楽', '海外ラジオ'],
     privacy: P('ja'), terms: TERMS('ja'),
   },
@@ -296,13 +299,13 @@ radioko is een gratis overzicht van internetradiozenders: radioko.com.`,
     description: `radioko दुनिया भर के हज़ारों रेडियो स्टेशन Alexa पर लाइव लाता है। स्टेशन का नाम लीजिए, और radioko उस स्टेशन की लाइव स्ट्रीम चला देगा।
 
 ऐसे कहिए:
-"Alexa, Radioko खोलो और {ex1} चलाओ"
-"Alexa, Radioko खोलो और {ex2} चलाओ"
-"Alexa, Radioko खोलो"
+"Alexa, दुनिया के रेडियो खोलो और {ex1} चलाओ"
+"Alexa, दुनिया के रेडियो खोलो और {ex2} चलाओ"
+"Alexa, दुनिया के रेडियो खोलो"
 
 radioko पहले {country} के स्टेशन खोजता है, फिर दूसरे देशों के। स्टेशन चलते समय "Alexa, अगला" या "Alexa, पिछला" कहकर उसी देश के सबसे ज़्यादा सुने जाने वाले दूसरे स्टेशन पर जाइए, और "Alexa, पॉज़" या "Alexa, बंद करो" कहकर बंद कीजिए।
 
-कोई अकाउंट नहीं, कोई सब्सक्रिप्शन नहीं, कोई विज्ञापन नहीं। radioko आपके बारे में कुछ भी सेव नहीं करता: न आपने क्या माँगा, न आपने क्या सुना। जब Radio Browser की खुली सूची का कोई स्टेशन शुरू होता है, तो radioko, Radio Browser की शर्तों के अनुसार, उसे बताता है कि वह स्टेशन सुना गया; आपके बारे में कुछ नहीं भेजा जाता।
+कोई अकाउंट नहीं, कोई सब्सक्रिप्शन नहीं, कोई विज्ञापन नहीं। radioko आपके बारे में कुछ भी सेव नहीं करता: न आपने क्या माँगा, न आपने क्या सुना।
 
 radioko इंटरनेट रेडियो स्टेशनों की एक मुफ़्त डायरेक्टरी है: radioko.com.`,
     keywords: ['रेडियो', 'लाइव रेडियो', 'इंटरनेट रेडियो', 'एफएम', 'रेडियो स्टेशन', 'radio', 'FM', 'बॉलीवुड', 'संगीत'],
@@ -319,7 +322,7 @@ radioko इंटरनेट रेडियो स्टेशनों की
 
 يبحث راديوكو عن المحطة أولاً في {country}، ثم في الإمارات والكويت ومصر ودول أخرى، فتستطيع أن تسمع محطات من الخارج أيضاً. أثناء التشغيل قل "أليكسا، التالي" أو "أليكسا، السابق" للانتقال إلى محطة أخرى من أكثر المحطات استماعاً في البلد نفسه، و"أليكسا، إيقاف مؤقت" أو "أليكسا، إيقاف" للإيقاف.
 
-بلا حساب، بلا اشتراك، بلا إعلانات. لا يحفظ راديوكو أي شيء عنك: لا ما تطلبه ولا ما تسمعه. عندما تبدأ محطة من دليل Radio Browser المفتوح، يُبلغ راديوكو موقع Radio Browser بأنها شُغّلت، كما تطلب شروطه؛ ولا يُرسل أي شيء عنك.
+بلا حساب، بلا اشتراك، بلا إعلانات. لا يحفظ راديوكو أي شيء عنك: لا ما تطلبه ولا ما تسمعه.
 
 راديوكو دليل مجاني لمحطات الراديو على الإنترنت: radioko.com.`,
     keywords: ['راديو', 'راديو مباشر', 'راديو الإنترنت', 'إذاعة', 'محطات راديو', 'إف إم', 'أخبار', 'موسيقى', 'قرآن'],
@@ -328,4 +331,4 @@ radioko इंटरनेट रेडियो स्टेशनों की
 };
 
 // For Amazon's testers (one text for every locale).
-export const TESTING = `No account or setup is needed. Open the skill ("Alexa, open Radioko") and ask for a station: "play KEXP" (en-US), "play LBC" (en-GB), "spiele Deutschlandfunk" (de-DE), "mets France Inter" (fr-FR), "pon Cadena SER" (es-ES), "metti Radio Deejay" (it-IT), "toque Kiss FM" (pt-BR), "speel Qmusic" (nl-NL), "FM世田谷をかけて" (ja-JP). One-shot: "Alexa, ask Radioko to play KEXP". A station name alone also works as the answer to "Which station would you like?". The skill plays each station's own public live stream with the AudioPlayer interface (an http-only station through radioko's HTTPS relay), so playback needs a device that plays audio. While a station plays: "next" and "previous" move to the neighbouring station of the same country in radioko's ranking; "pause", "resume", "stop" and "cancel" work as usual; "what's playing" or "repeat" says the station's name; loop and shuffle say that they are not possible on live radio, and "start over" reconnects the station. radioko (the invocation name) is our own brand, the name of our website radioko.com (whose privacy policy and terms this listing links) and of our apps on Google Play (com.radioko.app), the Microsoft Store, the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons. The skill stores no data about users and has no ads.`;
+export const TESTING = `No account or setup is needed. Open the skill ("Alexa, open Radioko"; the invocation name is "radioko" in English and Arabic, and "radios der welt", "radios du monde", "radios del mundo", "radio dal mondo", "rádios do mundo", "radiozenders van de wereld", "दुनिया के रेडियो" and "世界のラジオ" (the world's radios) in German, French, Spanish, Italian, Portuguese, Dutch, Hindi and Japanese) and ask for a station: "play KEXP" (en-US), "play LBC" (en-GB), "spiele Deutschlandfunk" (de-DE), "mets France Inter" (fr-FR), "pon Cadena SER" (es-ES), "metti Radio Deejay" (it-IT), "toque Kiss FM" (pt-BR), "speel Qmusic" (nl-NL), "FM世田谷をかけて" (ja-JP). One-shot: "Alexa, ask Radioko to play KEXP". A station name alone also works as the answer to "Which station would you like?". The skill plays each station's own public live stream with the AudioPlayer interface (an http-only station through radioko's HTTPS relay), so playback needs a device that plays audio. While a station plays: "next" and "previous" move to the neighbouring station of the same country in radioko's ranking; "pause", "resume", "stop" and "cancel" work as usual; "what's playing" or "repeat" says the station's name; loop and shuffle say that they are not possible on live radio, and "start over" reconnects the station. radioko (the English and Arabic invocation name and the skill name) is our own brand, the name of our website radioko.com (whose privacy policy and terms this listing links) and of our apps on Google Play (com.radioko.app), the Microsoft Store, the Chrome Web Store, Microsoft Edge Add-ons and Firefox Add-ons. The skill stores no data about users and has no ads.`;

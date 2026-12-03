@@ -2,21 +2,17 @@
 // radioko for Alexa: "Alexa, ask Radioko to play KEXP" plays the station's own live stream. An Alexa-hosted skill's
 // Lambda handler (Node.js 16, CommonJS, no dependencies): a request envelope in, a response envelope out.
 //
-// What it contacts: radioko.com (the station lists, data.js), the stations' streams (the device plays them, not this
-// code), and Radio Browser's click counter when a station of its directory starts (its terms ask directories to count a
-// play; a station of our own registry has a version-7 id Radio Browser does not know: no click). It keeps nothing about
+// What it contacts: radioko.com (the station lists, data.js) and the stations' streams (the device plays them, not this
+// code); no play is reported to anyone (since 29 Nov 2026 not to Radio Browser either, owner). It keeps nothing about
 // the listener: what plays now travels in the AudioPlayer token Alexa hands back, and the logs carry no identifier.
-const https = require('https');
 const {LOCALES, localeOf, tiersOf} = require('./locales');
 const {t} = require('./i18n');
-const {createStore, edition, fromPage, UA, ORIGIN} = require('./data');
+const {createStore, edition, fromPage, ORIGIN} = require('./data');
 const {find, prepare} = require('./match');
 const {alexaStreams} = require('./streams');
 
 const ART = `${ORIGIN}/app/icon-512.png`;
 const BACKGROUND = `${ORIGIN}/og.png`;
-const RB_CLICK = 'https://all.api.radio-browser.info/json/url/';
-const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const BUDGET_MS = 6000; // Alexa waits 8 s for an answer
 // A station name alone is a catch-all utterance ("{station}"): a word that is a command there is that command, not a
 // station called "Stop".
@@ -42,11 +38,12 @@ const controlOf = (lang, said) => {
 };
 const MAX_REQUEUE = 10; // a live stream that ends is joined again, at most this often
 
-// ---- the AudioPlayer token: which station, which of its streams, how often requeued; uuid for Radio Browser's count
-const makeToken = (slug, i = 0, n = 0, uuid = '') => `rk1|${i}|${n}|${UUID.test(uuid) ? uuid : ''}|${slug}`;
+// ---- the AudioPlayer token: which station, which of its streams, how often requeued. (Its fourth field held the uuid a
+// play was reported to Radio Browser under until 29 Nov 2026: it stays empty, and a token from before still parses.)
+const makeToken = (slug, i = 0, n = 0) => `rk1|${i}|${n}||${slug}`;
 const parseToken = (tok) => {
-  const m = /^rk1\|(\d{1,2})\|(\d{1,3})\|([0-9a-f-]{36})?\|([a-z]{2}\/[\p{L}\p{M}\p{N}-]{1,120})$/u.exec(String(tok || ''));
-  return m ? {i: +m[1], n: +m[2], uuid: m[3] || '', slug: m[4]} : null;
+  const m = /^rk1\|(\d{1,2})\|(\d{1,3})\|(?:[0-9a-f-]{36})?\|([a-z]{2}\/[\p{L}\p{M}\p{N}-]{1,120})$/u.exec(String(tok || ''));
+  return m ? {i: +m[1], n: +m[2], slug: m[3]} : null;
 };
 
 // ---- responses
@@ -69,14 +66,7 @@ const spokenName = (name) => {
   return (s || String(name || '').trim()).replace(/[\s,·:-]+$/, '');
 };
 
-const createSkill = ({store = createStore(), click, now = () => Date.now(), log = (m) => console.error(m)} = {}) => {
-  const count = click || ((uuid) => new Promise((resolve) => {
-    const req = https.get(RB_CLICK + uuid, {headers: {'User-Agent': UA}}, (res) => { res.resume(); res.on('end', resolve); });
-    req.setTimeout(2000, () => req.destroy());
-    req.on('error', () => resolve());
-    req.on('close', resolve);
-  }));
-
+const createSkill = ({store = createStore(), now = () => Date.now(), log = (m) => console.error(m)} = {}) => {
   // prepared search rows per edition source (the store keeps the sources a few hours)
   const rowsCache = new WeakMap();
   const rowsOf = (ed) => {
@@ -135,7 +125,7 @@ const createSkill = ({store = createStore(), click, now = () => Date.now(), log 
   const playResponse = (locale, st, {speak = true} = {}) => {
     const streams = st && !st.unplayable ? alexaStreams(st) : [];
     if (!streams.length) return ask(t(locale, 'cantPlay', {name: spokenName(st && st.name)}), t(locale, 'which', {ex: LOCALES[locale].ex[0]}));
-    const d = [playDirective(st, streams[0], makeToken(st.slug, 0, 0, st.uuid))];
+    const d = [playDirective(st, streams[0], makeToken(st.slug))];
     return speak ? tell(t(locale, 'playing', {name: spokenName(st.name)}), d) : out({directives: d, shouldEndSession: true});
   };
   // to an AudioPlayer or PlaybackController event: directives only
@@ -177,11 +167,7 @@ const createSkill = ({store = createStore(), click, now = () => Date.now(), log 
     // ---- AudioPlayer events (no speech allowed)
     if (type.startsWith('AudioPlayer.')) {
       const tok = parseToken(req.token);
-      if (type === 'AudioPlayer.PlaybackStarted') {
-        // One count per press: not for a stream joined again after it ended, not for a second stream of the station.
-        if (tok && tok.n === 0 && tok.uuid && tok.uuid[14] !== '7') await count(tok.uuid);
-        return out();
-      }
+      if (type === 'AudioPlayer.PlaybackStarted') return out();  // (no play is reported to anyone)
       if (type === 'AudioPlayer.PlaybackNearlyFinished') {
         // A live stream that ends (a dropped connection) is joined again.
         if (!tok || tok.n >= MAX_REQUEUE) return out();
@@ -189,7 +175,7 @@ const createSkill = ({store = createStore(), click, now = () => Date.now(), log 
         const streams = alexaStreams(st);
         const s = streams[tok.i] || streams[0];
         if (!s) return out();
-        return directiveOnly([playDirective(st, s, makeToken(st.slug, streams.indexOf(s), tok.n + 1, st.uuid), 'ENQUEUE', req.token)]);
+        return directiveOnly([playDirective(st, s, makeToken(st.slug, streams.indexOf(s), tok.n + 1), 'ENQUEUE', req.token)]);
       }
       if (type === 'AudioPlayer.PlaybackFailed') {
         // The next stream of the same station, if it has one.
@@ -198,7 +184,7 @@ const createSkill = ({store = createStore(), click, now = () => Date.now(), log 
         const streams = alexaStreams(st);
         const i = tok.i + 1;
         if (!streams[i]) { log(`radioko: no stream of ${tok.slug} played (${req.error ? req.error.type : 'failed'})`); return out(); }
-        return directiveOnly([playDirective(st, streams[i], makeToken(st.slug, i, 0, st.uuid))]);
+        return directiveOnly([playDirective(st, streams[i], makeToken(st.slug, i))]);
       }
       return out(); // Finished, Stopped: nothing to do
     }
@@ -210,12 +196,12 @@ const createSkill = ({store = createStore(), click, now = () => Date.now(), log 
       if (type === 'PlaybackController.PlayCommandIssued') {
         const st = await bySlug(current.slug);
         const streams = alexaStreams(st);
-        return directiveOnly(streams.length ? [playDirective(st, streams[0], makeToken(st.slug, 0, 0, st.uuid))] : []);
+        return directiveOnly(streams.length ? [playDirective(st, streams[0], makeToken(st.slug))] : []);
       }
       if (type === 'PlaybackController.NextCommandIssued' || type === 'PlaybackController.PreviousCommandIssued') {
         const st = await step(current.slug, type === 'PlaybackController.NextCommandIssued' ? 1 : -1);
         const streams = alexaStreams(st);
-        return directiveOnly(streams.length ? [playDirective(st, streams[0], makeToken(st.slug, 0, 0, st.uuid))] : []);
+        return directiveOnly(streams.length ? [playDirective(st, streams[0], makeToken(st.slug))] : []);
       }
       return out();
     }

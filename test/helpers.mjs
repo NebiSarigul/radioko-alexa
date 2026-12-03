@@ -38,11 +38,10 @@ export const fixtureGet = (opts = {}) => {
 
 export const makeSkill = (opts = {}) => {
   const fx = fixtureGet(opts);
-  const clicks = [];
   const logs = [];
   const get = LIVE && !opts.fail ? async (url) => { fx.asked.push(url); if (!url.startsWith('https://radioko.com/')) throw new Error(url); return httpGet(url, 8000); } : fx.get;
-  const skill = createSkill({store: createStore({get}), click: async (uuid) => { clicks.push(uuid); }, log: (m) => logs.push(m)});
-  return {skill, clicks, logs, asked: fx.asked};
+  const skill = createSkill({store: createStore({get}), log: (m) => logs.push(m)});
+  return {skill, logs, asked: fx.asked};
 };
 
 const SYSTEM = (audio = true) => ({application: {applicationId: 'amzn1.ask.skill.test'}, user: {userId: 'amzn1.ask.account.test'}, device: {deviceId: 'amzn1.ask.device.test', supportedInterfaces: audio ? {AudioPlayer: {}} : {}}});

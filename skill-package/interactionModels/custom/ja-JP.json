@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "ラジオコ",
+      "invocationName": "世界のラジオ",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -123,12 +123,12 @@
             },
             {
               "name": {
-                "value": "Shonan Beach FM"
+                "value": "NHKワールド ラジオ日本"
               }
             },
             {
               "name": {
-                "value": "NHKワールド ラジオ日本"
+                "value": "Shonan Beach FM"
               }
             },
             {
@@ -158,42 +158,7 @@
             },
             {
               "name": {
-                "value": "BOX Japan City Pop 日本のシティポップ"
-              }
-            },
-            {
-              "name": {
                 "value": "Gensokyo Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "J Pop Christmas"
-              }
-            },
-            {
-              "name": {
-                "value": "Anime Para Ti"
-              }
-            },
-            {
-              "name": {
-                "value": "大富ラジオ"
-              }
-            },
-            {
-              "name": {
-                "value": "HITS"
-              }
-            },
-            {
-              "name": {
-                "value": "stereo anime"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Kahoku"
               }
             },
             {
@@ -203,32 +168,12 @@
             },
             {
               "name": {
-                "value": "asia DREAM radio Japan Hits"
+                "value": "BOX Japan City Pop 日本のシティポップ"
               }
             },
             {
               "name": {
-                "value": "AshiyaRadioアシヤ ラヂヲ"
-              }
-            },
-            {
-              "name": {
-                "value": "Replay NEWS 日本語"
-              }
-            },
-            {
-              "name": {
-                "value": "City Poppers"
-              }
-            },
-            {
-              "name": {
-                "value": "Retro PC GAME MUSIC Streaming Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "J Pop Powerplay Kawaii"
+                "value": "Anime Para Ti"
               }
             },
             {
@@ -238,17 +183,7 @@
             },
             {
               "name": {
-                "value": "Kawaii Anime Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Beethoven Piano Sonatas"
-              }
-            },
-            {
-              "name": {
-                "value": "Chiafuru"
+                "value": "HITS"
               }
             },
             {
@@ -258,127 +193,57 @@
             },
             {
               "name": {
-                "value": "Gold"
+                "value": "J Pop Christmas"
               }
             },
             {
               "name": {
-                "value": "City Pop One"
+                "value": "AshiyaRadioアシヤ ラヂヲ"
               }
             },
             {
               "name": {
-                "value": "Ottava"
+                "value": "City Poppers"
               }
             },
             {
               "name": {
-                "value": "Súper Tokio Radio"
+                "value": "stereo anime"
               }
             },
             {
               "name": {
-                "value": "Real Love Music Radio Future Funk"
+                "value": "大富ラジオ"
               }
             },
             {
               "name": {
-                "value": "Otaku Music Radio"
+                "value": "J Pop Powerplay Kawaii"
               }
             },
             {
               "name": {
-                "value": "RadiCro"
+                "value": "FM Kahoku"
               }
             },
             {
               "name": {
-                "value": "J Club Powerplay HipHop"
+                "value": "Replay NEWS 日本語"
               }
             },
             {
               "name": {
-                "value": "AFN GO Tokyo"
+                "value": "asia DREAM radio Japan Hits"
               }
             },
             {
               "name": {
-                "value": "J Rock Powerplay"
+                "value": "Chiafuru"
               }
             },
             {
               "name": {
-                "value": "J POP Powerplay"
-              }
-            },
-            {
-              "name": {
-                "value": "Vocaloid Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Listen moe J Pop"
-              }
-            },
-            {
-              "name": {
-                "value": "All Classical Piano"
-              }
-            },
-            {
-              "name": {
-                "value": "WVVV"
-              }
-            },
-            {
-              "name": {
-                "value": "Opening Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Kamakura FM"
-              }
-            },
-            {
-              "name": {
-                "value": "Big B Radio JPOP"
-              }
-            },
-            {
-              "name": {
-                "value": "Justplay"
-              }
-            },
-            {
-              "name": {
-                "value": "MILCpod"
-              }
-            },
-            {
-              "name": {
-                "value": "All Classical New Releases"
-              }
-            },
-            {
-              "name": {
-                "value": "AISA Radio ALPS"
-              }
-            },
-            {
-              "name": {
-                "value": "Radi fm クラシック Nippon"
-              }
-            },
-            {
-              "name": {
-                "value": "otohama Coastal Soundscape from The University of Tokyo"
-              }
-            },
-            {
-              "name": {
-                "value": "R a dio"
+                "value": "Retro PC GAME MUSIC Streaming Radio"
               }
             },
             {
@@ -388,47 +253,37 @@
             },
             {
               "name": {
-                "value": "Nightwave Plaza"
-              }
-            },
-            {
-              "name": {
-                "value": "Animenfo"
-              }
-            },
-            {
-              "name": {
                 "value": "Listen Moe JPop Vorbis"
               }
             },
             {
               "name": {
-                "value": "yamanakako from Fuji Iyashinomori Woodland Study Center"
+                "value": "Gold"
               }
             },
             {
               "name": {
-                "value": "JPopsuki Radio"
+                "value": "J POP Powerplay"
               }
             },
             {
               "name": {
-                "value": "Rainwave All"
+                "value": "City Pop One"
               }
             },
             {
               "name": {
-                "value": "XWave Radio"
+                "value": "RadiCro"
               }
             },
             {
               "name": {
-                "value": "An Opera Celebration"
+                "value": "Vocaloid Radio"
               }
             },
             {
               "name": {
-                "value": "Radio Shiga"
+                "value": "Súper Tokio Radio"
               }
             },
             {
@@ -438,12 +293,12 @@
             },
             {
               "name": {
-                "value": "tilderadio"
+                "value": "AFN GO Tokyo"
               }
             },
             {
               "name": {
-                "value": "Shmupradio"
+                "value": "Big B Radio JPOP"
               }
             },
             {
@@ -453,12 +308,157 @@
             },
             {
               "name": {
-                "value": "WREP"
+                "value": "Ottava"
+              }
+            },
+            {
+              "name": {
+                "value": "Beethoven Piano Sonatas"
+              }
+            },
+            {
+              "name": {
+                "value": "Kamakura FM"
+              }
+            },
+            {
+              "name": {
+                "value": "Kawaii Anime Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radi fm クラシック Nippon"
+              }
+            },
+            {
+              "name": {
+                "value": "JPopsuki Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "J Rock Powerplay"
+              }
+            },
+            {
+              "name": {
+                "value": "Rainwave All"
+              }
+            },
+            {
+              "name": {
+                "value": "AISA Radio ALPS"
+              }
+            },
+            {
+              "name": {
+                "value": "Opening Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Nightwave Plaza"
+              }
+            },
+            {
+              "name": {
+                "value": "Otaku Music Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Shiga"
+              }
+            },
+            {
+              "name": {
+                "value": "Listen moe J Pop"
+              }
+            },
+            {
+              "name": {
+                "value": "yamanakako from Fuji Iyashinomori Woodland Study Center"
+              }
+            },
+            {
+              "name": {
+                "value": "All Classical New Releases"
+              }
+            },
+            {
+              "name": {
+                "value": "WVVV"
+              }
+            },
+            {
+              "name": {
+                "value": "J Club Powerplay HipHop"
               }
             },
             {
               "name": {
                 "value": "A Radio for ACG others"
+              }
+            },
+            {
+              "name": {
+                "value": "All Classical Piano"
+              }
+            },
+            {
+              "name": {
+                "value": "WREP"
+              }
+            },
+            {
+              "name": {
+                "value": "Real Love Music Radio Future Funk"
+              }
+            },
+            {
+              "name": {
+                "value": "Animenfo"
+              }
+            },
+            {
+              "name": {
+                "value": "XWave Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "otohama Coastal Soundscape from The University of Tokyo"
+              }
+            },
+            {
+              "name": {
+                "value": "An Opera Celebration"
+              }
+            },
+            {
+              "name": {
+                "value": "tilderadio"
+              }
+            },
+            {
+              "name": {
+                "value": "Justplay"
+              }
+            },
+            {
+              "name": {
+                "value": "R a dio"
+              }
+            },
+            {
+              "name": {
+                "value": "MILCpod"
+              }
+            },
+            {
+              "name": {
+                "value": "Shmupradio"
               }
             },
             {

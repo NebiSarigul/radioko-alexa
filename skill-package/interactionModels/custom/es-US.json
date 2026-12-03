@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radioko",
+      "invocationName": "radios del mundo",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -145,6 +145,30 @@
             },
             {
               "name": {
+                "value": "WAMU American University Radio",
+                "synonyms": [
+                  "w. a. m. u. American University Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WREK Atlanta",
+                "synonyms": [
+                  "w. r. e. k. Atlanta"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KUSC Los Angeles CA",
+                "synonyms": [
+                  "k. u. s. c. Los Angeles c. a."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "WBBR Bloomberg Radio New York NY",
                 "synonyms": [
                   "w. b. b. r. Bloomberg Radio New York n. y."
@@ -153,9 +177,9 @@
             },
             {
               "name": {
-                "value": "WFMU",
+                "value": "KISS FM WKSC FM Chicago",
                 "synonyms": [
-                  "w. f. m. u."
+                  "k. i. s. s. f. m. w. k. s. c. f. m. Chicago"
                 ]
               }
             },
@@ -177,89 +201,9 @@
             },
             {
               "name": {
-                "value": "WBUR FM Boston",
+                "value": "KTSA",
                 "synonyms": [
-                  "w. b. u. r. f. m. Boston"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WREK Atlanta",
-                "synonyms": [
-                  "w. r. e. k. Atlanta"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WBGO Jazz FM",
-                "synonyms": [
-                  "w. b. g. o. Jazz f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WFUV",
-                "synonyms": [
-                  "w. f. u. v."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WQHT Hot",
-                "synonyms": [
-                  "w. q. h. t. Hot"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WMVP AM",
-                "synonyms": [
-                  "w. m. v. p. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WQXR",
-                "synonyms": [
-                  "w. q. x. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WAMU American University Radio",
-                "synonyms": [
-                  "w. a. m. u. American University Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KUSC Los Angeles CA",
-                "synonyms": [
-                  "k. u. s. c. Los Angeles c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "C SPAN",
-                "synonyms": [
-                  "C s. p. a. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WEOW FM",
-                "synonyms": [
-                  "w. e. o. w. f. m."
+                  "k. t. s. a."
                 ]
               }
             },
@@ -273,410 +217,9 @@
             },
             {
               "name": {
-                "value": "KISS FM WKSC FM Chicago",
+                "value": "WQHT Hot",
                 "synonyms": [
-                  "k. i. s. s. f. m. w. k. s. c. f. m. Chicago"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Score"
-              }
-            },
-            {
-              "name": {
-                "value": "KPFA",
-                "synonyms": [
-                  "k. p. f. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WHYY Philadelphia PA",
-                "synonyms": [
-                  "w. h. y. y. Philadelphia p. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KORA The Texas Country Original",
-                "synonyms": [
-                  "k. o. r. a. The Texas Country Original"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KFI",
-                "synonyms": [
-                  "k. f. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WHYI FM Miami",
-                "synonyms": [
-                  "w. h. y. i. f. m. Miami"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KQED San Francisco CA",
-                "synonyms": [
-                  "k. q. e. d. San Francisco c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WDCB Jazz Blues Chicago IL",
-                "synonyms": [
-                  "w. d. c. b. Jazz Blues Chicago i. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "News Talk KLVI",
-                "synonyms": [
-                  "News Talk k. l. v. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WUWM Milwaukee's NPR",
-                "synonyms": [
-                  "w. u. w. m. Milwaukee's n. p. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WWOZ New Orleans LA",
-                "synonyms": [
-                  "w. w. o. z. New Orleans l. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "dublab"
-              }
-            },
-            {
-              "name": {
-                "value": "WUNC Chapel Hill NC",
-                "synonyms": [
-                  "w. u. n. c. Chapel Hill n. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Jazz Minneapolis KBEM",
-                "synonyms": [
-                  "Jazz Minneapolis k. b. e. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WTOP FM",
-                "synonyms": [
-                  "w. t. o. p. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WLTW LiteFM FM New York NY",
-                "synonyms": [
-                  "w. l. t. w. LiteFM f. m. New York n. y."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "All Classical Portland"
-              }
-            },
-            {
-              "name": {
-                "value": "Exa FM Las Vegas FM KXLI",
-                "synonyms": [
-                  "Exa f. m. Las Vegas f. m. k. x. l. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The River WQRV",
-                "synonyms": [
-                  "The River w. q. r. v."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Current KCMP",
-                "synonyms": [
-                  "The Current k. c. m. p."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KXLU Los Angeles CA",
-                "synonyms": [
-                  "k. x. l. u. Los Angeles c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WXPN Philadelphia PA",
-                "synonyms": [
-                  "w. x. p. n. Philadelphia p. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WICN Public Radio",
-                "synonyms": [
-                  "w. i. c. n. Public Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WSIX FM The Big",
-                "synonyms": [
-                  "w. s. i. x. f. m. The Big"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WMIL FM",
-                "synonyms": [
-                  "w. m. i. l. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WDVE",
-                "synonyms": [
-                  "w. d. v. e."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KPCC",
-                "synonyms": [
-                  "k. p. c. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WQXI AM Atlanta Radio Korea",
-                "synonyms": [
-                  "w. q. x. i. a. m. Atlanta Radio Korea"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WCPE TheClassicalStation",
-                "synonyms": [
-                  "w. c. p. e. TheClassicalStation"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KUTX FM",
-                "synonyms": [
-                  "k. u. t. x. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KWSS Scottsdale Phoenix Arizona",
-                "synonyms": [
-                  "k. w. s. s. Scottsdale Phoenix Arizona"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KOPB Oregon Public Broadcasting",
-                "synonyms": [
-                  "k. o. p. b. Oregon Public Broadcasting"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KALX Berkeley",
-                "synonyms": [
-                  "k. a. l. x. Berkeley"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Scifi Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "KUMU",
-                "synonyms": [
-                  "k. u. m. u."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KUER NPR Utah",
-                "synonyms": [
-                  "k. u. e. r. n. p. r. Utah"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WJRR Orlando's Rock Station",
-                "synonyms": [
-                  "w. j. r. r. Orlando's Rock Station"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Power"
-              }
-            },
-            {
-              "name": {
-                "value": "WBNH LP Bedford New Hampshire",
-                "synonyms": [
-                  "w. b. n. h. l. p. Bedford New Hampshire"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KSDS Jazz San Diego CA",
-                "synonyms": [
-                  "k. s. d. s. Jazz San Diego c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Country WRWD",
-                "synonyms": [
-                  "Country w. r. w. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WYMS Radio Milwaukee",
-                "synonyms": [
-                  "w. y. m. s. Radio Milwaukee"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WERS",
-                "synonyms": [
-                  "w. e. r. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KCRW Live FM",
-                "synonyms": [
-                  "k. c. r. w. Live f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WCMC FM The Fan ESPN",
-                "synonyms": [
-                  "w. c. m. c. f. m. The Fan e. s. p. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WNCW",
-                "synonyms": [
-                  "w. n. c. w."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KHQN AM Krishna Radio",
-                "synonyms": [
-                  "k. h. q. n. a. m. Krishna Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM The Talker",
-                "synonyms": [
-                  "f. m. The Talker"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WHRB Harvard Radio Broadcasting",
-                "synonyms": [
-                  "w. h. r. b. Harvard Radio Broadcasting"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KIRO FM",
-                "synonyms": [
-                  "k. i. r. o. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KNBR AM San Francisco CA",
-                "synonyms": [
-                  "k. n. b. r. a. m. San Francisco c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KLYY Jose FM Riverside CA",
-                "synonyms": [
-                  "k. l. y. y. Jose f. m. Riverside c. a."
+                  "w. q. h. t. Hot"
                 ]
               }
             },
@@ -690,249 +233,102 @@
             },
             {
               "name": {
-                "value": "WSNR Davidzon Radio Jersey City NJ",
+                "value": "WFMU",
                 "synonyms": [
-                  "w. s. n. r. Davidzon Radio Jersey City n. j."
+                  "w. f. m. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "KISS FM WEGR Memphis",
+                "value": "dublab"
+              }
+            },
+            {
+              "name": {
+                "value": "WBNH LP Bedford New Hampshire",
                 "synonyms": [
-                  "k. i. s. s. f. m. w. e. g. r. Memphis"
+                  "w. b. n. h. l. p. Bedford New Hampshire"
                 ]
               }
             },
             {
               "name": {
-                "value": "KISS WXKS FM Boston",
+                "value": "WBGO Jazz FM",
                 "synonyms": [
-                  "k. i. s. s. w. x. k. s. f. m. Boston"
+                  "w. b. g. o. Jazz f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "WMFE FM",
+                "value": "WDAV Classical Public Radio FM",
                 "synonyms": [
-                  "w. m. f. e. f. m."
+                  "w. d. a. v. Classical Public Radio f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Country Classics KOUU AM FM",
+                "value": "KUMU",
                 "synonyms": [
-                  "Country Classics k. o. u. u. a. m. f. m."
+                  "k. u. m. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "KOOP",
+                "value": "KORA The Texas Country Original",
                 "synonyms": [
-                  "k. o. o. p."
+                  "k. o. r. a. The Texas Country Original"
                 ]
               }
             },
             {
               "name": {
-                "value": "KZHP LP K ZAP",
+                "value": "WMVP AM",
                 "synonyms": [
-                  "k. z. h. p. l. p. K z. a. p."
+                  "w. m. v. p. a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "FM KWMU",
+                "value": "WYEP",
                 "synonyms": [
-                  "f. m. k. w. m. u."
+                  "w. y. e. p."
                 ]
               }
             },
             {
               "name": {
-                "value": "KRBX Radio Boise Boise ID",
+                "value": "C SPAN",
                 "synonyms": [
-                  "k. r. b. x. Radio Boise Boise i. d."
+                  "C s. p. a. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "WDET FM Detroit Public Radio",
+                "value": "WFUV",
                 "synonyms": [
-                  "w. d. e. t. f. m. Detroit Public Radio"
+                  "w. f. u. v."
                 ]
               }
             },
             {
               "name": {
-                "value": "WIGN AM Bluegrass Gospel",
+                "value": "KRCC Colorado Public Radio",
                 "synonyms": [
-                  "w. i. g. n. a. m. Bluegrass Gospel"
+                  "k. r. c. c. Colorado Public Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "WHMI FM",
+                "value": "WQXR",
                 "synonyms": [
-                  "w. h. m. i. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WHIL Alabama Public Radio",
-                "synonyms": [
-                  "w. h. i. l. Alabama Public Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KOYY Fargo ND",
-                "synonyms": [
-                  "k. o. y. y. Fargo n. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KNKX",
-                "synonyms": [
-                  "k. n. k. x."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Hankook KSUH AM KWYZ AM",
-                "synonyms": [
-                  "Radio Hankook k. s. u. h. a. m. k. w. y. z. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KZBQ East Idaho's Favorite Country",
-                "synonyms": [
-                  "k. z. b. q. East Idaho's Favorite Country"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KVRX",
-                "synonyms": [
-                  "k. v. r. x."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WFRE Free Country",
-                "synonyms": [
-                  "w. f. r. e. Free Country"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WHIR Newstalk Sports",
-                "synonyms": [
-                  "w. h. i. r. Newstalk Sports"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WBEZ Chicago Public Radio",
-                "synonyms": [
-                  "w. b. e. z. Chicago Public Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "News Talk KTRH",
-                "synonyms": [
-                  "News Talk k. t. r. h."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WWSP UW Stevens Point",
-                "synonyms": [
-                  "w. w. s. p. u. w. Stevens Point"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KPFK FM Listener Sponsored Pacifica Radio",
-                "synonyms": [
-                  "k. p. f. k. f. m. Listener Sponsored Pacifica Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WGLT",
-                "synonyms": [
-                  "w. g. l. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WMUU LP Madison Wisconsin",
-                "synonyms": [
-                  "w. m. u. u. l. p. Madison Wisconsin"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WTMC AM FM Wilmington Delaware",
-                "synonyms": [
-                  "w. t. m. c. a. m. f. m. Wilmington Delaware"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WXRV The River Andover MA",
-                "synonyms": [
-                  "w. x. r. v. The River Andover m. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WNTK News Talk",
-                "synonyms": [
-                  "w. n. t. k. News Talk"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WKHR",
-                "synonyms": [
-                  "w. k. h. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KCFR Colorado Public Radio News",
-                "synonyms": [
-                  "k. c. f. r. Colorado Public Radio News"
+                  "w. q. x. r."
                 ]
               }
             },
@@ -946,73 +342,270 @@
             },
             {
               "name": {
-                "value": "KSCO Talk Back Radio AM Santa Cruz CA",
+                "value": "KSKO FM McGrath AK",
                 "synonyms": [
-                  "k. s. c. o. Talk Back Radio a. m. Santa Cruz c. a."
+                  "k. s. k. o. f. m. McGrath a. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "WKTU KTU The Beat of New York",
+                "value": "WIYY Rock",
                 "synonyms": [
-                  "w. k. t. u. k. t. u. The Beat of New York"
+                  "w. i. y. y. Rock"
                 ]
               }
             },
             {
               "name": {
-                "value": "KJZZ Phoenix AZ",
+                "value": "WDVE",
                 "synonyms": [
-                  "k. j. z. z. Phoenix a. z."
+                  "w. d. v. e."
                 ]
               }
             },
             {
               "name": {
-                "value": "KRRL Real",
+                "value": "WITR",
                 "synonyms": [
-                  "k. r. r. l. Real"
+                  "w. i. t. r."
                 ]
               }
             },
             {
               "name": {
-                "value": "WAXQ New York",
+                "value": "WHYY Philadelphia PA",
                 "synonyms": [
-                  "w. a. x. q. New York"
+                  "w. h. y. y. Philadelphia p. a."
                 ]
               }
             },
             {
               "name": {
-                "value": "KZOK",
+                "value": "All Classical Portland"
+              }
+            },
+            {
+              "name": {
+                "value": "News Talk WRNO",
                 "synonyms": [
-                  "k. z. o. k."
+                  "News Talk w. r. n. o."
                 ]
               }
             },
             {
               "name": {
-                "value": "WLIT FM LITE FM",
+                "value": "Exa FM Las Vegas FM KXLI",
                 "synonyms": [
-                  "w. l. i. t. f. m. l. i. t. e. f. m."
+                  "Exa f. m. Las Vegas f. m. k. x. l. i."
                 ]
               }
             },
             {
               "name": {
-                "value": "WPSU Penn State University",
+                "value": "GBH",
                 "synonyms": [
-                  "w. p. s. u. Penn State University"
+                  "g. b. h."
                 ]
               }
             },
             {
               "name": {
-                "value": "WKNC",
+                "value": "WVBR",
                 "synonyms": [
-                  "w. k. n. c."
+                  "w. v. b. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KDLM Radio",
+                "synonyms": [
+                  "k. d. l. m. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WJRR Orlando's Rock Station",
+                "synonyms": [
+                  "w. j. r. r. Orlando's Rock Station"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WEOW FM",
+                "synonyms": [
+                  "w. e. o. w. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPFA",
+                "synonyms": [
+                  "k. p. f. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WTOP FM",
+                "synonyms": [
+                  "w. t. o. p. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WOSU NPR News",
+                "synonyms": [
+                  "w. o. s. u. n. p. r. News"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WXPN Philadelphia PA",
+                "synonyms": [
+                  "w. x. p. n. Philadelphia p. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KLYY Jose FM Riverside CA",
+                "synonyms": [
+                  "k. l. y. y. Jose f. m. Riverside c. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Polskie Radio Chicago WNVR",
+                "synonyms": [
+                  "Polskie Radio Chicago w. n. v. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WYNK",
+                "synonyms": [
+                  "w. y. n. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KCRW Live FM",
+                "synonyms": [
+                  "k. c. r. w. Live f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Arizona Sports KMVP",
+                "synonyms": [
+                  "Arizona Sports k. m. v. p."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WNOE",
+                "synonyms": [
+                  "w. n. o. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KXTJ Classic Hits San Antonio Texas",
+                "synonyms": [
+                  "k. x. t. j. Classic Hits San Antonio Texas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "New Jersey WKXW",
+                "synonyms": [
+                  "New Jersey w. k. x. w."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KISS FM KJNY",
+                "synonyms": [
+                  "k. i. s. s. f. m. k. j. n. y."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KQED San Francisco CA",
+                "synonyms": [
+                  "k. q. e. d. San Francisco c. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "News Talk KLVI",
+                "synonyms": [
+                  "News Talk k. l. v. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WFLA AM Tampa Bay FL",
+                "synonyms": [
+                  "w. f. l. a. a. m. Tampa Bay f. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KUTX FM",
+                "synonyms": [
+                  "k. u. t. x. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The River WQRV",
+                "synonyms": [
+                  "The River w. q. r. v."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KGB",
+                "synonyms": [
+                  "k. g. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KMSW Classic Rock FM",
+                "synonyms": [
+                  "k. m. s. w. Classic Rock f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WMMS",
+                "synonyms": [
+                  "w. m. m. s."
                 ]
               }
             },
@@ -1026,49 +619,429 @@
             },
             {
               "name": {
-                "value": "KEST AM",
+                "value": "Jazz Minneapolis KBEM",
                 "synonyms": [
-                  "k. e. s. t. a. m."
+                  "Jazz Minneapolis k. b. e. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KIIS FM",
+                "value": "Wiod"
+              }
+            },
+            {
+              "name": {
+                "value": "WNBL",
                 "synonyms": [
-                  "k. i. i. s. f. m."
+                  "w. n. b. l."
                 ]
               }
             },
             {
               "name": {
-                "value": "KUT FM",
+                "value": "WBAI Pacifica",
                 "synonyms": [
-                  "k. u. t. f. m."
+                  "w. b. a. i. Pacifica"
                 ]
               }
             },
             {
               "name": {
-                "value": "WNYU",
+                "value": "KELB Lake Charles Louisiana",
                 "synonyms": [
-                  "w. n. y. u."
+                  "k. e. l. b. Lake Charles Louisiana"
                 ]
               }
             },
             {
               "name": {
-                "value": "WVCY FM Milwaukee",
+                "value": "WSM Nashville TN",
                 "synonyms": [
-                  "w. v. c. y. f. m. Milwaukee"
+                  "w. s. m. Nashville t. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "WJEN Cat Country",
+                "value": "WWOZ New Orleans LA",
                 "synonyms": [
-                  "w. j. e. n. Cat Country"
+                  "w. w. o. z. New Orleans l. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPBS",
+                "synonyms": [
+                  "k. p. b. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WLS FM Chicago IL",
+                "synonyms": [
+                  "w. l. s. f. m. Chicago i. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KFI",
+                "synonyms": [
+                  "k. f. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WKTU KTU The Beat of New York",
+                "synonyms": [
+                  "w. k. t. u. k. t. u. The Beat of New York"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WTAM",
+                "synonyms": [
+                  "w. t. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WJLB",
+                "synonyms": [
+                  "w. j. l. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WFMF",
+                "synonyms": [
+                  "w. f. m. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KFBK",
+                "synonyms": [
+                  "k. f. b. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WSB UGA",
+                "synonyms": [
+                  "w. s. b. u. g. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPOA FM Lahaina Hi",
+                "synonyms": [
+                  "k. p. o. a. f. m. Lahaina Hi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WQXI AM Atlanta Radio Korea",
+                "synonyms": [
+                  "w. q. x. i. a. m. Atlanta Radio Korea"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KQTM ESPN The Team",
+                "synonyms": [
+                  "k. q. t. m. e. s. p. n. The Team"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KEUL Glacier City Radio",
+                "synonyms": [
+                  "k. e. u. l. Glacier City Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WJCR Upton Kentucky",
+                "synonyms": [
+                  "w. j. c. r. Upton Kentucky"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Keys Talk WPIK",
+                "synonyms": [
+                  "Keys Talk w. p. i. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPPM Lake Charles Louisiana",
+                "synonyms": [
+                  "k. p. p. m. Lake Charles Louisiana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDCB Jazz Blues Chicago IL",
+                "synonyms": [
+                  "w. d. c. b. Jazz Blues Chicago i. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KALX Berkeley",
+                "synonyms": [
+                  "k. a. l. x. Berkeley"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KRRL Real",
+                "synonyms": [
+                  "k. r. r. l. Real"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KISS WXKS FM Boston",
+                "synonyms": [
+                  "k. i. s. s. w. x. k. s. f. m. Boston"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CRB Classical",
+                "synonyms": [
+                  "c. r. b. Classical"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KHEY Country",
+                "synonyms": [
+                  "k. h. e. y. Country"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBJC FM Baltimore",
+                "synonyms": [
+                  "w. b. j. c. f. m. Baltimore"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Eagle KKGL",
+                "synonyms": [
+                  "The Eagle k. k. g. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KFAB",
+                "synonyms": [
+                  "k. f. a. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KSGN",
+                "synonyms": [
+                  "k. s. g. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KHTQ Rock Hayden ID",
+                "synonyms": [
+                  "k. h. t. q. Rock Hayden i. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Idaho's Hit Music Channel"
+              }
+            },
+            {
+              "name": {
+                "value": "WKDZ FM FM",
+                "synonyms": [
+                  "w. k. d. z. f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KGBI",
+                "synonyms": [
+                  "k. g. b. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KMYZ The Edge",
+                "synonyms": [
+                  "k. m. y. z. The Edge"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WCCQ FM",
+                "synonyms": [
+                  "w. c. c. q. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Interlochen Public Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "KQRZ LP FM",
+                "synonyms": [
+                  "k. q. r. z. l. p. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WGAG Little Buddy Radio",
+                "synonyms": [
+                  "w. g. a. g. Little Buddy Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WERC",
+                "synonyms": [
+                  "w. e. r. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WMOT Roots Radio",
+                "synonyms": [
+                  "w. m. o. t. Roots Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WUWF FM",
+                "synonyms": [
+                  "w. u. w. f. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WWSW Pittsburgh Pennsylvania",
+                "synonyms": [
+                  "w. w. s. w. Pittsburgh Pennsylvania"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Michigan Public"
+              }
+            },
+            {
+              "name": {
+                "value": "WICN Public Radio",
+                "synonyms": [
+                  "w. i. c. n. Public Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KIRO FM",
+                "synonyms": [
+                  "k. i. r. o. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KZOK",
+                "synonyms": [
+                  "k. z. o. k."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KGOR",
+                "synonyms": [
+                  "k. g. o. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WMFE FM",
+                "synonyms": [
+                  "w. m. f. e. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDET FM Detroit Public Radio",
+                "synonyms": [
+                  "w. d. e. t. f. m. Detroit Public Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WTJU FM",
+                "synonyms": [
+                  "w. t. j. u. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WYPR FM",
+                "synonyms": [
+                  "w. y. p. r. f. m."
                 ]
               }
             },
@@ -1082,9 +1055,9 @@
             },
             {
               "name": {
-                "value": "KMKT KATY Country",
+                "value": "The Bear KJRB",
                 "synonyms": [
-                  "k. m. k. t. k. a. t. y. Country"
+                  "The Bear k. j. r. b."
                 ]
               }
             },
@@ -1093,6 +1066,315 @@
                 "value": "KSPB Stevenson Pebble Beach",
                 "synonyms": [
                   "k. s. p. b. Stevenson Pebble Beach"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WMNF Tampa Community Conscious",
+                "synonyms": [
+                  "w. m. n. f. Tampa Community Conscious"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WQRS FM The GOAT",
+                "synonyms": [
+                  "w. q. r. s. f. m. The g. o. a. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPUB NPR Arizona",
+                "synonyms": [
+                  "k. p. u. b. n. p. r. Arizona"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The River Sacramento KYRV",
+                "synonyms": [
+                  "The River Sacramento k. y. r. v."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KOSI",
+                "synonyms": [
+                  "k. o. s. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WMIC",
+                "synonyms": [
+                  "w. m. i. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KNON FM Dallas",
+                "synonyms": [
+                  "k. n. o. n. f. m. Dallas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KWEW LP Fearless Wenatchee Washington",
+                "synonyms": [
+                  "k. w. e. w. l. p. Fearless Wenatchee Washington"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBHY AM Christian Mobile Alabama",
+                "synonyms": [
+                  "w. b. h. y. a. m. Christian Mobile Alabama"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KBLU Aggie Radio Utah State University",
+                "synonyms": [
+                  "k. b. l. u. Aggie Radio Utah State University"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KJHK FM",
+                "synonyms": [
+                  "k. j. h. k. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KHMV LP FM KHMB AM",
+                "synonyms": [
+                  "k. h. m. v. l. p. f. m. k. h. m. b. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KMFA Classical Austin TX",
+                "synonyms": [
+                  "k. m. f. a. Classical Austin t. x."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WAVH FM Daphne",
+                "synonyms": [
+                  "w. a. v. h. f. m. Daphne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPCG Trumpet Radio Edmond Oklahoma",
+                "synonyms": [
+                  "k. p. c. g. Trumpet Radio Edmond Oklahoma"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WLTW LiteFM FM New York NY",
+                "synonyms": [
+                  "w. l. t. w. LiteFM f. m. New York n. y."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBZ News Radio",
+                "synonyms": [
+                  "w. b. z. News Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDAS FM",
+                "synonyms": [
+                  "w. d. a. s. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WZXR",
+                "synonyms": [
+                  "w. z. x. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRVO Oswego NY",
+                "synonyms": [
+                  "w. r. v. o. Oswego n. y."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBGL",
+                "synonyms": [
+                  "w. b. g. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WOOD AM FM",
+                "synonyms": [
+                  "w. o. o. d. a. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WSDL Rhythm News",
+                "synonyms": [
+                  "w. s. d. l. Rhythm News"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WVKR FM Independent Radio",
+                "synonyms": [
+                  "w. v. k. r. f. m. Independent Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "GPB",
+                "synonyms": [
+                  "g. p. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBOB Jacksonville",
+                "synonyms": [
+                  "w. b. o. b. Jacksonville"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WCPT AM Willow Springs IL",
+                "synonyms": [
+                  "w. c. p. t. a. m. Willow Springs i. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Free Brooklyn"
+              }
+            },
+            {
+              "name": {
+                "value": "KMHD",
+                "synonyms": [
+                  "k. m. h. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDAY AM",
+                "synonyms": [
+                  "w. d. a. y. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRBH FM Reading Radio",
+                "synonyms": [
+                  "w. r. b. h. f. m. Reading Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ESPN Billings KBLG",
+                "synonyms": [
+                  "e. s. p. n. Billings k. b. l. g."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WSMR Classical FM",
+                "synonyms": [
+                  "w. s. m. r. Classical f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBFJ Your Family Statio",
+                "synonyms": [
+                  "w. b. f. j. Your Family Statio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KRVS",
+                "synonyms": [
+                  "k. r. v. s."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDRM Decatur Huntsville AL",
+                "synonyms": [
+                  "w. d. r. m. Decatur Huntsville a. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "News talk KQQQ",
+                "synonyms": [
+                  "News talk k. q. q. q."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRUC",
+                "synonyms": [
+                  "w. r. u. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRPI Troy FM",
+                "synonyms": [
+                  "w. r. p. i. Troy f. m."
                 ]
               }
             },
@@ -1114,9 +1396,57 @@
             },
             {
               "name": {
+                "value": "News Talk KTRH",
+                "synonyms": [
+                  "News Talk k. t. r. h."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WBPM",
+                "synonyms": [
+                  "w. b. p. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Classy KMGR",
+                "synonyms": [
+                  "Classy k. m. g. r."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "WLUW FM Chicago Sound Alliance",
                 "synonyms": [
                   "w. l. u. w. f. m. Chicago Sound Alliance"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KUSF LP University of San Francisco California",
+                "synonyms": [
+                  "k. u. s. f. l. p. University of San Francisco California"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WYAR Heritage Radio Yarmouth Maine",
+                "synonyms": [
+                  "w. y. a. r. Heritage Radio Yarmouth Maine"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KCSU",
+                "synonyms": [
+                  "k. c. s. u."
                 ]
               }
             },
@@ -1130,475 +1460,57 @@
             },
             {
               "name": {
-                "value": "KDRM",
+                "value": "KXGN AM",
                 "synonyms": [
-                  "k. d. r. m."
+                  "k. x. g. n. a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KWEW LP Fearless Wenatchee Washington",
+                "value": "WUNH",
                 "synonyms": [
-                  "k. w. e. w. l. p. Fearless Wenatchee Washington"
+                  "w. u. n. h."
                 ]
               }
             },
             {
               "name": {
-                "value": "ClassX Radio WHSS FM Hamilton Ohio",
+                "value": "KIXY FM San Angelo",
                 "synonyms": [
-                  "ClassX Radio w. h. s. s. f. m. Hamilton Ohio"
+                  "k. i. x. y. f. m. San Angelo"
                 ]
               }
             },
             {
               "name": {
-                "value": "WUIT Radio Transformación Durham North Carolina",
+                "value": "KUNA La Ponderosa Palm Springs",
                 "synonyms": [
-                  "w. u. i. t. Radio Transformación Durham North Carolina"
+                  "k. u. n. a. La Ponderosa Palm Springs"
                 ]
               }
             },
             {
               "name": {
-                "value": "WUWF FM",
+                "value": "KORR",
                 "synonyms": [
-                  "w. u. w. f. f. m."
+                  "k. o. r. r."
                 ]
               }
             },
             {
               "name": {
-                "value": "WLS FM Chicago IL",
+                "value": "WFFR Muskegon Michigan",
                 "synonyms": [
-                  "w. l. s. f. m. Chicago i. l."
+                  "w. f. f. r. Muskegon Michigan"
                 ]
               }
             },
             {
               "name": {
-                "value": "KCEA Atherton CA",
+                "value": "WBPT Classic Rock Birmingham Alabama",
                 "synonyms": [
-                  "k. c. e. a. Atherton c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WDAV Classical Public Radio FM",
-                "synonyms": [
-                  "w. d. a. v. Classical Public Radio f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WBZ News Radio",
-                "synonyms": [
-                  "w. b. z. News Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WUCF Jazz Orlando Florida",
-                "synonyms": [
-                  "w. u. c. f. Jazz Orlando Florida"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KBAQ K Bach Classical",
-                "synonyms": [
-                  "k. b. a. q. K Bach Classical"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KXRY X Ray FM Portland OR",
-                "synonyms": [
-                  "k. x. r. y. X Ray f. m. Portland o. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WJR Detroit MI",
-                "synonyms": [
-                  "w. j. r. Detroit m. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WKAR AM NewsTalk",
-                "synonyms": [
-                  "w. k. a. r. a. m. NewsTalk"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WTMD",
-                "synonyms": [
-                  "w. t. m. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WDAS FM",
-                "synonyms": [
-                  "w. d. a. s. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KDUS NBC Sports Tempe AZ",
-                "synonyms": [
-                  "k. d. u. s. n. b. c. Sports Tempe a. z."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WJLB",
-                "synonyms": [
-                  "w. j. l. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KKRQ The Fox",
-                "synonyms": [
-                  "k. k. r. q. The Fox"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NewsRadio WHAS",
-                "synonyms": [
-                  "NewsRadio w. h. a. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Eagle KKGL",
-                "synonyms": [
-                  "The Eagle k. k. g. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Kiss"
-              }
-            },
-            {
-              "name": {
-                "value": "KMUD Redwood Community Radio Garberville CA",
-                "synonyms": [
-                  "k. m. u. d. Redwood Community Radio Garberville c. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WYEP",
-                "synonyms": [
-                  "w. y. e. p."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WSDL Rhythm News",
-                "synonyms": [
-                  "w. s. d. l. Rhythm News"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WGN Radio",
-                "synonyms": [
-                  "w. g. n. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WAPL",
-                "synonyms": [
-                  "w. a. p. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KFJC",
-                "synonyms": [
-                  "k. f. j. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WTMJ",
-                "synonyms": [
-                  "w. t. m. j."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WGCU Fort Myers FL",
-                "synonyms": [
-                  "w. g. c. u. Fort Myers f. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KUSU FM Logan UT",
-                "synonyms": [
-                  "k. u. s. u. f. m. Logan u. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "GBH",
-                "synonyms": [
-                  "g. b. h."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KRTS Marfa Public Radio",
-                "synonyms": [
-                  "k. r. t. s. Marfa Public Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WYPR FM",
-                "synonyms": [
-                  "w. y. p. r. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Idaho's Hit Music Channel"
-              }
-            },
-            {
-              "name": {
-                "value": "WSMR Classical FM",
-                "synonyms": [
-                  "w. s. m. r. Classical f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KPBX",
-                "synonyms": [
-                  "k. p. b. x."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KTSA",
-                "synonyms": [
-                  "k. t. s. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KODJ",
-                "synonyms": [
-                  "k. o. d. j."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WRTI Jazz",
-                "synonyms": [
-                  "w. r. t. i. Jazz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KBST",
-                "synonyms": [
-                  "k. b. s. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KFFR",
-                "synonyms": [
-                  "k. f. f. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KINK FM",
-                "synonyms": [
-                  "k. i. n. k. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KVET Austin's All Time Country Favorites",
-                "synonyms": [
-                  "k. v. e. t. Austin's All Time Country Favorites"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WDAE Tampa Bay's Sports Radio",
-                "synonyms": [
-                  "w. d. a. e. Tampa Bay's Sports Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Joe FM WMJO",
-                "synonyms": [
-                  "Joe f. m. w. m. j. o."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WPRB FM",
-                "synonyms": [
-                  "w. p. r. b. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WIZU Radio Newark",
-                "synonyms": [
-                  "w. i. z. u. Radio Newark"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KISS FM KJNY",
-                "synonyms": [
-                  "k. i. s. s. f. m. k. j. n. y."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WURD Radio",
-                "synonyms": [
-                  "w. u. r. d. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WZVN FM",
-                "synonyms": [
-                  "w. z. v. n. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KCUR Kansas City Public Radio",
-                "synonyms": [
-                  "k. c. u. r. Kansas City Public Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KNON FM Dallas",
-                "synonyms": [
-                  "k. n. o. n. f. m. Dallas"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KXPB LP Pacific Beach Washington",
-                "synonyms": [
-                  "k. x. p. b. l. p. Pacific Beach Washington"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "AM Radio Chicago",
-                "synonyms": [
-                  "a. m. Radio Chicago"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WBHM",
-                "synonyms": [
-                  "w. b. h. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KUHH University Radio Hilo",
-                "synonyms": [
-                  "k. u. h. h. University Radio Hilo"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WMOT Roots Radio",
-                "synonyms": [
-                  "w. m. o. t. Roots Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Point WJLK",
-                "synonyms": [
-                  "The Point w. j. l. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WMRA",
-                "synonyms": [
-                  "w. m. r. a."
+                  "w. b. p. t. Classic Rock Birmingham Alabama"
                 ]
               }
             },
@@ -1612,89 +1524,97 @@
             },
             {
               "name": {
-                "value": "WNUC Detroit Michigan",
+                "value": "WFAH Flint Michigan",
                 "synonyms": [
-                  "w. n. u. c. Detroit Michigan"
+                  "w. f. a. h. Flint Michigan"
                 ]
               }
             },
             {
               "name": {
-                "value": "Tree Country WTRE",
+                "value": "WJFS LP The Way",
                 "synonyms": [
-                  "Tree Country w. t. r. e."
+                  "w. j. f. s. l. p. The Way"
                 ]
               }
             },
             {
               "name": {
-                "value": "WBPL Wilmington Catholic Radio Wilmington North",
+                "value": "WRGS AM FM",
                 "synonyms": [
-                  "w. b. p. l. Wilmington Catholic Radio Wilmington North"
+                  "w. r. g. s. a. m. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "WGWD LP Paintsville Kentucky",
+                "value": "WTJT Baker Florida",
                 "synonyms": [
-                  "w. g. w. d. l. p. Paintsville Kentucky"
+                  "w. t. j. t. Baker Florida"
                 ]
               }
             },
             {
               "name": {
-                "value": "WDZD The Fun One Monroe North Carolina",
+                "value": "WAKJ DeFuniak Springs Florida",
                 "synonyms": [
-                  "w. d. z. d. The Fun One Monroe North Carolina"
+                  "w. a. k. j. DeFuniak Springs Florida"
                 ]
               }
             },
             {
               "name": {
-                "value": "KPBS",
+                "value": "WZTG Truth FM Clayton Georgia",
                 "synonyms": [
-                  "k. p. b. s."
+                  "w. z. t. g. Truth f. m. Clayton Georgia"
                 ]
               }
             },
             {
               "name": {
-                "value": "WOSU NPR News",
+                "value": "FBN Radio WOTJ Newport",
                 "synonyms": [
-                  "w. o. s. u. n. p. r. News"
+                  "f. b. n. Radio w. o. t. j. Newport"
                 ]
               }
             },
             {
               "name": {
-                "value": "WFYI Indianapolis IN",
+                "value": "KVVO LP Wildfire Radio Abilene Texas",
                 "synonyms": [
-                  "w. f. y. i. Indianapolis i. n."
+                  "k. v. v. o. l. p. Wildfire Radio Abilene Texas"
                 ]
               }
             },
             {
               "name": {
-                "value": "KBOO Portland OR",
+                "value": "WGEO Georgetown South Carolina",
                 "synonyms": [
-                  "k. b. o. o. Portland o. r."
+                  "w. g. e. o. Georgetown South Carolina"
                 ]
               }
             },
             {
               "name": {
-                "value": "WSTX AM Christiansted",
+                "value": "WRSG Knights Middlebourne West Virginia",
                 "synonyms": [
-                  "w. s. t. x. a. m. Christiansted"
+                  "w. r. s. g. Knights Middlebourne West Virginia"
                 ]
               }
             },
             {
               "name": {
-                "value": "WHUR Howard University Radio Washington DC",
+                "value": "WHYI FM Miami",
                 "synonyms": [
-                  "w. h. u. r. Howard University Radio Washington d. c."
+                  "w. h. y. i. f. m. Miami"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WFED Federal News Network",
+                "synonyms": [
+                  "w. f. e. d. Federal News Network"
                 ]
               }
             },
@@ -1708,147 +1628,38 @@
             },
             {
               "name": {
-                "value": "News Talk WRNO",
-                "synonyms": [
-                  "News Talk w. r. n. o."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WNCY Country Neenah Menasha WI",
-                "synonyms": [
-                  "w. n. c. y. Country Neenah Menasha w. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WZLX",
-                "synonyms": [
-                  "w. z. l. x."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Vocalo Radio"
               }
             },
             {
               "name": {
-                "value": "KYSR FM Los Angeles CA",
+                "value": "KISS FM WEGR Memphis",
                 "synonyms": [
-                  "k. y. s. r. f. m. Los Angeles c. a."
+                  "k. i. s. s. f. m. w. e. g. r. Memphis"
                 ]
               }
             },
             {
               "name": {
-                "value": "WUMB Blues Boston",
+                "value": "WYMS Radio Milwaukee",
                 "synonyms": [
-                  "w. u. m. b. Blues Boston"
+                  "w. y. m. s. Radio Milwaukee"
                 ]
               }
             },
             {
               "name": {
-                "value": "KOKE FM",
+                "value": "KAZI",
                 "synonyms": [
-                  "k. o. k. e. f. m."
+                  "k. a. z. i."
                 ]
               }
             },
             {
               "name": {
-                "value": "WLW AM",
+                "value": "KIRO ESPN Seattle",
                 "synonyms": [
-                  "w. l. w. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WETS Johnson City TN",
-                "synonyms": [
-                  "w. e. t. s. Johnson City t. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WQED FM",
-                "synonyms": [
-                  "w. q. e. d. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MVYradio"
-              }
-            },
-            {
-              "name": {
-                "value": "KTSU The Choice Houston TX",
-                "synonyms": [
-                  "k. t. s. u. The Choice Houston t. x."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WUSB State University of New York at Stony Brook NY",
-                "synonyms": [
-                  "w. u. s. b. State University of New York at Stony Brook n. y."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KRWK Jack FM Fargo ND",
-                "synonyms": [
-                  "k. r. w. k. Jack f. m. Fargo n. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WRCN LI News Radio Riverhead NY",
-                "synonyms": [
-                  "w. r. c. n. l. i. News Radio Riverhead n. y."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KBRW FM Barrow Alaska",
-                "synonyms": [
-                  "k. b. r. w. f. m. Barrow Alaska"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WYLD",
-                "synonyms": [
-                  "w. y. l. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WPOC",
-                "synonyms": [
-                  "w. p. o. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WMEA Public Public Broadcasting",
-                "synonyms": [
-                  "w. m. e. a. Public Public Broadcasting"
+                  "k. i. r. o. e. s. p. n. Seattle"
                 ]
               }
             },
@@ -1862,17 +1673,9 @@
             },
             {
               "name": {
-                "value": "The Fan WBNS FM Sports Radio",
+                "value": "WEBN",
                 "synonyms": [
-                  "The Fan w. b. n. s. f. m. Sports Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WHRV FM Public Radio Eastern Virginia",
-                "synonyms": [
-                  "w. h. r. v. f. m. Public Radio Eastern Virginia"
+                  "w. e. b. n."
                 ]
               }
             },
@@ -1886,169 +1689,150 @@
             },
             {
               "name": {
-                "value": "WNIC",
+                "value": "Scifi Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "NewsRadio WAEB",
                 "synonyms": [
-                  "w. n. i. c."
+                  "NewsRadio w. a. e. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "WFAE Charlotte NC",
+                "value": "Country Classics KOUU AM FM",
                 "synonyms": [
-                  "w. f. a. e. Charlotte n. c."
+                  "Country Classics k. o. u. u. a. m. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "WFMF",
+                "value": "KBPI",
                 "synonyms": [
-                  "w. f. m. f."
+                  "k. b. p. i."
                 ]
               }
             },
             {
               "name": {
-                "value": "Talkradio KSYL",
+                "value": "WRXS Pure Oldies FM",
                 "synonyms": [
-                  "Talkradio k. s. y. l."
+                  "w. r. x. s. Pure Oldies f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KAOS Community Radio",
+                "value": "NPR Illinois",
                 "synonyms": [
-                  "k. a. o. s. Community Radio"
+                  "n. p. r. Illinois"
                 ]
               }
             },
             {
               "name": {
-                "value": "KALW",
+                "value": "KUT FM",
                 "synonyms": [
-                  "k. a. l. w."
+                  "k. u. t. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "WAER",
+                "value": "WRFG Atlanta GA",
                 "synonyms": [
-                  "w. a. e. r."
+                  "w. r. f. g. Atlanta g. a."
                 ]
               }
             },
             {
               "name": {
-                "value": "Arizona Sports KMVP",
+                "value": "WGN Radio",
                 "synonyms": [
-                  "Arizona Sports k. m. v. p."
+                  "w. g. n. Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "News KNPR Nevada",
+                "value": "The Q WQEN",
                 "synonyms": [
-                  "News k. n. p. r. Nevada"
+                  "The Q w. q. e. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "WRVO Oswego NY",
+                "value": "WHBL",
                 "synonyms": [
-                  "w. r. v. o. Oswego n. y."
+                  "w. h. b. l."
                 ]
               }
             },
             {
               "name": {
-                "value": "KUAA FM Salt Lake City",
+                "value": "KGNU",
                 "synonyms": [
-                  "k. u. a. a. f. m. Salt Lake City"
+                  "k. g. n. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "WRR Classical FM",
+                "value": "WRMN",
                 "synonyms": [
-                  "w. r. r. Classical f. m."
+                  "w. r. m. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "WNOE",
+                "value": "KLAQ El Paso TX",
                 "synonyms": [
-                  "w. n. o. e."
+                  "k. l. a. q. El Paso t. x."
                 ]
               }
             },
             {
               "name": {
-                "value": "KBRD",
+                "value": "KOSU Stillwater",
                 "synonyms": [
-                  "k. b. r. d."
+                  "k. o. s. u. Stillwater"
                 ]
               }
             },
             {
               "name": {
-                "value": "WOWO",
+                "value": "News Radio WWNC",
                 "synonyms": [
-                  "w. o. w. o."
+                  "News Radio w. w. n. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "WNOK",
+                "value": "WCPA Clearfield",
                 "synonyms": [
-                  "w. n. o. k."
+                  "w. c. p. a. Clearfield"
                 ]
               }
             },
             {
               "name": {
-                "value": "WDBM Impact",
+                "value": "WNYU",
                 "synonyms": [
-                  "w. d. b. m. Impact"
+                  "w. n. y. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "Sports KHTK",
+                "value": "WYJB Albany New York",
                 "synonyms": [
-                  "Sports k. h. t. k."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Talk KSTE Where Sacramento Comes To Talk",
-                "synonyms": [
-                  "Talk k. s. t. e. Where Sacramento Comes To Talk"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WCPT AM Willow Springs IL",
-                "synonyms": [
-                  "w. c. p. t. a. m. Willow Springs i. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WNRQ The Rock",
-                "synonyms": [
-                  "w. n. r. q. The Rock"
+                  "w. y. j. b. Albany New York"
                 ]
               }
             },
@@ -2062,81 +1846,25 @@
             },
             {
               "name": {
-                "value": "KRCC Colorado Public Radio",
+                "value": "WBOK",
                 "synonyms": [
-                  "k. r. c. c. Colorado Public Radio"
+                  "w. b. o. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "WDVD",
+                "value": "TXT WTXT Fayette Tuscaloosa AL",
                 "synonyms": [
-                  "w. d. v. d."
+                  "t. x. t. w. t. x. t. Fayette Tuscaloosa a. l."
                 ]
               }
             },
             {
               "name": {
-                "value": "AM KABQ",
+                "value": "WMSC Montclair University",
                 "synonyms": [
-                  "a. m. k. a. b. q."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WRFL Radio Free Lexington",
-                "synonyms": [
-                  "w. r. f. l. Radio Free Lexington"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ESPN Billings KBLG",
-                "synonyms": [
-                  "e. s. p. n. Billings k. b. l. g."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WLRH FM Huntsville AL",
-                "synonyms": [
-                  "w. l. r. h. f. m. Huntsville a. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KSFR Santa Fe Public Radio",
-                "synonyms": [
-                  "k. s. f. r. Santa Fe Public Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KHCB Radio",
-                "synonyms": [
-                  "k. h. c. b. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "WOUB AM Athens OH",
-                "synonyms": [
-                  "w. o. u. b. a. m. Athens o. h."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "KMNO Mana'o Radio FM MAUI",
-                "synonyms": [
-                  "k. m. n. o. Mana'o Radio f. m. m. a. u. i."
+                  "w. m. s. c. Montclair University"
                 ]
               }
             },
@@ -2150,25 +1878,33 @@
             },
             {
               "name": {
-                "value": "WBLQ Westerly RI",
+                "value": "WTRY M Troy",
                 "synonyms": [
-                  "w. b. l. q. Westerly r. i."
+                  "w. t. r. y. M Troy"
                 ]
               }
             },
             {
               "name": {
-                "value": "KDLM Radio",
+                "value": "WOKQ",
                 "synonyms": [
-                  "k. d. l. m. Radio"
+                  "w. o. k. q."
                 ]
               }
             },
             {
               "name": {
-                "value": "Asheville WSFM LP",
+                "value": "WZEE Z Madison WI",
                 "synonyms": [
-                  "Asheville w. s. f. m. l. p."
+                  "w. z. e. e. Z Madison w. i."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WCOD",
+                "synonyms": [
+                  "w. c. o. d."
                 ]
               }
             },
@@ -2182,95 +1918,122 @@
             },
             {
               "name": {
-                "value": "KOAC AM",
+                "value": "KNEB",
                 "synonyms": [
-                  "k. o. a. c. a. m."
+                  "k. n. e. b."
                 ]
               }
             },
             {
               "name": {
-                "value": "WICR The Diamond",
+                "value": "KRFC",
                 "synonyms": [
-                  "w. i. c. r. The Diamond"
+                  "k. r. f. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "KZZU ZZU Spokane WA",
+                "value": "WJET AM",
                 "synonyms": [
-                  "k. z. z. u. z. z. u. Spokane w. a."
+                  "w. j. e. t. a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KAXE",
+                "value": "ZBQ WZBQ Carrollton Tuscaloosa AL",
                 "synonyms": [
-                  "k. a. x. e."
+                  "z. b. q. w. z. b. q. Carrollton Tuscaloosa a. l."
                 ]
               }
             },
             {
               "name": {
-                "value": "Easy Radio WEZV Myrtle Beach",
+                "value": "Classical WSMC",
                 "synonyms": [
-                  "Easy Radio w. e. z. v. Myrtle Beach"
+                  "Classical w. s. m. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "AM KQAM Wichita",
+                "value": "WHIR Newstalk Sports",
                 "synonyms": [
-                  "a. m. k. q. a. m. Wichita"
+                  "w. h. i. r. Newstalk Sports"
                 ]
               }
             },
             {
               "name": {
-                "value": "KZUM",
+                "value": "WEFT Community Radio",
                 "synonyms": [
-                  "k. z. u. m."
+                  "w. e. f. t. Community Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "KHOY",
+                "value": "KAZU",
                 "synonyms": [
-                  "k. h. o. y."
+                  "k. a. z. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "KBEAR Idaho's Only Rock Station",
+                "value": "KMRC Radio",
                 "synonyms": [
-                  "k. b. e. a. r. Idaho's Only Rock Station"
+                  "k. m. r. c. Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "KXCI",
+                "value": "KZOO AM",
                 "synonyms": [
-                  "k. x. c. i."
+                  "k. z. o. o. a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KWTS The One FM",
+                "value": "WLVR NPR",
                 "synonyms": [
-                  "k. w. t. s. The One f. m."
+                  "w. l. v. r. n. p. r."
                 ]
               }
             },
             {
               "name": {
-                "value": "ksbj"
+                "value": "La Ley FM Houston TX",
+                "synonyms": [
+                  "La Ley f. m. Houston t. x."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KSUA",
+                "synonyms": [
+                  "k. s. u. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KNDN AM",
+                "synonyms": [
+                  "k. n. d. n. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDAE Tampa Bay's Sports Radio",
+                "synonyms": [
+                  "w. d. a. e. Tampa Bay's Sports Radio"
+                ]
               }
             },
             {
@@ -2283,209 +2046,449 @@
             },
             {
               "name": {
-                "value": "KJMM K Jamz",
+                "value": "KEWU FM",
                 "synonyms": [
-                  "k. j. m. m. K Jamz"
+                  "k. e. w. u. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KVHS",
+                "value": "WBRH FM Baton Rouge LA",
                 "synonyms": [
-                  "k. v. h. s."
+                  "w. b. r. h. f. m. Baton Rouge l. a."
                 ]
               }
             },
             {
               "name": {
-                "value": "WMMQ",
+                "value": "WSJL Elijah Radio",
                 "synonyms": [
-                  "w. m. m. q."
+                  "w. s. j. l. Elijah Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "KEOM Mesquite Schools Radio",
+                "value": "WLVF FM Gospel",
                 "synonyms": [
-                  "k. e. o. m. Mesquite Schools Radio"
+                  "w. l. v. f. f. m. Gospel"
                 ]
               }
             },
             {
               "name": {
-                "value": "Hope WKWJ",
+                "value": "WDJC Birmingham AL",
                 "synonyms": [
-                  "Hope w. k. w. j."
+                  "w. d. j. c. Birmingham a. l."
                 ]
               }
             },
             {
               "name": {
-                "value": "WTIP",
+                "value": "WPTX AM FM",
                 "synonyms": [
-                  "w. t. i. p."
+                  "w. p. t. x. a. m. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KQNG Kauai's Kong Radio FM",
+                "value": "WVMT Newstalk",
                 "synonyms": [
-                  "k. q. n. g. Kauai's Kong Radio f. m."
+                  "w. v. m. t. Newstalk"
                 ]
               }
             },
             {
               "name": {
-                "value": "New Jersey WKXW",
+                "value": "WRBG Millsboro Delaware",
                 "synonyms": [
-                  "New Jersey w. k. x. w."
+                  "w. r. b. g. Millsboro Delaware"
                 ]
               }
             },
             {
               "name": {
-                "value": "KXTJ Classic Hits San Antonio Texas",
+                "value": "KHSU",
                 "synonyms": [
-                  "k. x. t. j. Classic Hits San Antonio Texas"
+                  "k. h. s. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "WITT Unpredictable Radio",
+                "value": "ClassX Radio WHSS FM Hamilton Ohio",
                 "synonyms": [
-                  "w. i. t. t. Unpredictable Radio"
+                  "ClassX Radio w. h. s. s. f. m. Hamilton Ohio"
                 ]
               }
             },
             {
               "name": {
-                "value": "KQRZ LP FM",
+                "value": "WBHM",
                 "synonyms": [
-                  "k. q. r. z. l. p. f. m."
+                  "w. b. h. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KLAM",
+                "value": "WJPA",
                 "synonyms": [
-                  "k. l. a. m."
+                  "w. j. p. a."
                 ]
               }
             },
             {
               "name": {
-                "value": "WBHY AM Christian Mobile Alabama",
+                "value": "Magic WXMK",
                 "synonyms": [
-                  "w. b. h. y. a. m. Christian Mobile Alabama"
+                  "Magic w. x. m. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "WGAG Little Buddy Radio",
+                "value": "KJYO FM",
                 "synonyms": [
-                  "w. g. a. g. Little Buddy Radio"
+                  "k. j. y. o. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "WRNS",
+                "value": "KOWS LP Occidental California",
                 "synonyms": [
-                  "w. r. n. s."
+                  "k. o. w. s. l. p. Occidental California"
                 ]
               }
             },
             {
               "name": {
-                "value": "WTTS Indianapolis Bloomington IN",
+                "value": "KDRY AM",
                 "synonyms": [
-                  "w. t. t. s. Indianapolis Bloomington i. n."
+                  "k. d. r. y. a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "WFBY",
+                "value": "KJIW Helena Arkansas",
                 "synonyms": [
-                  "w. f. b. y."
+                  "k. j. i. w. Helena Arkansas"
                 ]
               }
             },
             {
               "name": {
-                "value": "WGCR AM FM Anchor Broadcasting Network",
+                "value": "WAJR",
                 "synonyms": [
-                  "w. g. c. r. a. m. f. m. Anchor Broadcasting Network"
+                  "w. a. j. r."
                 ]
               }
             },
             {
               "name": {
-                "value": "KEUL Glacier City Radio",
+                "value": "WCKA AM FM FM",
                 "synonyms": [
-                  "k. e. u. l. Glacier City Radio"
+                  "w. c. k. a. a. m. f. m. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KJHB LP The Bronc Jackson Wyoming",
+                "value": "KJBS LP The Bearcat Mena Arkansas",
                 "synonyms": [
-                  "k. j. h. b. l. p. The Bronc Jackson Wyoming"
+                  "k. j. b. s. l. p. The Bearcat Mena Arkansas"
                 ]
               }
             },
             {
               "name": {
-                "value": "WGCY Gibson City Illinois",
+                "value": "WLMR AM FM",
                 "synonyms": [
-                  "w. g. c. y. Gibson City Illinois"
+                  "w. l. m. r. a. m. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "KCNP Chickasaw Nation Radio",
+                "value": "WCPE TheClassicalStation",
                 "synonyms": [
-                  "k. c. n. p. Chickasaw Nation Radio"
+                  "w. c. p. e. TheClassicalStation"
                 ]
               }
             },
             {
               "name": {
-                "value": "KCSN The SoCal Sound FM",
+                "value": "KLOU",
                 "synonyms": [
-                  "k. c. s. n. The SoCal Sound f. m."
+                  "k. l. o. u."
                 ]
               }
             },
             {
               "name": {
-                "value": "WRVS FM",
+                "value": "KCFR Colorado Public Radio News",
                 "synonyms": [
-                  "w. r. v. s. f. m."
+                  "k. c. f. r. Colorado Public Radio News"
                 ]
               }
             },
             {
               "name": {
-                "value": "WWCS AM",
+                "value": "KOKE FM",
                 "synonyms": [
-                  "w. w. c. s. a. m."
+                  "k. o. k. e. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "The River WWWY",
+                "value": "WUNC Chapel Hill NC",
                 "synonyms": [
-                  "The River w. w. w. y."
+                  "w. u. n. c. Chapel Hill n. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WCBM",
+                "synonyms": [
+                  "w. c. b. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDNS Logo Bowling Green's Classic Rock",
+                "synonyms": [
+                  "w. d. n. s. Logo Bowling Green's Classic Rock"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KUNM",
+                "synonyms": [
+                  "k. u. n. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NewsTalk KODY",
+                "synonyms": [
+                  "NewsTalk k. o. d. y."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRKD Rockford Ohio",
+                "synonyms": [
+                  "w. r. k. d. Rockford Ohio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KAOS Community Radio",
+                "synonyms": [
+                  "k. a. o. s. Community Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "News Talk WIBA",
+                "synonyms": [
+                  "News Talk w. i. b. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KUAA FM Salt Lake City",
+                "synonyms": [
+                  "k. u. a. a. f. m. Salt Lake City"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "News Radio KTSM",
+                "synonyms": [
+                  "News Radio k. t. s. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WITF Harrisburg PA",
+                "synonyms": [
+                  "w. i. t. f. Harrisburg p. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRR Classical FM",
+                "synonyms": [
+                  "w. r. r. Classical f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDIA",
+                "synonyms": [
+                  "w. d. i. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WRUW Cleveland FM Case Western U",
+                "synonyms": [
+                  "w. r. u. w. Cleveland f. m. Case Western U"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KRBX Radio Boise Boise ID",
+                "synonyms": [
+                  "k. r. b. x. Radio Boise Boise i. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jazz More KUNV Las Vegas",
+                "synonyms": [
+                  "Jazz More k. u. n. v. Las Vegas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WAPL",
+                "synonyms": [
+                  "w. a. p. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WDBM Impact",
+                "synonyms": [
+                  "w. d. b. m. Impact"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KPISS FM",
+                "synonyms": [
+                  "k. p. i. s. s. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KOBM FM",
+                "synonyms": [
+                  "k. o. b. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KGAL AM SmartTalk",
+                "synonyms": [
+                  "k. g. a. l. a. m. SmartTalk"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WHMI FM",
+                "synonyms": [
+                  "w. h. m. i. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WUWM Milwaukee's NPR",
+                "synonyms": [
+                  "w. u. w. m. Milwaukee's n. p. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WOBM",
+                "synonyms": [
+                  "w. o. b. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KCBI FM",
+                "synonyms": [
+                  "k. c. b. i. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KGOU",
+                "synonyms": [
+                  "k. g. o. u."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KKUP Cupertino CA",
+                "synonyms": [
+                  "k. k. u. p. Cupertino c. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WSUS The to Now",
+                "synonyms": [
+                  "w. s. u. s. The to Now"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WXTJ FM",
+                "synonyms": [
+                  "w. x. t. j. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "WPKN Community Radio Station",
+                "synonyms": [
+                  "w. p. k. n. Community Radio Station"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KSFR Santa Fe Public Radio",
+                "synonyms": [
+                  "k. s. f. r. Santa Fe Public Radio"
                 ]
               }
             }

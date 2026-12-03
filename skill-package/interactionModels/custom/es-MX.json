@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radioko",
+      "invocationName": "radios del mundo",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -129,14 +129,30 @@
             },
             {
               "name": {
+                "value": "El Fonógrafo AM",
+                "synonyms": [
+                  "El Fonógrafo a. m."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "W Radio Ciudad de México"
               }
             },
             {
               "name": {
-                "value": "El Fonógrafo AM",
+                "value": "XHEXA Exa FM FM Mexico City DF",
                 "synonyms": [
-                  "El Fonógrafo a. m."
+                  "x. h. e. x. a. Exa f. m. f. m. Mexico City d. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Amor Ciudad de México FM",
+                "synonyms": [
+                  "Amor Ciudad de México f. m."
                 ]
               }
             },
@@ -158,14 +174,6 @@
             },
             {
               "name": {
-                "value": "Amor Ciudad de México FM",
-                "synonyms": [
-                  "Amor Ciudad de México f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "MIX Ciudad de México FM",
                 "synonyms": [
                   "m. i. x. Ciudad de México f. m."
@@ -182,6 +190,14 @@
             },
             {
               "name": {
+                "value": "La Z Ciudad de México FM",
+                "synonyms": [
+                  "La Z Ciudad de México f. m."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "La Mejor Ciudad de México FM",
                 "synonyms": [
                   "La Mejor Ciudad de México f. m."
@@ -190,18 +206,7 @@
             },
             {
               "name": {
-                "value": "XHEXA Exa FM FM Mexico City DF",
-                "synonyms": [
-                  "x. h. e. x. a. Exa f. m. f. m. Mexico City d. f."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MVS Noticias FM",
-                "synonyms": [
-                  "m. v. s. Noticias f. m."
-                ]
+                "value": "Radio Fórmula"
               }
             },
             {
@@ -209,14 +214,6 @@
                 "value": "W Deportes AM",
                 "synonyms": [
                   "W Deportes a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Universal FM Mexico City",
-                "synonyms": [
-                  "Universal f. m. Mexico City"
                 ]
               }
             },
@@ -230,23 +227,20 @@
             },
             {
               "name": {
-                "value": "XERED Radio RED AM Mexico City DF",
-                "synonyms": [
-                  "x. e. r. e. d. Radio r. e. d. a. m. Mexico City d. f."
-                ]
+                "value": "Imagen Radio"
               }
             },
             {
               "name": {
-                "value": "La Z Ciudad de México FM",
-                "synonyms": [
-                  "La Z Ciudad de México f. m."
-                ]
+                "value": "Radio Disney"
               }
             },
             {
               "name": {
-                "value": "Radio Fórmula"
+                "value": "UAM Radio FM",
+                "synonyms": [
+                  "u. a. m. Radio f. m."
+                ]
               }
             },
             {
@@ -259,67 +253,25 @@
             },
             {
               "name": {
-                "value": "Match Ciudad de México FM",
+                "value": "MVS Noticias FM",
                 "synonyms": [
-                  "Match Ciudad de México f. m."
+                  "m. v. s. Noticias f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Disney"
-              }
-            },
-            {
-              "name": {
-                "value": "Lokura FM Rock Ciudad De México AM",
+                "value": "XERED Radio RED AM Mexico City DF",
                 "synonyms": [
-                  "Lokura f. m. Rock Ciudad De México a. m."
+                  "x. e. r. e. d. Radio r. e. d. a. m. Mexico City d. f."
                 ]
               }
             },
             {
               "name": {
-                "value": "Imagen Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "XEB La B Grande de México AM",
+                "value": "Radio UNAM FM",
                 "synonyms": [
-                  "x. e. b. La B Grande de México a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Centro Deportes AM",
-                "synonyms": [
-                  "Radio Centro Deportes a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "OPUS Travesía Sonora",
-                "synonyms": [
-                  "o. p. u. s. Travesía Sonora"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "BEAT FM",
-                "synonyms": [
-                  "b. e. a. t. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Lokura FM Rock Querétaro FM",
-                "synonyms": [
-                  "Lokura f. m. Rock Querétaro f. m."
+                  "Radio u. n. a. m. f. m."
                 ]
               }
             },
@@ -333,9 +285,33 @@
             },
             {
               "name": {
-                "value": "Horizonte FM",
+                "value": "Stereo Cristal FM",
                 "synonyms": [
-                  "Horizonte f. m."
+                  "Stereo Cristal f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Centro Deportes AM",
+                "synonyms": [
+                  "Radio Centro Deportes a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Grupera FM",
+                "synonyms": [
+                  "La Grupera f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cultura FM",
+                "synonyms": [
+                  "Cultura f. m."
                 ]
               }
             },
@@ -346,17 +322,9 @@
             },
             {
               "name": {
-                "value": "XHTIM La Mejor FM Tijuana BN",
+                "value": "Heraldo Radio CDMX FM",
                 "synonyms": [
-                  "x. h. t. i. m. La Mejor f. m. Tijuana b. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Fórmula AM",
-                "synonyms": [
-                  "Radio Fórmula a. m."
+                  "Heraldo Radio c. d. m. x. f. m."
                 ]
               }
             },
@@ -370,30 +338,75 @@
             },
             {
               "name": {
-                "value": "Lupe FM",
+                "value": "XHCNA FM Radio Disney Culiacan SI",
                 "synonyms": [
-                  "Lupe f. m."
+                  "x. h. c. n. a. f. m. Radio Disney Culiacan s. i."
                 ]
               }
             },
             {
               "name": {
-                "value": "Heraldo Radio CDMX FM",
+                "value": "La Bestia Grupera FM",
                 "synonyms": [
-                  "Heraldo Radio c. d. m. x. f. m."
+                  "La Bestia Grupera f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Stereo Cien"
+                "value": "La Poderosa FM",
+                "synonyms": [
+                  "La Poderosa f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "La Q AM",
+                "value": "Chilango Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "OPUS Travesía Sonora",
                 "synonyms": [
-                  "La Q a. m."
+                  "o. p. u. s. Travesía Sonora"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Orbita"
+              }
+            },
+            {
+              "name": {
+                "value": "XHTIM La Mejor FM Tijuana BN",
+                "synonyms": [
+                  "x. h. t. i. m. La Mejor f. m. Tijuana b. n."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Match Ciudad de México FM",
+                "synonyms": [
+                  "Match Ciudad de México f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Fórmula AM",
+                "synonyms": [
+                  "Radio Fórmula a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "XHCLI FM La Comadre Culiacan SI",
+                "synonyms": [
+                  "x. h. c. l. i. f. m. La Comadre Culiacan s. i."
                 ]
               }
             },
@@ -407,17 +420,9 @@
             },
             {
               "name": {
-                "value": "Stereo Cristal FM",
+                "value": "XHME FM Radio Disney Puerto Vallarta JA",
                 "synonyms": [
-                  "Stereo Cristal f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "UAM Radio FM",
-                "synonyms": [
-                  "u. a. m. Radio f. m."
+                  "x. h. m. e. f. m. Radio Disney Puerto Vallarta j. a."
                 ]
               }
             },
@@ -431,38 +436,41 @@
             },
             {
               "name": {
-                "value": "Exa FM Oaxaca FM",
+                "value": "La Q AM",
                 "synonyms": [
-                  "Exa f. m. Oaxaca f. m."
+                  "La Q a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Chilango Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio UNAM FM",
+                "value": "Amor Querétaro FM",
                 "synonyms": [
-                  "Radio u. n. a. m. f. m."
+                  "Amor Querétaro f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Tu Estación FM",
+                "value": "Love FM FM",
                 "synonyms": [
-                  "Tu Estación f. m."
+                  "Love f. m. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "La Invasora FM",
+                "value": "CLN La Plebona XHCSJQ",
                 "synonyms": [
-                  "La Invasora f. m."
+                  "c. l. n. La Plebona XHCSJQ"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MIX Querétaro FM",
+                "synonyms": [
+                  "m. i. x. Querétaro f. m."
                 ]
               }
             },
@@ -484,174 +492,9 @@
             },
             {
               "name": {
-                "value": "Love FM FM",
+                "value": "Lupe FM",
                 "synonyms": [
-                  "Love f. m. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Ondas de Vida AM",
-                "synonyms": [
-                  "Ondas de Vida a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio IMER FM AM",
-                "synonyms": [
-                  "Radio i. m. e. r. f. m. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "AMOR es FM",
-                "synonyms": [
-                  "a. m. o. r. es f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Arroba FM FM",
-                "synonyms": [
-                  "Arroba f. m. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio UNAM AM",
-                "synonyms": [
-                  "Radio u. n. a. m. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio IPN FM",
-                "synonyms": [
-                  "Radio i. p. n. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Chapultepec AM",
-                "synonyms": [
-                  "Radio Chapultepec a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "XHMORE More FM FM Tijuana BC",
-                "synonyms": [
-                  "XHMORE More f. m. f. m. Tijuana b. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MIX Querétaro FM",
-                "synonyms": [
-                  "m. i. x. Querétaro f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "XHCLI FM La Comadre Culiacan SI",
-                "synonyms": [
-                  "x. h. c. l. i. f. m. La Comadre Culiacan s. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Ke Buena San Luis Potosí FM",
-                "synonyms": [
-                  "La Ke Buena San Luis Potosí f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Líder Stereo ZER FM",
-                "synonyms": [
-                  "La Líder Stereo z. e. r. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Bestia Grupera FM",
-                "synonyms": [
-                  "La Bestia Grupera f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Universidad de Sonora"
-              }
-            },
-            {
-              "name": {
-                "value": "XHME FM Radio Disney Puerto Vallarta JA",
-                "synonyms": [
-                  "x. h. m. e. f. m. Radio Disney Puerto Vallarta j. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Amor Querétaro FM",
-                "synonyms": [
-                  "Amor Querétaro f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "El Lobo FM",
-                "synonyms": [
-                  "El Lobo f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Lobos FM",
-                "synonyms": [
-                  "Lobos f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Grupera FM",
-                "synonyms": [
-                  "La Grupera f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Poderosa FM",
-                "synonyms": [
-                  "La Poderosa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Imagen radio FM",
-                "synonyms": [
-                  "Imagen radio f. m."
+                  "Lupe f. m."
                 ]
               }
             },
@@ -665,139 +508,9 @@
             },
             {
               "name": {
-                "value": "Imagen FM",
+                "value": "Ondas de Vida AM",
                 "synonyms": [
-                  "Imagen f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Más"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Fórmula FM AM",
-                "synonyms": [
-                  "Radio Fórmula f. m. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "W Radio puebla FM y AM",
-                "synonyms": [
-                  "W Radio puebla f. m. y a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cultura FM",
-                "synonyms": [
-                  "Cultura f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CLN La Plebona XHCSJQ",
-                "synonyms": [
-                  "c. l. n. La Plebona XHCSJQ"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "GDL La Bestia Grupera XHGDA",
-                "synonyms": [
-                  "g. d. l. La Bestia Grupera x. h. g. d. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "AM Ciudad de México",
-                "synonyms": [
-                  "a. m. Ciudad de México"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Fusión XHUAN FM",
-                "synonyms": [
-                  "Fusión x. h. u. a. n. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Orbita"
-              }
-            },
-            {
-              "name": {
-                "value": "Digital FM",
-                "synonyms": [
-                  "Digital f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "XHCNA FM Radio Disney Culiacan SI",
-                "synonyms": [
-                  "x. h. c. n. a. f. m. Radio Disney Culiacan s. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "XEEW AM Matamoros TAM",
-                "synonyms": [
-                  "x. e. e. w. a. m. Matamoros t. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Exa FM Puebla FM",
-                "synonyms": [
-                  "Exa f. m. Puebla f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Super FM",
-                "synonyms": [
-                  "Super f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La patrona FM",
-                "synonyms": [
-                  "La patrona f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Zacatecas FM",
-                "synonyms": [
-                  "Radio Zacatecas f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Laredos Classic Hits XHGTS FM",
-                "synonyms": [
-                  "Laredos Classic Hits x. h. g. t. s. f. m."
+                  "Ondas de Vida a. m."
                 ]
               }
             },
@@ -811,9 +524,304 @@
             },
             {
               "name": {
+                "value": "SUPER FM",
+                "synonyms": [
+                  "s. u. p. e. r. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "GDL La Bestia Grupera XHGDA",
+                "synonyms": [
+                  "g. d. l. La Bestia Grupera x. h. g. d. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Tu Estación FM",
+                "synonyms": [
+                  "Tu Estación f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Líder Stereo ZER FM",
+                "synonyms": [
+                  "La Líder Stereo z. e. r. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Imagen FM",
+                "synonyms": [
+                  "Imagen f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Zacatecas FM",
+                "synonyms": [
+                  "Radio Zacatecas f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Universal FM Mexico City",
+                "synonyms": [
+                  "Universal f. m. Mexico City"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lokura FM Rock Querétaro FM",
+                "synonyms": [
+                  "Lokura f. m. Rock Querétaro f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "BEAT FM",
+                "synonyms": [
+                  "b. e. a. t. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Horizonte FM",
+                "synonyms": [
+                  "Horizonte f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Ke Buena San Luis Potosí FM",
+                "synonyms": [
+                  "La Ke Buena San Luis Potosí f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Invasora FM",
+                "synonyms": [
+                  "La Invasora f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa FM Puebla FM",
+                "synonyms": [
+                  "Exa f. m. Puebla f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa FM Oaxaca FM",
+                "synonyms": [
+                  "Exa f. m. Oaxaca f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Arroba FM FM",
+                "synonyms": [
+                  "Arroba f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Fórmula FM AM",
+                "synonyms": [
+                  "Radio Fórmula f. m. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Stereo Cien"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Jerez XHXM",
+                "synonyms": [
+                  "Radio Jerez x. h. x. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio IMER FM AM",
+                "synonyms": [
+                  "Radio i. m. e. r. f. m. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "W Radio puebla FM y AM",
+                "synonyms": [
+                  "W Radio puebla f. m. y a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio UNAM AM",
+                "synonyms": [
+                  "Radio u. n. a. m. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "Radio Tlaxcala AM",
                 "synonyms": [
                   "Radio Tlaxcala a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AM Ciudad de México",
+                "synonyms": [
+                  "a. m. Ciudad de México"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Chapultepec AM",
+                "synonyms": [
+                  "Radio Chapultepec a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "XEB La B Grande de México AM",
+                "synonyms": [
+                  "x. e. b. La B Grande de México a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "XHMORE More FM FM Tijuana BC",
+                "synonyms": [
+                  "XHMORE More f. m. f. m. Tijuana b. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Digital FM",
+                "synonyms": [
+                  "Digital f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Imagen radio FM",
+                "synonyms": [
+                  "Imagen radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lobos FM",
+                "synonyms": [
+                  "Lobos f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Más"
+              }
+            },
+            {
+              "name": {
+                "value": "Lokura FM Rock Ciudad De México AM",
+                "synonyms": [
+                  "Lokura f. m. Rock Ciudad De México a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Fusión XHUAN FM",
+                "synonyms": [
+                  "Fusión x. h. u. a. n. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Laredos Classic Hits XHGTS FM",
+                "synonyms": [
+                  "Laredos Classic Hits x. h. g. t. s. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio IPN FM",
+                "synonyms": [
+                  "Radio i. p. n. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cultura AM",
+                "synonyms": [
+                  "Cultura a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "XEEW AM Matamoros TAM",
+                "synonyms": [
+                  "x. e. e. w. a. m. Matamoros t. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Universidad de Sonora"
+              }
+            },
+            {
+              "name": {
+                "value": "El Lobo FM",
+                "synonyms": [
+                  "El Lobo f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La patrona FM",
+                "synonyms": [
+                  "La patrona f. m."
                 ]
               }
             },
@@ -835,17 +843,9 @@
             },
             {
               "name": {
-                "value": "Cultura AM",
+                "value": "XHSJ FM",
                 "synonyms": [
-                  "Cultura a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Jerez XHXM",
-                "synonyms": [
-                  "Radio Jerez x. h. x. m."
+                  "x. h. s. j. f. m."
                 ]
               }
             },
@@ -864,15 +864,15 @@
             },
             {
               "name": {
-                "value": "Café Romántico Radio Monterrey"
-              }
-            },
-            {
-              "name": {
                 "value": "ROCK EN ESPAÑOL",
                 "synonyms": [
                   "r. o. c. k. e. n. ESPAÑOL"
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Café Romántico Radio Monterrey"
               }
             },
             {
@@ -887,7 +887,10 @@
             },
             {
               "name": {
-                "value": "El Fonógrafo"
+                "value": "MIX",
+                "synonyms": [
+                  "m. i. x."
+                ]
               }
             },
             {
@@ -897,10 +900,12 @@
             },
             {
               "name": {
-                "value": "MIX",
-                "synonyms": [
-                  "m. i. x."
-                ]
+                "value": "Amor Solo Pop"
+              }
+            },
+            {
+              "name": {
+                "value": "El Fonógrafo"
               }
             },
             {
@@ -910,7 +915,7 @@
             },
             {
               "name": {
-                "value": "BEAUTIFUL Instrumentals"
+                "value": "Universal Stereo Online"
               }
             },
             {
@@ -923,12 +928,7 @@
             },
             {
               "name": {
-                "value": "Amor Solo Pop"
-              }
-            },
-            {
-              "name": {
-                "value": "Panda Show Radio El Panda Zambrano Ciudad de México"
+                "value": "BEAUTIFUL Instrumentals"
               }
             },
             {
@@ -936,6 +936,47 @@
                 "value": "BANDA",
                 "synonyms": [
                   "b. a. n. d. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ranchito FM",
+                "synonyms": [
+                  "Radio Ranchito f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Llegó El Mariachi"
+              }
+            },
+            {
+              "name": {
+                "value": "Cumbia Total"
+              }
+            },
+            {
+              "name": {
+                "value": "Las Llegadoras de Radio Felicidad"
+              }
+            },
+            {
+              "name": {
+                "value": "Alternativa"
+              }
+            },
+            {
+              "name": {
+                "value": "Fiesta Mexicana"
+              }
+            },
+            {
+              "name": {
+                "value": "EL HERALDO RADIO Música Continua",
+                "synonyms": [
+                  "e. l. HERALDO r. a. d. i. o. Música Continua"
                 ]
               }
             },
@@ -949,92 +990,12 @@
             },
             {
               "name": {
-                "value": "La Mejor Monterrey FM",
-                "synonyms": [
-                  "La Mejor Monterrey f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Beatles Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Instrumental Hits Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Cumbia Total"
-              }
-            },
-            {
-              "name": {
-                "value": "EL HERALDO RADIO Música Continua",
-                "synonyms": [
-                  "e. l. HERALDO r. a. d. i. o. Música Continua"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Baladas del Recuerdo"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Ranchito FM",
-                "synonyms": [
-                  "Radio Ranchito f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Cumbia La Musica Que Nos Gusta"
               }
             },
             {
               "name": {
-                "value": "Universal Stereo Online"
-              }
-            },
-            {
-              "name": {
-                "value": "Las Imprescindibles de Radio Felicidad"
-              }
-            },
-            {
-              "name": {
-                "value": "TUMBADO AL",
-                "synonyms": [
-                  "TUMBADO a. l."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Joya"
-              }
-            },
-            {
-              "name": {
-                "value": "Rock"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Habana Son Cuba"
-              }
-            },
-            {
-              "name": {
-                "value": "BBC RADIO UK",
-                "synonyms": [
-                  "b. b. c. r. a. d. i. o. u. k."
-                ]
+                "value": "Panda Show Radio El Panda Zambrano Ciudad de México"
               }
             },
             {
@@ -1047,46 +1008,41 @@
             },
             {
               "name": {
-                "value": "Cumbias Inmortales Corsan"
+                "value": "Beatles Radio"
               }
             },
             {
               "name": {
-                "value": "Radio Ranchito San Luis FM AM",
+                "value": "Las Imprescindibles de Radio Felicidad"
+              }
+            },
+            {
+              "name": {
+                "value": "BBC RADIO UK",
                 "synonyms": [
-                  "Radio Ranchito San Luis f. m. a. m."
+                  "b. b. c. r. a. d. i. o. u. k."
                 ]
               }
             },
             {
               "name": {
-                "value": "Estrellas de los Radio"
+                "value": "Rock"
               }
             },
             {
               "name": {
-                "value": "Mezkla FM FM",
+                "value": "La Zeta FM",
                 "synonyms": [
-                  "Mezkla f. m. f. m."
+                  "La Zeta f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "CAPITAL DANCE",
+                "value": "AMOR ES",
                 "synonyms": [
-                  "CAPITAL d. a. n. c. e."
+                  "a. m. o. r. e. s."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Anime Nexus"
-              }
-            },
-            {
-              "name": {
-                "value": "Fiesta Mexicana"
               }
             },
             {
@@ -1094,6 +1050,19 @@
                 "value": "La Rancherita FM Los Mochis",
                 "synonyms": [
                   "La Rancherita f. m. Los Mochis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Instrumental Hits Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Antología Vallenata AM Monterrey",
+                "synonyms": [
+                  "Antología Vallenata a. m. Monterrey"
                 ]
               }
             },
@@ -1107,104 +1076,46 @@
             },
             {
               "name": {
-                "value": "Viva El Mariachi"
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor Oaxaca FM",
+                "value": "EXA FM",
                 "synonyms": [
-                  "La Mejor Oaxaca f. m."
+                  "e. x. a. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Ultra FM",
+                "value": "Exa FM Mexicali FM",
                 "synonyms": [
-                  "Ultra f. m."
+                  "Exa f. m. Mexicali f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Las Llegadoras de Radio Felicidad"
+                "value": "Vibra Radio Guasave"
               }
             },
             {
               "name": {
-                "value": "Que Viva México"
+                "value": "Stereo"
               }
             },
             {
               "name": {
-                "value": "Next FM Next FM Radio",
+                "value": "Radio Esperanza AM",
                 "synonyms": [
-                  "Next f. m. Next f. m. Radio"
+                  "Radio Esperanza a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Ultra Gym Fitness El Toque FM",
-                "synonyms": [
-                  "Ultra Gym Fitness El Toque f. m."
-                ]
+                "value": "Energy Culiacán"
               }
             },
             {
               "name": {
-                "value": "Radio BI",
-                "synonyms": [
-                  "Radio b. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Premier"
-              }
-            },
-            {
-              "name": {
-                "value": "Discos Guardados"
-              }
-            },
-            {
-              "name": {
-                "value": "XEU FM",
-                "synonyms": [
-                  "x. e. u. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MDK Space Radio",
-                "synonyms": [
-                  "m. d. k. Space Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radiorama Frecuencia Deportiva"
-              }
-            },
-            {
-              "name": {
-                "value": "Antología Vallenata AM Monterrey",
-                "synonyms": [
-                  "Antología Vallenata a. m. Monterrey"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Romántica FM",
-                "synonyms": [
-                  "Romántica f. m."
-                ]
+                "value": "La Consentida San Luis"
               }
             },
             {
@@ -1217,98 +1128,15 @@
             },
             {
               "name": {
-                "value": "Radio Variedades"
-              }
-            },
-            {
-              "name": {
-                "value": "Oreja FM Oaxaca",
+                "value": "Exa FM San Luis Potosí FM",
                 "synonyms": [
-                  "Oreja f. m. Oaxaca"
+                  "Exa f. m. San Luis Potosí f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Turquesa"
-              }
-            },
-            {
-              "name": {
-                "value": "CODIGO Lo que tienes que escuchar"
-              }
-            },
-            {
-              "name": {
-                "value": "La Sabrosita FM",
-                "synonyms": [
-                  "La Sabrosita f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor Guadalajara FM",
-                "synonyms": [
-                  "La Mejor Guadalajara f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Amor Guadalajara FM",
-                "synonyms": [
-                  "Amor Guadalajara f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Buena Onda FM",
-                "synonyms": [
-                  "La Buena Onda f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor León FM",
-                "synonyms": [
-                  "La Mejor León f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Señal FM",
-                "synonyms": [
-                  "Señal f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Sensación"
-              }
-            },
-            {
-              "name": {
-                "value": "Capital Anthems"
-              }
-            },
-            {
-              "name": {
-                "value": "Energy Culiacán"
-              }
-            },
-            {
-              "name": {
-                "value": "Alternativa"
-              }
-            },
-            {
-              "name": {
-                "value": "W Radio"
+                "value": "La Rancherita"
               }
             },
             {
@@ -1318,14 +1146,35 @@
             },
             {
               "name": {
-                "value": "Hits"
+                "value": "Estrellas de los Radio"
               }
             },
             {
               "name": {
-                "value": "IBERO Música Para Pensar",
+                "value": "La Mejor Monterrey FM",
                 "synonyms": [
-                  "i. b. e. r. o. Música Para Pensar"
+                  "La Mejor Monterrey f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Premier"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Globo Guadalajara FM",
+                "synonyms": [
+                  "f. m. Globo Guadalajara f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "León FM",
+                "synonyms": [
+                  "León f. m."
                 ]
               }
             },
@@ -1339,12 +1188,118 @@
             },
             {
               "name": {
-                "value": "Frecuencia"
+                "value": "La Tapatia"
               }
             },
             {
               "name": {
-                "value": "La Favorita Chalcatongo"
+                "value": "Buenisiima AM",
+                "synonyms": [
+                  "Buenisiima a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa FM Torreón FM",
+                "synonyms": [
+                  "Exa f. m. Torreón f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa FM Tuxtepec FM",
+                "synonyms": [
+                  "Exa f. m. Tuxtepec f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Líder FM",
+                "synonyms": [
+                  "La Líder f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Baladas del Recuerdo"
+              }
+            },
+            {
+              "name": {
+                "value": "PIANO LANDSCAPES",
+                "synonyms": [
+                  "p. i. a. n. o. LANDSCAPES"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Buenavista Radio FM",
+                "synonyms": [
+                  "Buenavista Radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Extasis Digital"
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor León FM",
+                "synonyms": [
+                  "La Mejor León f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "XEVT",
+                "synonyms": [
+                  "x. e. v. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mezkla FM FM",
+                "synonyms": [
+                  "Mezkla f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "TUMBADO AL",
+                "synonyms": [
+                  "TUMBADO a. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vida FM",
+                "synonyms": [
+                  "Vida f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Oreja FM Oaxaca",
+                "synonyms": [
+                  "Oreja f. m. Oaxaca"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor"
               }
             },
             {
@@ -1365,188 +1320,17 @@
             },
             {
               "name": {
-                "value": "Radio Metrópoli AM Guadalajara",
+                "value": "La Mejor Hermosillo FM",
                 "synonyms": [
-                  "Radio Metrópoli a. m. Guadalajara"
+                  "La Mejor Hermosillo f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "FM Globo Monterrey FM",
+                "value": "VOX Love Station San Luis Potosí FM",
                 "synonyms": [
-                  "f. m. Globo Monterrey f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rclasicos FM",
-                "synonyms": [
-                  "Rclasicos f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Mega FM FM",
-                "synonyms": [
-                  "Mega f. m. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Esperanza AM",
-                "synonyms": [
-                  "Radio Esperanza a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Disco Nights"
-              }
-            },
-            {
-              "name": {
-                "value": "La Tapatia"
-              }
-            },
-            {
-              "name": {
-                "value": "XEVT",
-                "synonyms": [
-                  "x. e. v. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Grande FM",
-                "synonyms": [
-                  "La Grande f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Exa FM",
-                "synonyms": [
-                  "Exa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Poderosa Oaxaca FM",
-                "synonyms": [
-                  "La Poderosa Oaxaca f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Lobo"
-              }
-            },
-            {
-              "name": {
-                "value": "La Consentida San Luis"
-              }
-            },
-            {
-              "name": {
-                "value": "Extasis Digital"
-              }
-            },
-            {
-              "name": {
-                "value": "BOLLOCKS Rock Metal Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Deportes FM AM",
-                "synonyms": [
-                  "a. b. c. Deportes f. m. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Globo Mexicali FM",
-                "synonyms": [
-                  "f. m. Globo Mexicali f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Exa FM Mexicali FM",
-                "synonyms": [
-                  "Exa f. m. Mexicali f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Globo Guadalajara FM",
-                "synonyms": [
-                  "f. m. Globo Guadalajara f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Best FM Best Retro Music in English",
-                "synonyms": [
-                  "Best f. m. Best Retro Music in English"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Noticias AM",
-                "synonyms": [
-                  "a. b. c. Noticias a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Raza FM",
-                "synonyms": [
-                  "La Raza f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MIX León FM",
-                "synonyms": [
-                  "m. i. x. León f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Match"
-              }
-            },
-            {
-              "name": {
-                "value": "La Jefa FM",
-                "synonyms": [
-                  "La Jefa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Dorada FM",
-                "synonyms": [
-                  "La Dorada f. m."
+                  "v. o. x. Love Station San Luis Potosí f. m."
                 ]
               }
             },
@@ -1560,303 +1344,116 @@
             },
             {
               "name": {
-                "value": "Exa FM Mazatlán FM",
+                "value": "La Patrona"
+              }
+            },
+            {
+              "name": {
+                "value": "Tapachula FM",
                 "synonyms": [
-                  "Exa f. m. Mazatlán f. m."
+                  "Tapachula f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "La Zeta FM",
+                "value": "Magia Digital"
+              }
+            },
+            {
+              "name": {
+                "value": "La Kaliente"
+              }
+            },
+            {
+              "name": {
+                "value": "VOX Radio Hits",
                 "synonyms": [
-                  "La Zeta f. m."
+                  "v. o. x. Radio Hits"
                 ]
               }
             },
             {
               "name": {
-                "value": "La Rancherita"
-              }
-            },
-            {
-              "name": {
-                "value": "Arandas FM",
+                "value": "Radio SAN Miguel",
                 "synonyms": [
-                  "Arandas f. m."
+                  "Radio s. a. n. Miguel"
                 ]
               }
             },
             {
               "name": {
-                "value": "La Magnífica"
-              }
-            },
-            {
-              "name": {
-                "value": "AMOR ES",
+                "value": "SOY FM",
                 "synonyms": [
-                  "a. m. o. r. e. s."
+                  "s. o. y. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Super Stereo Miled AM Guadalajara",
+                "value": "NV Radio",
                 "synonyms": [
-                  "Super Stereo Miled a. m. Guadalajara"
+                  "n. v. Radio"
                 ]
               }
             },
             {
               "name": {
-                "value": "LA LUPE",
+                "value": "La Super Grupera"
+              }
+            },
+            {
+              "name": {
+                "value": "Radiorama Frecuencia Deportiva"
+              }
+            },
+            {
+              "name": {
+                "value": "La Poderosa"
+              }
+            },
+            {
+              "name": {
+                "value": "Viva El Mariachi"
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor Guadalajara FM",
                 "synonyms": [
-                  "l. a. l. u. p. e."
+                  "La Mejor Guadalajara f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Neo FM Mazatlán",
+                "value": "La Buena Onda FM",
                 "synonyms": [
-                  "Neo f. m. Mazatlán"
+                  "La Buena Onda f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "El Adolfo Radio FM",
+                "value": "XEU FM",
                 "synonyms": [
-                  "El Adolfo Radio f. m."
+                  "x. e. u. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Millenium Bella Música"
-              }
-            },
-            {
-              "name": {
-                "value": "MAS QUE Radio",
+                "value": "Voces FM",
                 "synonyms": [
-                  "m. a. s. q. u. e. Radio"
+                  "Voces f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Centro San Luis FM",
+                "value": "GLOBO",
                 "synonyms": [
-                  "Radio Centro San Luis f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Calurosa Ensenada FM",
-                "synonyms": [
-                  "La Calurosa Ensenada f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Roca Fm Clasicos Mexico"
-              }
-            },
-            {
-              "name": {
-                "value": "Panda FM El Panda Zambrano Ciudad de México",
-                "synonyms": [
-                  "Panda f. m. El Panda Zambrano Ciudad de México"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Bestia Grupera AM",
-                "synonyms": [
-                  "La Bestia Grupera a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Universidad de Guadalajara Puerto Vallarta FM",
-                "synonyms": [
-                  "Radio Universidad de Guadalajara Puerto Vallarta f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MIX Cancún FM",
-                "synonyms": [
-                  "m. i. x. Cancún f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Ke Buena Guadalajara FM",
-                "synonyms": [
-                  "La Ke Buena Guadalajara f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor Cuernavaca FM",
-                "synonyms": [
-                  "La Mejor Cuernavaca f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MIX FM",
-                "synonyms": [
-                  "m. i. x. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Que Buena FM",
-                "synonyms": [
-                  "La Que Buena f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Match Guadalajara FM",
-                "synonyms": [
-                  "Match Guadalajara f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Bestia Grupera FM AM",
-                "synonyms": [
-                  "La Bestia Grupera f. m. a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Poderosa AM",
-                "synonyms": [
-                  "La Poderosa a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor Acapulco FM",
-                "synonyms": [
-                  "La Mejor Acapulco f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Líder FM",
-                "synonyms": [
-                  "La Líder f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Cañón FM",
-                "synonyms": [
-                  "Radio Cañón f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Studio Mazatlán"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio BUAP FM",
-                "synonyms": [
-                  "Radio b. u. a. p. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Ori Stereo FM",
-                "synonyms": [
-                  "Ori Stereo f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Exa FM San Luis Potosí FM",
-                "synonyms": [
-                  "Exa f. m. San Luis Potosí f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Caribe FM FM",
-                "synonyms": [
-                  "Caribe f. m. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Exa FM Mérida FM",
-                "synonyms": [
-                  "Exa f. m. Mérida f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor Ensenada FM",
-                "synonyms": [
-                  "La Mejor Ensenada f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Activa FM",
-                "synonyms": [
-                  "Radio Activa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Oaxaca FM",
-                "synonyms": [
-                  "Oaxaca f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Crystal"
-              }
-            },
-            {
-              "name": {
-                "value": "Fiesta Mexicana Tampico FM",
-                "synonyms": [
-                  "Fiesta Mexicana Tampico f. m."
+                  "g. l. o. b. o."
                 ]
               }
             },
@@ -1870,15 +1467,10 @@
             },
             {
               "name": {
-                "value": "Villahermosa FM Xhepar",
+                "value": "CAPITAL DANCE",
                 "synonyms": [
-                  "Villahermosa f. m. Xhepar"
+                  "CAPITAL d. a. n. c. e."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "La Ke Buena Cuernavaca"
               }
             },
             {
@@ -1888,38 +1480,7 @@
             },
             {
               "name": {
-                "value": "Vintage FM Mazatlán",
-                "synonyms": [
-                  "Vintage f. m. Mazatlán"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Vibra Radio Guasave"
-              }
-            },
-            {
-              "name": {
-                "value": "La Mejor Mazatlán FM",
-                "synonyms": [
-                  "La Mejor Mazatlán f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Siempre Mazatlán"
-              }
-            },
-            {
-              "name": {
-                "value": "La Kaliente"
-              }
-            },
-            {
-              "name": {
-                "value": "Bella Música"
+                "value": "Hits"
               }
             },
             {
@@ -1929,51 +1490,165 @@
             },
             {
               "name": {
-                "value": "La Ranchera de Monterrey"
-              }
-            },
-            {
-              "name": {
-                "value": "El Patrón"
-              }
-            },
-            {
-              "name": {
-                "value": "Uva"
-              }
-            },
-            {
-              "name": {
-                "value": "GLOBO",
+                "value": "IBERO Música Para Pensar",
                 "synonyms": [
-                  "g. l. o. b. o."
+                  "i. b. e. r. o. Música Para Pensar"
                 ]
               }
             },
             {
               "name": {
-                "value": "Lokura FM Pop Tepic FM",
+                "value": "La Tropical Caliente"
+              }
+            },
+            {
+              "name": {
+                "value": "Xe'ek"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Universidad FM",
                 "synonyms": [
-                  "Lokura f. m. Pop Tepic f. m."
+                  "Radio Universidad f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Retro"
+                "value": "La Z"
               }
             },
             {
               "name": {
-                "value": "Acustik Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Stereo",
+                "value": "Hits FM Cancún",
                 "synonyms": [
-                  "f. m. Stereo"
+                  "Hits f. m. Cancún"
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Centro San Luis FM",
+                "synonyms": [
+                  "Radio Centro San Luis f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Match"
+              }
+            },
+            {
+              "name": {
+                "value": "La Ke Buena Guadalajara FM",
+                "synonyms": [
+                  "La Ke Buena Guadalajara f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mexiquense Radio AM",
+                "synonyms": [
+                  "Mexiquense Radio a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor Acapulco FM",
+                "synonyms": [
+                  "La Mejor Acapulco f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SUPER FM AM",
+                "synonyms": [
+                  "s. u. p. e. r. f. m. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Coatzacoalcos FM",
+                "synonyms": [
+                  "Coatzacoalcos f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Studio FM",
+                "synonyms": [
+                  "Studio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KY FM",
+                "synonyms": [
+                  "k. y. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Q San Luis Potosí FM",
+                "synonyms": [
+                  "La Q San Luis Potosí f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Digital"
+              }
+            },
+            {
+              "name": {
+                "value": "LA BESTIA GRUPERA Dejando Huella",
+                "synonyms": [
+                  "l. a. BESTIA GRUPERA Dejando Huella"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor FM",
+                "synonyms": [
+                  "La Mejor f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Joya"
+              }
+            },
+            {
+              "name": {
+                "value": "Neo FM Mazatlán",
+                "synonyms": [
+                  "Neo f. m. Mazatlán"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Lokura FM",
+                "synonyms": [
+                  "Lokura f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Frecuencia"
               }
             },
             {
@@ -1986,64 +1661,331 @@
             },
             {
               "name": {
-                "value": "Arroba FM",
+                "value": "Maxima"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Deportes FM AM",
                 "synonyms": [
-                  "Arroba f. m."
+                  "a. b. c. Deportes f. m. a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Wow"
+                "value": "Radio Anime Nexus"
               }
             },
             {
               "name": {
-                "value": "El Heraldo Radio"
+                "value": "Radio Habana Son Cuba"
               }
             },
             {
               "name": {
-                "value": "LIKE FM",
+                "value": "Éxitos FM",
                 "synonyms": [
-                  "l. i. k. e. f. m."
+                  "Éxitos f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Amor"
+                "value": "Trión Ciudad de México"
               }
             },
             {
               "name": {
-                "value": "La Poderosa"
-              }
-            },
-            {
-              "name": {
-                "value": "El Patrón FM",
+                "value": "MIX Morelia FM",
                 "synonyms": [
-                  "El Patrón f. m."
+                  "m. i. x. Morelia f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "W Radio Guadalajara FM",
+                "value": "La Mejor Tampico FM",
                 "synonyms": [
-                  "W Radio Guadalajara f. m."
+                  "La Mejor Tampico f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Stereo"
+                "value": "Génesis"
               }
             },
             {
               "name": {
-                "value": "Fórmula Acústica"
+                "value": "La romántica Puebla FM",
+                "synonyms": [
+                  "La romántica Puebla f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa FM Nogales FM",
+                "synonyms": [
+                  "Exa f. m. Nogales f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "VIDA Romántica",
+                "synonyms": [
+                  "v. i. d. a. Romántica"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Sol Stereo FM AM",
+                "synonyms": [
+                  "Sol Stereo f. m. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Voz del Pitic FM",
+                "synonyms": [
+                  "La Voz del Pitic f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Zamora FM",
+                "synonyms": [
+                  "Zamora f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa FM Chihuahua FM",
+                "synonyms": [
+                  "Exa f. m. Chihuahua f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Studio"
+              }
+            },
+            {
+              "name": {
+                "value": "Oreja FM",
+                "synonyms": [
+                  "Oreja f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Sanmarqueña"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ranchito San Luis FM AM",
+                "synonyms": [
+                  "Radio Ranchito San Luis f. m. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Chetumal AM",
+                "synonyms": [
+                  "Radio Chetumal a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Exa Ciudad Victoria FM",
+                "synonyms": [
+                  "Exa Ciudad Victoria f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bonita"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Zoque FM",
+                "synonyms": [
+                  "Radio Zoque f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Favorita Chalcatongo"
+              }
+            },
+            {
+              "name": {
+                "value": "La Ranchera"
+              }
+            },
+            {
+              "name": {
+                "value": "VOX FM Radio Hits",
+                "synonyms": [
+                  "v. o. x. f. m. Radio Hits"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Chetumal FM",
+                "synonyms": [
+                  "Chetumal f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "UABC Radio",
+                "synonyms": [
+                  "u. a. b. c. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Calpulalpan"
+              }
+            },
+            {
+              "name": {
+                "value": "Romántica"
+              }
+            },
+            {
+              "name": {
+                "value": "La Los Mochis FM",
+                "synonyms": [
+                  "La Los Mochis f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AMOR",
+                "synonyms": [
+                  "a. m. o. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Que Buena FM",
+                "synonyms": [
+                  "La Que Buena f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Señal FM",
+                "synonyms": [
+                  "Señal f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor Torreón FM",
+                "synonyms": [
+                  "La Mejor Torreón f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor Culiacán FM",
+                "synonyms": [
+                  "La Mejor Culiacán f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Lobo MX",
+                "synonyms": [
+                  "Radio Lobo m. x."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Dinámica"
+              }
+            },
+            {
+              "name": {
+                "value": "La Mejor Puerto Escondido FM",
+                "synonyms": [
+                  "La Mejor Puerto Escondido f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Dorada FM",
+                "synonyms": [
+                  "La Dorada f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vive FM FM",
+                "synonyms": [
+                  "Vive f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Caribe FM FM",
+                "synonyms": [
+                  "Caribe f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Activa FM",
+                "synonyms": [
+                  "Radio Activa f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vibra FM FM",
+                "synonyms": [
+                  "Vibra f. m. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "La Voz FM",
+                "synonyms": [
+                  "La Voz f. m."
+                ]
               }
             }
           ]

@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radioko",
+      "invocationName": "radios du monde",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -184,15 +184,15 @@
             },
             {
               "name": {
-                "value": "NRJ Paris",
-                "synonyms": [
-                  "n. r. j. Paris"
-                ]
+                "value": "France Info"
               }
             },
             {
               "name": {
-                "value": "France Info"
+                "value": "NRJ Paris",
+                "synonyms": [
+                  "n. r. j. Paris"
+                ]
               }
             },
             {
@@ -220,7 +220,15 @@
             },
             {
               "name": {
-                "value": "Chante France"
+                "value": "Radio Meuh"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio FG",
+                "synonyms": [
+                  "Radio f. g."
+                ]
               }
             },
             {
@@ -235,15 +243,15 @@
             },
             {
               "name": {
-                "value": "Radio Meuh"
+                "value": "Radio Freedom FM",
+                "synonyms": [
+                  "Radio Freedom f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "Radio FG",
-                "synonyms": [
-                  "Radio f. g."
-                ]
+                "value": "Chante France"
               }
             },
             {
@@ -261,17 +269,14 @@
             },
             {
               "name": {
-                "value": "Tropiques FM",
-                "synonyms": [
-                  "Tropiques f. m."
-                ]
+                "value": "Alouette"
               }
             },
             {
               "name": {
-                "value": "Radio Freedom FM",
+                "value": "Tropiques FM",
                 "synonyms": [
-                  "Radio Freedom f. m."
+                  "Tropiques f. m."
                 ]
               }
             },
@@ -282,12 +287,25 @@
             },
             {
               "name": {
-                "value": "France Bleu Provence"
+                "value": "Frequence"
               }
             },
             {
               "name": {
-                "value": "Alouette"
+                "value": "Radio Contact"
+              }
+            },
+            {
+              "name": {
+                "value": "RJR",
+                "synonyms": [
+                  "r. j. r."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Courtoisie"
               }
             },
             {
@@ -300,7 +318,15 @@
             },
             {
               "name": {
-                "value": "Radio Courtoisie"
+                "value": "Latina"
+              }
+            },
+            {
+              "name": {
+                "value": "Toulouse FM",
+                "synonyms": [
+                  "Toulouse f. m."
+                ]
               }
             },
             {
@@ -313,10 +339,12 @@
             },
             {
               "name": {
-                "value": "MC doualiya",
-                "synonyms": [
-                  "m. c. doualiya"
-                ]
+                "value": "France Bleu Provence"
+              }
+            },
+            {
+              "name": {
+                "value": "TSFJazz"
               }
             },
             {
@@ -329,30 +357,10 @@
             },
             {
               "name": {
-                "value": "Latina"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Contact"
-              }
-            },
-            {
-              "name": {
-                "value": "Frequence"
-              }
-            },
-            {
-              "name": {
-                "value": "Exo FM",
+                "value": "Beur FM",
                 "synonyms": [
-                  "Exo f. m."
+                  "Beur f. m."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "TSFJazz"
               }
             },
             {
@@ -367,23 +375,15 @@
             },
             {
               "name": {
-                "value": "Toulouse FM",
+                "value": "MC doualiya",
                 "synonyms": [
-                  "Toulouse f. m."
+                  "m. c. doualiya"
                 ]
               }
             },
             {
               "name": {
-                "value": "Beur FM",
-                "synonyms": [
-                  "Beur f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "France Bleu Paris"
+                "value": "Radio Francia Internacional"
               }
             },
             {
@@ -396,6 +396,115 @@
             },
             {
               "name": {
+                "value": "Radio Zinzine"
+              }
+            },
+            {
+              "name": {
+                "value": "Liberté FM",
+                "synonyms": [
+                  "Liberté f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RadioCanut"
+              }
+            },
+            {
+              "name": {
+                "value": "Hitwest"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Campus Paris"
+              }
+            },
+            {
+              "name": {
+                "value": "Top music"
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Paris"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Vibration"
+              }
+            },
+            {
+              "name": {
+                "value": "Forum Maine et Loire"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Fuze"
+              }
+            },
+            {
+              "name": {
+                "value": "Graffiti Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Rennes"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio AYP FM",
+                "synonyms": [
+                  "Radio a. y. p. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Maritima Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Echo FM",
+                "synonyms": [
+                  "Echo f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Globule Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Arverne"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Néo Toulouse"
+              }
+            },
+            {
+              "name": {
+                "value": "Irulegiko Irratia"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio campus bordeaux"
+              }
+            },
+            {
+              "name": {
                 "value": "RMC",
                 "synonyms": [
                   "r. m. c."
@@ -404,20 +513,37 @@
             },
             {
               "name": {
-                "value": "Tendance Ouest"
+                "value": "R DAutan"
               }
             },
             {
               "name": {
-                "value": "Radio grenouille"
+                "value": "Radio Salam"
               }
             },
             {
               "name": {
-                "value": "France Bleu RCFM",
-                "synonyms": [
-                  "France Bleu r. c. f. m."
-                ]
+                "value": "Radio Libertaire"
+              }
+            },
+            {
+              "name": {
+                "value": "Fréquence Mutine"
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Haute Normandie"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Larzac"
+              }
+            },
+            {
+              "name": {
+                "value": "C Lab"
               }
             },
             {
@@ -430,12 +556,87 @@
             },
             {
               "name": {
-                "value": "Maritima Radio"
+                "value": "Hélène FM",
+                "synonyms": [
+                  "Hélène f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "Radio Libertaire"
+                "value": "Europe Centre"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Presence Figeac"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Uylenspiegel"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Presence Lot"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Saint Ferréol"
+              }
+            },
+            {
+              "name": {
+                "value": "Info RC",
+                "synonyms": [
+                  "Info r. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Max Radio Grenoble"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Pulsar"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Couleur Chartreuse"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bresse FM",
+                "synonyms": [
+                  "Radio Bresse f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Gué Mozot"
+              }
+            },
+            {
+              "name": {
+                "value": "Alternative FM",
+                "synonyms": [
+                  "Alternative f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio TFM",
+                "synonyms": [
+                  "Radio t. f. m."
+                ]
               }
             },
             {
@@ -448,17 +649,30 @@
             },
             {
               "name": {
-                "value": "Forum Maine et Loire"
+                "value": "Tendance Ouest"
               }
             },
             {
               "name": {
-                "value": "France Bleu Haute Normandie"
+                "value": "Impact FM",
+                "synonyms": [
+                  "Impact f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "RadioCanut"
+                "value": "Radio Micheline"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Lapurdi Irratia"
+              }
+            },
+            {
+              "name": {
+                "value": "Europe Pays de la Loire"
               }
             },
             {
@@ -468,111 +682,43 @@
             },
             {
               "name": {
-                "value": "Mona FM",
+                "value": "Distorsion"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio A"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Star Marseille"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Balises"
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu RCFM",
                 "synonyms": [
-                  "Mona f. m."
+                  "France Bleu r. c. f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Hitwest"
-              }
-            },
-            {
-              "name": {
-                "value": "Top music"
-              }
-            },
-            {
-              "name": {
-                "value": "Hit West Brest"
-              }
-            },
-            {
-              "name": {
-                "value": "Chérie FM Paris",
+                "value": "ICI Occitanie",
                 "synonyms": [
-                  "Chérie f. m. Paris"
+                  "i. c. i. Occitanie"
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Vibration"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Francia Internacional"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Béton"
-              }
-            },
-            {
-              "name": {
-                "value": "NTI",
-                "synonyms": [
-                  "n. t. i."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Campus Paris"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Pulsar"
-              }
-            },
-            {
-              "name": {
-                "value": "Cause Commune"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Bonheur"
-              }
-            },
-            {
-              "name": {
-                "value": "Accent"
-              }
-            },
-            {
-              "name": {
-                "value": "Superloustic"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Dijon"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Galère"
-              }
-            },
-            {
-              "name": {
-                "value": "Fréquence K"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Zinzine"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Flash"
+                "value": "Radio Sud Besançon"
               }
             },
             {
@@ -590,28 +736,28 @@
             },
             {
               "name": {
-                "value": "RVA radio",
+                "value": "Fusion FM",
                 "synonyms": [
-                  "r. v. a. radio"
+                  "Fusion f. m."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "RCV",
-                "synonyms": [
-                  "r. c. v."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "France Bleu Breizh Izel"
               }
             },
             {
               "name": {
                 "value": "Radio Neptune"
+              }
+            },
+            {
+              "name": {
+                "value": "Espace FM",
+                "synonyms": [
+                  "Espace f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Atomic radio"
               }
             },
             {
@@ -629,97 +775,83 @@
             },
             {
               "name": {
-                "value": "France Bleu Lorraine Nord"
-              }
-            },
-            {
-              "name": {
-                "value": "Impact FM",
+                "value": "Pyrénées FM",
                 "synonyms": [
-                  "Impact f. m."
+                  "Pyrénées f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Hot radio Chambéry"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Néo"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Micheline"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Boulogne sur Mer"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio numéro"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio BIP",
+                "value": "NTI",
                 "synonyms": [
-                  "Radio b. i. p."
+                  "n. t. i."
                 ]
               }
             },
             {
               "name": {
-                "value": "Graffiti Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "ici Armorique"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Rennes"
-              }
-            },
-            {
-              "name": {
-                "value": "ICI Occitanie",
+                "value": "Jade FM",
                 "synonyms": [
-                  "i. c. i. Occitanie"
+                  "Jade f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Ici Alsace"
+                "value": "Gure irratia"
               }
             },
             {
               "name": {
-                "value": "Radio Laser"
+                "value": "Metropolys Lille"
               }
             },
             {
               "name": {
-                "value": "Chérie FM Dijon",
+                "value": "Radio New's FM",
                 "synonyms": [
-                  "Chérie f. m. Dijon"
+                  "Radio New's f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "NRJ Bordeaux",
+                "value": "Sea FM",
                 "synonyms": [
-                  "n. r. j. Bordeaux"
+                  "Sea f. m."
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Fip Strasbourg"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Transat"
+              }
+            },
+            {
+              "name": {
+                "value": "RPL Radio Lille",
+                "synonyms": [
+                  "r. p. l. Radio Lille"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Demoiselle FM",
+                "synonyms": [
+                  "Demoiselle f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sommières"
               }
             },
             {
@@ -737,81 +869,145 @@
             },
             {
               "name": {
+                "value": "Radio Calais"
+              }
+            },
+            {
+              "name": {
+                "value": "AlterNantes"
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Breizh Izel"
+              }
+            },
+            {
+              "name": {
                 "value": "France Bleu Azur"
               }
             },
             {
               "name": {
-                "value": "Fréquence Plus"
-              }
-            },
-            {
-              "name": {
-                "value": "Galaxie Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "RJR",
+                "value": "Mona FM",
                 "synonyms": [
-                  "r. j. r."
+                  "Mona f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Larzac"
+                "value": "Radio grenouille"
               }
             },
             {
               "name": {
-                "value": "C Lab"
+                "value": "Superloustic"
               }
             },
             {
               "name": {
-                "value": "Liberté FM",
+                "value": "RMN",
                 "synonyms": [
-                  "Liberté f. m."
+                  "r. m. n."
                 ]
               }
             },
             {
               "name": {
-                "value": "France Bleu La Rochelle"
-              }
-            },
-            {
-              "name": {
-                "value": "Hélène FM",
+                "value": "SUN Nantes",
                 "synonyms": [
-                  "Hélène f. m."
+                  "s. u. n. Nantes"
                 ]
               }
             },
             {
               "name": {
-                "value": "Ràdio País"
+                "value": "Radio Univers"
               }
             },
             {
               "name": {
-                "value": "Radio Phénix"
+                "value": "Hit West Brest"
               }
             },
             {
               "name": {
-                "value": "Irulegiko Irratia"
+                "value": "Radio Bartas"
               }
             },
             {
               "name": {
-                "value": "Radio Presence Figeac"
+                "value": "Latitude"
               }
             },
             {
               "name": {
-                "value": "Radio Shalom Besançon"
+                "value": "Mosaïque FM",
+                "synonyms": [
+                  "Mosaïque f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Calade"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Vallespir"
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Rennes",
+                "synonyms": [
+                  "n. r. j. Rennes"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mélodie"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bonheur"
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Orléans"
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Lorraine Nord"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Béton"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Galère"
+              }
+            },
+            {
+              "name": {
+                "value": "Hot radio Chambéry"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio BIP",
+                "synonyms": [
+                  "Radio b. i. p."
+                ]
               }
             },
             {
@@ -821,12 +1017,195 @@
             },
             {
               "name": {
+                "value": "Radio FAJET",
+                "synonyms": [
+                  "Radio f. a. j. e. t."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Bro Gwened"
+              }
+            },
+            {
+              "name": {
                 "value": "Radio Gâtine"
               }
             },
             {
               "name": {
-                "value": "Max Radio Grenoble"
+                "value": "Frequence Luz"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Echo des Choucas"
+              }
+            },
+            {
+              "name": {
+                "value": "BFM Radio",
+                "synonyms": [
+                  "b. f. m. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Flash FM",
+                "synonyms": [
+                  "Flash f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Enjoy"
+              }
+            },
+            {
+              "name": {
+                "value": "Chérie FM Rouen",
+                "synonyms": [
+                  "Chérie f. m. Rouen"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Bordeaux",
+                "synonyms": [
+                  "n. r. j. Bordeaux"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "LITTORAL FM Perpignan",
+                "synonyms": [
+                  "LITTORAL f. m. Perpignan"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cause Commune"
+              }
+            },
+            {
+              "name": {
+                "value": "Galaxie Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Accent"
+              }
+            },
+            {
+              "name": {
+                "value": "La radio Plus"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Transparence"
+              }
+            },
+            {
+              "name": {
+                "value": "RCJ",
+                "synonyms": [
+                  "r. c. j."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Béarn"
+              }
+            },
+            {
+              "name": {
+                "value": "Ràdio País"
+              }
+            },
+            {
+              "name": {
+                "value": "FC Radio",
+                "synonyms": [
+                  "f. c. Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kreiz Breizh"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Phénix"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio ISA Grenoble",
+                "synonyms": [
+                  "Radio i. s. a. Grenoble"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio En Construction"
+              }
+            },
+            {
+              "name": {
+                "value": "Salve Regina"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Kerne"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Club"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Flash"
+              }
+            },
+            {
+              "name": {
+                "value": "ici Armorique"
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Beauvais",
+                "synonyms": [
+                  "n. r. j. Beauvais"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "L'Eko"
+              }
+            },
+            {
+              "name": {
+                "value": "ICI Picardie",
+                "synonyms": [
+                  "i. c. i. Picardie"
+                ]
               }
             },
             {
@@ -839,9 +1218,47 @@
             },
             {
               "name": {
-                "value": "BFM Radio",
+                "value": "Cannes Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Boomerang"
+              }
+            },
+            {
+              "name": {
+                "value": "Ellebore"
+              }
+            },
+            {
+              "name": {
+                "value": "Ici Alsace"
+              }
+            },
+            {
+              "name": {
+                "value": "ICI berry",
                 "synonyms": [
-                  "b. f. m. Radio"
+                  "i. c. i. berry"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Corsica Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "R DAutan Gaillac"
+              }
+            },
+            {
+              "name": {
+                "value": "Chérie FM Rennes",
+                "synonyms": [
+                  "Chérie f. m. Rennes"
                 ]
               }
             },
@@ -855,51 +1272,110 @@
             },
             {
               "name": {
-                "value": "Radio Salam"
+                "value": "Nostalgie Marseille"
               }
             },
             {
               "name": {
-                "value": "Radio Néo Toulouse"
-              }
-            },
-            {
-              "name": {
-                "value": "NRJ Leman",
+                "value": "Diva FM",
                 "synonyms": [
-                  "n. r. j. Leman"
+                  "Diva f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "NRJ Limoges",
+                "value": "Diversité FM",
                 "synonyms": [
-                  "n. r. j. Limoges"
+                  "Diversité f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "NRJ Rennes",
+                "value": "Frequence Verte"
+              }
+            },
+            {
+              "name": {
+                "value": "Gascogne FM",
                 "synonyms": [
-                  "n. r. j. Rennes"
+                  "Gascogne f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Fréquence Mutine"
+                "value": "ICI Saint Etienne Loire",
+                "synonyms": [
+                  "i. c. i. Saint Etienne Loire"
+                ]
               }
             },
             {
               "name": {
-                "value": "Radio Djiido"
+                "value": "Jordanne FM",
+                "synonyms": [
+                  "Jordanne f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "Radio Calais"
+                "value": "Jordanne FM Mauriac",
+                "synonyms": [
+                  "Jordanne f. m. Mauriac"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Camargue"
+              }
+            },
+            {
+              "name": {
+                "value": "Chérie FM Marseille",
+                "synonyms": [
+                  "Chérie f. m. Marseille"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nostalgie Caen"
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Amiens",
+                "synonyms": [
+                  "n. r. j. Amiens"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Toulouse",
+                "synonyms": [
+                  "n. r. j. Toulouse"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Souvenirs FM",
+                "synonyms": [
+                  "Souvenirs f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RVA radio",
+                "synonyms": [
+                  "r. v. a. radio"
+                ]
               }
             },
             {
@@ -909,322 +1385,9 @@
             },
             {
               "name": {
-                "value": "Espace FM",
+                "value": "RCV",
                 "synonyms": [
-                  "Espace f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Vassivière"
-              }
-            },
-            {
-              "name": {
-                "value": "France Bleu Gard Lozère"
-              }
-            },
-            {
-              "name": {
-                "value": "RCJ",
-                "synonyms": [
-                  "r. c. j."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "RMN",
-                "synonyms": [
-                  "r. m. n."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Pyrénées FM",
-                "synonyms": [
-                  "Pyrénées f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FC Radio",
-                "synonyms": [
-                  "f. c. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Agora CÔTE Dazur"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Kreiz Breizh"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Lapurdi Irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio campus bordeaux"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio FM Plus",
-                "synonyms": [
-                  "Radio f. m. Plus"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Presence Lot"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio FAJET",
-                "synonyms": [
-                  "Radio f. a. j. e. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "RCA Nantes",
-                "synonyms": [
-                  "r. c. a. Nantes"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Zones FM",
-                "synonyms": [
-                  "Radio Zones f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio RMB",
-                "synonyms": [
-                  "Radio r. m. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Dunkerque"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Bro Gwened"
-              }
-            },
-            {
-              "name": {
-                "value": "Ràdio Arrels"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Bellevue"
-              }
-            },
-            {
-              "name": {
-                "value": "Fréquence"
-              }
-            },
-            {
-              "name": {
-                "value": "Fréquence Protestante"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Coquelicot"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Coteaux"
-              }
-            },
-            {
-              "name": {
-                "value": "Plein Air Pontarlier"
-              }
-            },
-            {
-              "name": {
-                "value": "radio Activ"
-              }
-            },
-            {
-              "name": {
-                "value": "Metropolys Lille"
-              }
-            },
-            {
-              "name": {
-                "value": "L'Eko"
-              }
-            },
-            {
-              "name": {
-                "value": "Distorsion"
-              }
-            },
-            {
-              "name": {
-                "value": "ICI Picardie",
-                "synonyms": [
-                  "i. c. i. Picardie"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ICI Breizh Izel",
-                "synonyms": [
-                  "i. c. i. Breizh Izel"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Balises"
-              }
-            },
-            {
-              "name": {
-                "value": "Fip Strasbourg"
-              }
-            },
-            {
-              "name": {
-                "value": "Globule Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Boomerang"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Escapades"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio SCOOP Roanne",
-                "synonyms": [
-                  "Radio s. c. o. o. p. Roanne"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "R DAutan"
-              }
-            },
-            {
-              "name": {
-                "value": "Chérie FM Rennes",
-                "synonyms": [
-                  "Chérie f. m. Rennes"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "rvm"
-              }
-            },
-            {
-              "name": {
-                "value": "Bréniges FM",
-                "synonyms": [
-                  "Bréniges f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Chérie FM Grenoble",
-                "synonyms": [
-                  "Chérie f. m. Grenoble"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Chérie FM Poitiers",
-                "synonyms": [
-                  "Chérie f. m. Poitiers"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NRJ Brest",
-                "synonyms": [
-                  "n. r. j. Brest"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NRJ Nantes",
-                "synonyms": [
-                  "n. r. j. Nantes"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NRJ Orléans",
-                "synonyms": [
-                  "n. r. j. Orléans"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NRJ Rouen",
-                "synonyms": [
-                  "n. r. j. Rouen"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Mélodie"
-              }
-            },
-            {
-              "name": {
-                "value": "AlterNantes"
-              }
-            },
-            {
-              "name": {
-                "value": "Fusion FM",
-                "synonyms": [
-                  "Fusion f. m."
+                  "r. c. v."
                 ]
               }
             },
@@ -1243,25 +1406,10 @@
             },
             {
               "name": {
-                "value": "Atomic radio"
-              }
-            },
-            {
-              "name": {
-                "value": "France Bleu Orléans"
-              }
-            },
-            {
-              "name": {
                 "value": "Radio ISA",
                 "synonyms": [
                   "Radio i. s. a."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "La radio Plus"
               }
             },
             {
@@ -1274,7 +1422,15 @@
             },
             {
               "name": {
-                "value": "Radio Transparence"
+                "value": "Montagne FM",
+                "synonyms": [
+                  "Montagne f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "France Bleu Occitanie"
               }
             },
             {
@@ -1289,12 +1445,22 @@
             },
             {
               "name": {
+                "value": "Fréquence K"
+              }
+            },
+            {
+              "name": {
                 "value": "Canal Sud"
               }
             },
             {
               "name": {
-                "value": "Lovely"
+                "value": "Radio Marseillette"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Néo"
               }
             },
             {
@@ -1307,19 +1473,14 @@
             },
             {
               "name": {
-                "value": "Radio Arménie"
+                "value": "Radio Boulogne sur Mer"
               }
             },
             {
               "name": {
-                "value": "Radio Dio"
-              }
-            },
-            {
-              "name": {
-                "value": "SUN Nantes",
+                "value": "Radio FMR",
                 "synonyms": [
-                  "s. u. n. Nantes"
+                  "Radio f. m. r."
                 ]
               }
             },
@@ -1333,68 +1494,34 @@
             },
             {
               "name": {
-                "value": "Radio Calvi Citadelle"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio ISA Grenoble",
+                "value": "Radio Top FM",
                 "synonyms": [
-                  "Radio i. s. a. Grenoble"
+                  "Radio Top f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Kernews"
-              }
-            },
-            {
-              "name": {
-                "value": "RCF Haute Savoie",
+                "value": "Radio FM Plus",
                 "synonyms": [
-                  "r. c. f. Haute Savoie"
+                  "Radio f. m. Plus"
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio En Construction"
+                "value": "Meuse FM Verdun",
+                "synonyms": [
+                  "Meuse f. m. Verdun"
+                ]
               }
             },
             {
               "name": {
-                "value": "Radio Graf'Hit"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Imagine"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Campus Amiens"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Uylenspiegel"
-              }
-            },
-            {
-              "name": {
-                "value": "Plein Air Besançon"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Campus Troyes"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Judaïca Strasbourg"
+                "value": "RCF Alpha",
+                "synonyms": [
+                  "r. c. f. Alpha"
+                ]
               }
             },
             {
@@ -1404,35 +1531,15 @@
             },
             {
               "name": {
-                "value": "Radio Saint Ferréol"
+                "value": "Ràdio Arrels"
               }
             },
             {
               "name": {
-                "value": "Radio MDM",
+                "value": "Radio MODUL",
                 "synonyms": [
-                  "Radio m. d. m."
+                  "Radio m. o. d. u. l."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Studio"
-              }
-            },
-            {
-              "name": {
-                "value": "Salve Regina"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Albatros"
-              }
-            },
-            {
-              "name": {
-                "value": "Frequence Luz"
               }
             },
             {
@@ -1445,25 +1552,7 @@
             },
             {
               "name": {
-                "value": "Radio Kerne"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Club"
-              }
-            },
-            {
-              "name": {
                 "value": "Radio G"
-              }
-            },
-            {
-              "name": {
-                "value": "Info RC",
-                "synonyms": [
-                  "Info r. c."
-                ]
               }
             },
             {
@@ -1488,32 +1577,12 @@
             },
             {
               "name": {
-                "value": "Gure irratia"
-              }
-            },
-            {
-              "name": {
-                "value": "Ràdio Lengadòc"
-              }
-            },
-            {
-              "name": {
-                "value": "N Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Bartas"
+                "value": "Radio Vallée"
               }
             },
             {
               "name": {
                 "value": "radio aléo"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Campus Orléans"
               }
             },
             {
@@ -1526,37 +1595,29 @@
             },
             {
               "name": {
-                "value": "Radio Campus Clermont Ferrand"
+                "value": "Radio Coteaux"
               }
             },
             {
               "name": {
-                "value": "RCF en Berry",
+                "value": "Plein air"
+              }
+            },
+            {
+              "name": {
+                "value": "Plein Air Pontarlier"
+              }
+            },
+            {
+              "name": {
+                "value": "radio Activ"
+              }
+            },
+            {
+              "name": {
+                "value": "COTE SUD FM",
                 "synonyms": [
-                  "r. c. f. en Berry"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "radio puisaleine"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Echo des Choucas"
-              }
-            },
-            {
-              "name": {
-                "value": "Latitude"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio New's FM",
-                "synonyms": [
-                  "Radio New's f. m."
+                  "c. o. t. e. s. u. d. f. m."
                 ]
               }
             },
@@ -1567,7 +1628,10 @@
             },
             {
               "name": {
-                "value": "Radio A"
+                "value": "ICI Breizh Izel",
+                "synonyms": [
+                  "i. c. i. Breizh Izel"
+                ]
               }
             },
             {
@@ -1582,70 +1646,20 @@
             },
             {
               "name": {
-                "value": "Principe Actif"
+                "value": "Mulhouse"
               }
             },
             {
               "name": {
-                "value": "Xiberoko botza"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Pulse"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Mercure"
-              }
-            },
-            {
-              "name": {
-                "value": "Cannes Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Oxygene Grenoble"
-              }
-            },
-            {
-              "name": {
-                "value": "Alta Frequenza"
-              }
-            },
-            {
-              "name": {
-                "value": "LOR'FM"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Presence"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Sud Besançon"
-              }
-            },
-            {
-              "name": {
-                "value": "Corsica Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "R DAutan Gaillac"
-              }
-            },
-            {
-              "name": {
-                "value": "RIG",
+                "value": "Arvorig FM",
                 "synonyms": [
-                  "r. i. g."
+                  "Arvorig f. m."
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Laser"
               }
             },
             {
@@ -1655,64 +1669,103 @@
             },
             {
               "name": {
-                "value": "Radio TFM",
-                "synonyms": [
-                  "Radio t. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Radio Fidélité"
               }
             },
             {
               "name": {
-                "value": "NRJ Lyon",
+                "value": "Nostalgie Lyon"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Ballade"
+              }
+            },
+            {
+              "name": {
+                "value": "Aqui FM",
                 "synonyms": [
-                  "n. r. j. Lyon"
+                  "Aqui f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Chérie FM Angers",
+                "value": "Mixx FM",
                 "synonyms": [
-                  "Chérie f. m. Angers"
+                  "Mixx f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "NRJ Perpignan",
+                "value": "Chérie FM Paris",
                 "synonyms": [
-                  "n. r. j. Perpignan"
+                  "Chérie f. m. Paris"
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Intensité"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Vallespir"
-              }
-            },
-            {
-              "name": {
-                "value": "Jordanne FM Mauriac",
+                "value": "Chérie FM Troyes",
                 "synonyms": [
-                  "Jordanne f. m. Mauriac"
+                  "Chérie f. m. Troyes"
                 ]
               }
             },
             {
               "name": {
-                "value": "Chérie FM Marseille",
+                "value": "Nostalgie Arras"
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Valenciennes",
                 "synonyms": [
-                  "Chérie f. m. Marseille"
+                  "n. r. j. Valenciennes"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Qui Qu'en Grogne"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Temps Rodez"
+              }
+            },
+            {
+              "name": {
+                "value": "RDL",
+                "synonyms": [
+                  "r. d. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Transat FM",
+                "synonyms": [
+                  "Transat f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Chérie FM Amiens",
+                "synonyms": [
+                  "Chérie f. m. Amiens"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Chérie FM Bordeaux",
+                "synonyms": [
+                  "Chérie f. m. Bordeaux"
                 ]
               }
             },
@@ -1726,17 +1779,46 @@
             },
             {
               "name": {
-                "value": "NRJ Marseille",
+                "value": "Nostalgie Orléans"
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Brest",
                 "synonyms": [
-                  "n. r. j. Marseille"
+                  "n. r. j. Brest"
                 ]
               }
             },
             {
               "name": {
-                "value": "NRJ Nîmes",
+                "value": "NRJ Cherbourg",
                 "synonyms": [
-                  "n. r. j. Nîmes"
+                  "n. r. j. Cherbourg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Compiègne",
+                "synonyms": [
+                  "n. r. j. Compiègne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Nantes",
+                "synonyms": [
+                  "n. r. j. Nantes"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "NRJ Nevers",
+                "synonyms": [
+                  "n. r. j. Nevers"
                 ]
               }
             },
@@ -1758,10 +1840,33 @@
             },
             {
               "name": {
-                "value": "NRJ Toulouse",
+                "value": "NRJ Tours",
                 "synonyms": [
-                  "n. r. j. Toulouse"
+                  "n. r. j. Tours"
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Océane"
+              }
+            },
+            {
+              "name": {
+                "value": "Sweet FM",
+                "synonyms": [
+                  "Sweet f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Djiido"
+              }
+            },
+            {
+              "name": {
+                "value": "Fréquence Plus"
               }
             },
             {
@@ -1774,15 +1879,7 @@
             },
             {
               "name": {
-                "value": "Montagne FM",
-                "synonyms": [
-                  "Montagne f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "France Bleu Occitanie"
+                "value": "Radio Dijon"
               }
             },
             {
@@ -1792,23 +1889,12 @@
             },
             {
               "name": {
-                "value": "France Bleu Béarn"
+                "value": "France Bleu Gard Lozère"
               }
             },
             {
               "name": {
-                "value": "Radio FMR",
-                "synonyms": [
-                  "Radio f. m. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "SOL FM",
-                "synonyms": [
-                  "s. o. l. f. m."
-                ]
+                "value": "Lovely"
               }
             },
             {
@@ -1821,17 +1907,17 @@
             },
             {
               "name": {
-                "value": "Radio Marseillette"
-              }
-            },
-            {
-              "name": {
                 "value": "Radio Cristal"
               }
             },
             {
               "name": {
-                "value": "Europe Centre"
+                "value": "Radio Arménie"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dio"
               }
             },
             {
@@ -1844,6 +1930,11 @@
             },
             {
               "name": {
+                "value": "Agora CÔTE Dazur"
+              }
+            },
+            {
+              "name": {
                 "value": "Playlist Radio"
               }
             },
@@ -1852,51 +1943,6 @@
                 "value": "Studio ZEF",
                 "synonyms": [
                   "Studio z. e. f."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Est FM",
-                "synonyms": [
-                  "Est f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Top FM",
-                "synonyms": [
-                  "Radio Top f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Fuze"
-              }
-            },
-            {
-              "name": {
-                "value": "Meuse FM Verdun",
-                "synonyms": [
-                  "Meuse f. m. Verdun"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "RCF Alpha",
-                "synonyms": [
-                  "r. c. f. Alpha"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Vosges FM Remiremont",
-                "synonyms": [
-                  "Vosges f. m. Remiremont"
                 ]
               }
             }

@@ -51,19 +51,18 @@ alexa/
   `AudioPlayer.Play` REPLACE_ALL, offset 0, metadata title = station name, subtitle "radioko", art
   `https://radioko.com/app/icon-512.png` and background `https://radioko.com/og.png` (station logos are WebP, which
   Alexa's audio metadata does not take: JPEG or PNG only).
-- **The token** (`rk1|<stream index>|<rejoin count>|<uuid>|<slug>`) carries what plays, so nothing is stored: resume,
-  next/previous, the fallback stream and the play count all read it back from Alexa.
-- **Events.** PlaybackStarted: one GET `https://all.api.radio-browser.info/json/url/<uuid>` per press (not for a rejoined
-  stream, not for our own registry's version-7 ids, as the site does). PlaybackNearlyFinished: the same stream ENQUEUEd
-  (a dropped live stream is joined again, 10 times at most). PlaybackFailed: the station's next stream. Stopped/Finished:
-  nothing. PlaybackController Play/Pause/Next/Previous: Play/Stop/next or previous station of the same edition. No
+- **The token** (`rk1|<stream index>|<rejoin count>||<slug>`) carries what plays, so nothing is stored: resume,
+  next/previous and the fallback stream all read it back from Alexa. (The empty fourth field held the uuid a play was
+  reported to Radio Browser under until 29 Nov 2026; a token from before still parses.)
+- **Events.** PlaybackStarted: an empty answer; no play is reported to anyone (owner, 29 Nov 2026: no longer to Radio
+  Browser either). PlaybackNearlyFinished: the same stream ENQUEUEd (a dropped live stream is joined again, 10 times at
+  most). PlaybackFailed: the station's next stream. Stopped/Finished: nothing. PlaybackController Play/Pause/Next/Previous: Play/Stop/next or previous station of the same edition. No
   speech in any of these (Amazon's rule). System.ExceptionEncountered and SessionEndedRequest: an empty answer.
 - **Intents.** PlayStationIntent ({query}: AMAZON.SearchQuery; in nl-NL, which has no SearchQuery, the station slot
   type), StationNameIntent ({station} alone: the answer to "Which station?"; a command said there, "stop", "help",
   "next", is taken as that command), NowPlayingIntent, and Help, Stop, Cancel, NavigateHome, Fallback, Pause, Resume,
   Next, Previous, Repeat (says what plays), StartOver (reconnects), Loop/Shuffle (says live radio cannot).
-- **Contacts and keeps.** radioko.com, the stations (the device plays them) and Radio Browser's click counter, nothing
-  else. No user data is stored, nothing about a request is logged (errors only, without identifiers). No ads.
+- **Contacts and keeps.** radioko.com and the stations (the device plays them), nothing else. No user data is stored, nothing about a request is logged (errors only, without identifiers). No ads.
 
 ## Invocation names
 
@@ -164,6 +163,5 @@ repository in the console's Code tab). Archive limit 50 MB (this is about 1.3 MB
 
 ## Notes
 
-- Radio Browser sees all plays coming from Amazon's servers, so it may count at most one click per station per day from them.
 - Relay plays (http-only stations, other ports) count toward the relay Worker's daily request quota like the site's.
 - If Cloudflare ever challenges AWS addresses (bot fight mode is off today), the Lambda cannot read the lists.

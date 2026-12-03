@@ -127,17 +127,19 @@ test('a device without AudioPlayer is told so, and gets no directive', async () 
   assert.match(speech(r), /can't play them/);
 });
 
-test('AudioPlayer events: count once at Radio Browser, rejoin a dropped stream, fall back to the next stream', async () => {
-  const {skill, clicks} = makeSkill();
+test('AudioPlayer events: report a play to no one, rejoin a dropped stream, fall back to the next stream', async () => {
+  const {skill, asked} = makeSkill();
   const kexp = playOf(await skill(play('en-US', 'kexp')));
   const tok = kexp.audioItem.stream.token;
-  // started: one count with the station's uuid; none for a rejoined stream or our own registry's (version-7) ids
+  // started: an empty answer and no request at all (no play is reported to Radio Browser since 29 Nov 2026), also for a
+  // token from before then, which still carries the station's uuid
+  const before = asked.length;
   let r = await skill(event('en-US', 'AudioPlayer.PlaybackStarted', {token: tok, offsetInMilliseconds: 0}));
   checkEventResponse(r);
-  assert.deepEqual(clicks, ['42c0308b-908d-4243-92e5-05d658ecb781']);
-  await skill(event('en-US', 'AudioPlayer.PlaybackStarted', {token: makeToken('us/kexp', 0, 1, '42c0308b-908d-4243-92e5-05d658ecb781')}));
-  await skill(event('en-US', 'AudioPlayer.PlaybackStarted', {token: makeToken('us/kexp', 0, 0, '019a0000-0000-7000-8000-000000000000')}));
-  assert.equal(clicks.length, 1);
+  assert.deepEqual(r.response, {});
+  r = await skill(event('en-US', 'AudioPlayer.PlaybackStarted', {token: 'rk1|0|0|42c0308b-908d-4243-92e5-05d658ecb781|us/kexp'}));
+  assert.deepEqual(r.response, {});
+  assert.deepEqual(asked.slice(before), []);
   // nearly finished: the same stream enqueued after the current one; not past the limit
   r = await skill(event('en-US', 'AudioPlayer.PlaybackNearlyFinished', {token: tok}));
   checkEventResponse(r);
@@ -264,10 +266,13 @@ test('streams: https on 443 only (another port through its relay copy), formats 
 });
 
 test('tokens and spoken names', () => {
-  const t = makeToken('jp/fm-世田谷', 1, 2, '42c0308b-908d-4243-92e5-05d658ecb781');
-  assert.deepEqual(parseToken(t), {i: 1, n: 2, uuid: '42c0308b-908d-4243-92e5-05d658ecb781', slug: 'jp/fm-世田谷'});
+  const t = makeToken('jp/fm-世田谷', 1, 2);
+  assert.equal(t, 'rk1|1|2||jp/fm-世田谷');
+  assert.deepEqual(parseToken(t), {i: 1, n: 2, slug: 'jp/fm-世田谷'});
+  // (a token from before 29 Nov 2026, with the uuid a play was reported to Radio Browser under, still parses)
+  assert.deepEqual(parseToken('rk1|1|2|42c0308b-908d-4243-92e5-05d658ecb781|jp/fm-世田谷'), {i: 1, n: 2, slug: 'jp/fm-世田谷'});
   assert.equal(parseToken('something else'), null);
-  assert.equal(makeToken('us/' + 'a'.repeat(120), 99, 999, '42c0308b-908d-4243-92e5-05d658ecb781').length < 1024, true);
+  assert.equal(makeToken('us/' + 'a'.repeat(120), 99, 999).length < 1024, true);
   assert.equal(spokenName('WDCB 90.9 "Jazz & Blues" Chicago, IL'), 'WDCB 90.9 Jazz & Blues Chicago, IL');
   assert.equal(spokenName('W Radio Ciudad de México (XEW-AM 900 kHz, XEW-FM 96.9…'), 'W Radio Ciudad de México');
   assert.equal(spokenName('Radio Marca (radio-marca-2)'), 'Radio Marca');

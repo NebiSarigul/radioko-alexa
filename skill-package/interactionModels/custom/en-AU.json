@@ -140,10 +140,7 @@
             },
             {
               "name": {
-                "value": "ABC Radio National",
-                "synonyms": [
-                  "a. b. c. Radio National"
-                ]
+                "value": "Triple J"
               }
             },
             {
@@ -151,32 +148,6 @@
                 "value": "ABC Melbourne",
                 "synonyms": [
                   "a. b. c. Melbourne"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Gold"
-              }
-            },
-            {
-              "name": {
-                "value": "Triple J"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Radio Sydney",
-                "synonyms": [
-                  "a. b. c. Radio Sydney"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Melbourne VIC Australia Talk AM",
-                "synonyms": [
-                  "Melbourne v. i. c. Australia Talk a. m."
                 ]
               }
             },
@@ -190,7 +161,31 @@
             },
             {
               "name": {
-                "value": "Fox"
+                "value": "Melbourne VIC Australia Talk AM",
+                "synonyms": [
+                  "Melbourne v. i. c. Australia Talk a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Gold"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio National",
+                "synonyms": [
+                  "a. b. c. Radio National"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio Sydney",
+                "synonyms": [
+                  "a. b. c. Radio Sydney"
+                ]
               }
             },
             {
@@ -203,17 +198,17 @@
             },
             {
               "name": {
-                "value": "Sydney AM",
+                "value": "ABC Radio Adelaide",
                 "synonyms": [
-                  "Sydney a. m."
+                  "a. b. c. Radio Adelaide"
                 ]
               }
             },
             {
               "name": {
-                "value": "ABC Radio Adelaide",
+                "value": "Sydney AM",
                 "synonyms": [
-                  "a. b. c. Radio Adelaide"
+                  "Sydney a. m."
                 ]
               }
             },
@@ -232,10 +227,23 @@
             },
             {
               "name": {
-                "value": "Perth FM",
+                "value": "FBi Radio FM Sydney NSW",
                 "synonyms": [
-                  "Perth f. m."
+                  "FBi Radio f. m. Sydney n. s. w."
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC North Coast",
+                "synonyms": [
+                  "a. b. c. North Coast"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Fox"
               }
             },
             {
@@ -248,88 +256,10 @@
             },
             {
               "name": {
-                "value": "Nova Melbourne FM",
+                "value": "WSFM",
                 "synonyms": [
-                  "Nova Melbourne f. m."
+                  "w. s. f. m."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Perth AM",
-                "synonyms": [
-                  "Perth a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Fiveaa Adelaide AM",
-                "synonyms": [
-                  "Fiveaa Adelaide a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FBi Radio FM Sydney NSW",
-                "synonyms": [
-                  "FBi Radio f. m. Sydney n. s. w."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Smooth FM Melbourne",
-                "synonyms": [
-                  "Smooth f. m. Melbourne"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Brisbane",
-                "synonyms": [
-                  "a. b. c. Brisbane"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Mix"
-              }
-            },
-            {
-              "name": {
-                "value": "Cruise"
-              }
-            },
-            {
-              "name": {
-                "value": "Nova Sydney"
-              }
-            },
-            {
-              "name": {
-                "value": "Nova Brisbane"
-              }
-            },
-            {
-              "name": {
-                "value": "GOLD Sydney",
-                "synonyms": [
-                  "g. o. l. d. Sydney"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple M Adelaide"
-              }
-            },
-            {
-              "name": {
-                "value": "Golden Days Radio"
               }
             },
             {
@@ -342,28 +272,7 @@
             },
             {
               "name": {
-                "value": "Nova Perth"
-              }
-            },
-            {
-              "name": {
-                "value": "Star Gosford"
-              }
-            },
-            {
-              "name": {
-                "value": "ArtSound FM",
-                "synonyms": [
-                  "ArtSound f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Vintage FM",
-                "synonyms": [
-                  "Vintage f. m."
-                ]
+                "value": "Perth"
               }
             },
             {
@@ -376,12 +285,15 @@
             },
             {
               "name": {
-                "value": "Perth"
+                "value": "Perth FM",
+                "synonyms": [
+                  "Perth f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "Nova"
+                "value": "Fine Music Sydney"
               }
             },
             {
@@ -394,90 +306,9 @@
             },
             {
               "name": {
-                "value": "The Breeze Gold Coast FM",
+                "value": "GOLD Sydney",
                 "synonyms": [
-                  "The Breeze Gold Coast f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Adelaide Adelaide FM",
-                "synonyms": [
-                  "Radio Adelaide Adelaide f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Box Hill Melbourne FM",
-                "synonyms": [
-                  "Box Hill Melbourne f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Apple Bacchus Marsh FM",
-                "synonyms": [
-                  "Apple Bacchus Marsh f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple M Brisbane"
-              }
-            },
-            {
-              "name": {
-                "value": "Canberra"
-              }
-            },
-            {
-              "name": {
-                "value": "WSFM",
-                "synonyms": [
-                  "w. s. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple j Hottest"
-              }
-            },
-            {
-              "name": {
-                "value": "Canberra AM",
-                "synonyms": [
-                  "Canberra a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "VOX FM Wollongong FM",
-                "synonyms": [
-                  "v. o. x. f. m. Wollongong f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Macarthur Community Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Three D Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Melbourne MHz FM",
-                "synonyms": [
-                  "Melbourne MHz f. m."
+                  "g. o. l. d. Sydney"
                 ]
               }
             },
@@ -499,18 +330,330 @@
             },
             {
               "name": {
-                "value": "One FM Shepparton",
+                "value": "Nova"
+              }
+            },
+            {
+              "name": {
+                "value": "The Breeze Gold Coast FM",
                 "synonyms": [
-                  "One f. m. Shepparton"
+                  "The Breeze Gold Coast f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Power FM Nowra",
+                "value": "ABC Brisbane",
                 "synonyms": [
-                  "Power f. m. Nowra"
+                  "a. b. c. Brisbane"
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Triple M Adelaide"
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Brisbane"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Hobart",
+                "synonyms": [
+                  "a. b. c. Hobart"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Perth AM",
+                "synonyms": [
+                  "Perth a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "AM Classic Hits Bundaberg",
+                "synonyms": [
+                  "a. m. Classic Hits Bundaberg"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ArtSound FM",
+                "synonyms": [
+                  "ArtSound f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Brisbane FM",
+                "synonyms": [
+                  "Brisbane f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Way FM",
+                "synonyms": [
+                  "Way f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Hope Sydney"
+              }
+            },
+            {
+              "name": {
+                "value": "Mix"
+              }
+            },
+            {
+              "name": {
+                "value": "K Rock Geelong"
+              }
+            },
+            {
+              "name": {
+                "value": "Macarthur Community Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Central Coast",
+                "synonyms": [
+                  "a. b. c. Central Coast"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Fiveaa Adelaide AM",
+                "synonyms": [
+                  "Fiveaa Adelaide a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Triple M Brisbane"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Gippsland",
+                "synonyms": [
+                  "a. b. c. Gippsland"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth FM Melbourne",
+                "synonyms": [
+                  "Smooth f. m. Melbourne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Melbourne FM",
+                "synonyms": [
+                  "Nova Melbourne f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Perth"
+              }
+            },
+            {
+              "name": {
+                "value": "Nest Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Tune FM",
+                "synonyms": [
+                  "Tune f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cruise"
+              }
+            },
+            {
+              "name": {
+                "value": "Golden Days Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Eastside Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Three D Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Triple A FM Wagga Wagga FM",
+                "synonyms": [
+                  "Triple A f. m. Wagga Wagga f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Box Hill Melbourne FM",
+                "synonyms": [
+                  "Box Hill Melbourne f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Moranbah FM",
+                "synonyms": [
+                  "Moranbah f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio Newcastle",
+                "synonyms": [
+                  "a. b. c. Radio Newcastle"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "UGFM Radio Murrindindi",
+                "synonyms": [
+                  "u. g. f. m. Radio Murrindindi"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "hit The Border"
+              }
+            },
+            {
+              "name": {
+                "value": "Triple j Hottest"
+              }
+            },
+            {
+              "name": {
+                "value": "Melbourne MHz FM",
+                "synonyms": [
+                  "Melbourne MHz f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Territory FM Darwin",
+                "synonyms": [
+                  "Territory f. m. Darwin"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Triple M Melbourne"
+              }
+            },
+            {
+              "name": {
+                "value": "The Pulse Geelong"
+              }
+            },
+            {
+              "name": {
+                "value": "Sydney"
+              }
+            },
+            {
+              "name": {
+                "value": "Canberra"
+              }
+            },
+            {
+              "name": {
+                "value": "Sydney FM",
+                "synonyms": [
+                  "Sydney f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Double J"
+              }
+            },
+            {
+              "name": {
+                "value": "Edge FM",
+                "synonyms": [
+                  "Edge f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Devonport"
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Sydney"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio South West WA",
+                "synonyms": [
+                  "a. b. c. Radio South West w. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Canberra AM",
+                "synonyms": [
+                  "Canberra a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Vintage FM",
+                "synonyms": [
+                  "Vintage f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bay Geelong"
               }
             },
             {
@@ -523,33 +666,25 @@
             },
             {
               "name": {
-                "value": "FM Coffs Harbour FM",
+                "value": "Apple Bacchus Marsh FM",
                 "synonyms": [
-                  "f. m. Coffs Harbour f. m."
+                  "Apple Bacchus Marsh f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "FM Broken Hill FM",
+                "value": "CMS FM Canberra FM",
                 "synonyms": [
-                  "f. m. Broken Hill f. m."
+                  "c. m. s. f. m. Canberra f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Hot Darwin FM",
+                "value": "FM Hay FM",
                 "synonyms": [
-                  "Hot Darwin f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Binjang Community Radio Wellington FM",
-                "synonyms": [
-                  "Binjang Community Radio Wellington f. m."
+                  "f. m. Hay f. m."
                 ]
               }
             },
@@ -563,12 +698,15 @@
             },
             {
               "name": {
-                "value": "Triple M Melbourne"
+                "value": "Alice Springs Tennant Creek FM",
+                "synonyms": [
+                  "Alice Springs Tennant Creek f. m."
+                ]
               }
             },
             {
               "name": {
-                "value": "Mareeba"
+                "value": "Queenstown"
               }
             },
             {
@@ -576,6 +714,123 @@
                 "value": "First Nations Radio Darwin FM",
                 "synonyms": [
                   "First Nations Radio Darwin f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "VOX FM Wollongong FM",
+                "synonyms": [
+                  "v. o. x. f. m. Wollongong f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Newcastle FM",
+                "synonyms": [
+                  "f. m. Newcastle f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Star Gosford"
+              }
+            },
+            {
+              "name": {
+                "value": "Rhema FM Newcastle FM",
+                "synonyms": [
+                  "Rhema f. m. Newcastle f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "One FM Shepparton",
+                "synonyms": [
+                  "One f. m. Shepparton"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Snow FM Snowy Mountains Cooma",
+                "synonyms": [
+                  "Snow f. m. Snowy Mountains Cooma"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Eden FM",
+                "synonyms": [
+                  "Eden f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Coffs Harbour FM",
+                "synonyms": [
+                  "f. m. Coffs Harbour f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Triple A Brisbane FM",
+                "synonyms": [
+                  "Triple A Brisbane f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Canberra's FM Canberra FM",
+                "synonyms": [
+                  "Canberra's f. m. Canberra f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nowra FM",
+                "synonyms": [
+                  "Nowra f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Life FM Wagga Wagga",
+                "synonyms": [
+                  "Life f. m. Wagga Wagga"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Binjang Community Radio Wellington FM",
+                "synonyms": [
+                  "Binjang Community Radio Wellington f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Millicent",
+                "synonyms": [
+                  "f. m. Millicent"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Yass FM Yass FM",
+                "synonyms": [
+                  "Yass f. m. Yass f. m."
                 ]
               }
             },
@@ -589,43 +844,27 @@
             },
             {
               "name": {
-                "value": "ABC Radio South West WA",
+                "value": "Capital Community Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Liverpool"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Adelaide Adelaide FM",
                 "synonyms": [
-                  "a. b. c. Radio South West w. a."
+                  "Radio Adelaide Adelaide f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Sydney FM",
+                "value": "Eagle FM Southern Tablelands Goulburn",
                 "synonyms": [
-                  "Sydney f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "K Rock Geelong"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Newcastle FM",
-                "synonyms": [
-                  "f. m. Newcastle f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Bay Geelong"
-              }
-            },
-            {
-              "name": {
-                "value": "Triple A FM Wagga Wagga FM",
-                "synonyms": [
-                  "Triple A f. m. Wagga Wagga f. m."
+                  "Eagle f. m. Southern Tablelands Goulburn"
                 ]
               }
             },
@@ -647,11 +886,6 @@
             },
             {
               "name": {
-                "value": "Double J"
-              }
-            },
-            {
-              "name": {
                 "value": "City Park Radio Launceston FM FM",
                 "synonyms": [
                   "City Park Radio Launceston f. m. f. m."
@@ -660,17 +894,17 @@
             },
             {
               "name": {
-                "value": "Cessnock FM",
+                "value": "Melbourne FM",
                 "synonyms": [
-                  "Cessnock f. m."
+                  "Melbourne f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Rhema FM Newcastle FM",
+                "value": "Cessnock FM",
                 "synonyms": [
-                  "Rhema f. m. Newcastle f. m."
+                  "Cessnock f. m."
                 ]
               }
             },
@@ -689,146 +923,9 @@
             },
             {
               "name": {
-                "value": "Moranbah FM",
-                "synonyms": [
-                  "Moranbah f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Territory FM Darwin",
-                "synonyms": [
-                  "Territory f. m. Darwin"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Taree FM",
-                "synonyms": [
-                  "Radio Taree f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple A Brisbane FM",
-                "synonyms": [
-                  "Triple A Brisbane f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Nowra FM",
-                "synonyms": [
-                  "Nowra f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Glen Innes FM",
-                "synonyms": [
-                  "f. m. Glen Innes f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Way FM",
-                "synonyms": [
-                  "Way f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NEW FM",
-                "synonyms": [
-                  "n. e. w. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Queenstown"
-              }
-            },
-            {
-              "name": {
-                "value": "AM Classic Hits Bundaberg",
-                "synonyms": [
-                  "a. m. Classic Hits Bundaberg"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Fine Music Sydney"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Central Coast",
-                "synonyms": [
-                  "a. b. c. Central Coast"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Eastside Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Capital Community Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Liverpool"
-              }
-            },
-            {
-              "name": {
-                "value": "Eagle FM Southern Tablelands Goulburn",
-                "synonyms": [
-                  "Eagle f. m. Southern Tablelands Goulburn"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Brisbane FM",
-                "synonyms": [
-                  "Brisbane f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Melbourne FM",
-                "synonyms": [
-                  "Melbourne f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Warragul AM",
                 "synonyms": [
                   "Warragul a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Snow FM Snowy Mountains Cooma",
-                "synonyms": [
-                  "Snow f. m. Snowy Mountains Cooma"
                 ]
               }
             },
@@ -839,9 +936,9 @@
             },
             {
               "name": {
-                "value": "Eden FM",
+                "value": "Power FM Nowra",
                 "synonyms": [
-                  "Eden f. m."
+                  "Power f. m. Nowra"
                 ]
               }
             },
@@ -871,17 +968,25 @@
             },
             {
               "name": {
-                "value": "Muswellbrook AM",
+                "value": "Triple H FM",
                 "synonyms": [
-                  "Muswellbrook a. m."
+                  "Triple H f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Triple H FM",
+                "value": "Radio Taree FM",
                 "synonyms": [
-                  "Triple H f. m."
+                  "Radio Taree f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Muswellbrook AM",
+                "synonyms": [
+                  "Muswellbrook a. m."
                 ]
               }
             },
@@ -895,14 +1000,6 @@
             },
             {
               "name": {
-                "value": "CMS FM Canberra FM",
-                "synonyms": [
-                  "c. m. s. f. m. Canberra f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Young FM",
                 "synonyms": [
                   "Young f. m."
@@ -911,28 +1008,12 @@
             },
             {
               "name": {
-                "value": "ABC North Coast",
-                "synonyms": [
-                  "a. b. c. North Coast"
-                ]
+                "value": "Koori Radio"
               }
             },
             {
               "name": {
                 "value": "Newcastle Australia"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Hay FM",
-                "synonyms": [
-                  "f. m. Hay f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Koori Radio"
               }
             },
             {
@@ -977,9 +1058,9 @@
             },
             {
               "name": {
-                "value": "Canberra's FM Canberra FM",
+                "value": "Hot Darwin FM",
                 "synonyms": [
-                  "Canberra's f. m. Canberra f. m."
+                  "Hot Darwin f. m."
                 ]
               }
             },
@@ -993,22 +1074,22 @@
             },
             {
               "name": {
-                "value": "Life FM Wagga Wagga",
+                "value": "FM Glen Innes FM",
                 "synonyms": [
-                  "Life f. m. Wagga Wagga"
+                  "f. m. Glen Innes f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "The Pulse Geelong"
+                "value": "Mareeba"
               }
             },
             {
               "name": {
-                "value": "FM Millicent",
+                "value": "NEW FM",
                 "synonyms": [
-                  "f. m. Millicent"
+                  "n. e. w. f. m."
                 ]
               }
             },
@@ -1023,103 +1104,6 @@
                 "synonyms": [
                   "Rockhampton a. m."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Alice Springs Tennant Creek FM",
-                "synonyms": [
-                  "Alice Springs Tennant Creek f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Drouin FM",
-                "synonyms": [
-                  "Drouin f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Sydney"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Hobart",
-                "synonyms": [
-                  "a. b. c. Hobart"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Radio Newcastle",
-                "synonyms": [
-                  "a. b. c. Radio Newcastle"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Gippsland",
-                "synonyms": [
-                  "a. b. c. Gippsland"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Nest Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "UGFM Radio Murrindindi",
-                "synonyms": [
-                  "u. g. f. m. Radio Murrindindi"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Edge FM",
-                "synonyms": [
-                  "Edge f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "hit The Border"
-              }
-            },
-            {
-              "name": {
-                "value": "Hope Sydney"
-              }
-            },
-            {
-              "name": {
-                "value": "Tune FM",
-                "synonyms": [
-                  "Tune f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Yass FM Yass FM",
-                "synonyms": [
-                  "Yass f. m. Yass f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Devonport"
               }
             },
             {
@@ -1148,15 +1132,15 @@
             },
             {
               "name": {
-                "value": "ABC Radio Esperance",
-                "synonyms": [
-                  "a. b. c. Radio Esperance"
-                ]
+                "value": "Australia Radio"
               }
             },
             {
               "name": {
-                "value": "Australia Radio"
+                "value": "Nesian FM",
+                "synonyms": [
+                  "Nesian f. m."
+                ]
               }
             },
             {
@@ -1169,9 +1153,9 @@
             },
             {
               "name": {
-                "value": "Nesian FM",
+                "value": "ABC Radio Esperance",
                 "synonyms": [
-                  "Nesian f. m."
+                  "a. b. c. Radio Esperance"
                 ]
               }
             },
@@ -1187,7 +1171,10 @@
             },
             {
               "name": {
-                "value": "The Prog Rock Machine"
+                "value": "SBS PopAsia",
+                "synonyms": [
+                  "s. b. s. PopAsia"
+                ]
               }
             },
             {
@@ -1195,6 +1182,14 @@
                 "value": "Smooth FM",
                 "synonyms": [
                   "Smooth f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KIIS",
+                "synonyms": [
+                  "k. i. i. s."
                 ]
               }
             },
@@ -1208,17 +1203,116 @@
             },
             {
               "name": {
-                "value": "Kiss FM Melbourne VIC",
+                "value": "ABC Triple J Queensland",
                 "synonyms": [
-                  "Kiss f. m. Melbourne v. i. c."
+                  "a. b. c. Triple J Queensland"
                 ]
               }
             },
             {
               "name": {
-                "value": "SBS PopAsia",
+                "value": "Tamworth's FM Tamworth",
                 "synonyms": [
-                  "s. b. s. PopAsia"
+                  "Tamworth's f. m. Tamworth"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Oye Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Relax Australia"
+              }
+            },
+            {
+              "name": {
+                "value": "MIBL Radio Instrumental",
+                "synonyms": [
+                  "m. i. b. l. Radio Instrumental"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC triple j",
+                "synonyms": [
+                  "a. b. c. triple j"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Free FM Rock Austral",
+                "synonyms": [
+                  "Free f. m. Rock Austral"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Brisbane"
+              }
+            },
+            {
+              "name": {
+                "value": "Nightride FM Chillsynth",
+                "synonyms": [
+                  "Nightride f. m. Chillsynth"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Triple R"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio National SA",
+                "synonyms": [
+                  "a. b. c. Radio National s. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Reading Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "AM Far North QLD Classic Hits",
+                "synonyms": [
+                  "a. m. Far North q. l. d. Classic Hits"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Coast Coast Radio Australia"
+              }
+            },
+            {
+              "name": {
+                "value": "The Prog Rock Machine"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Classic SA",
+                "synonyms": [
+                  "a. b. c. Classic s. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio Australia",
+                "synonyms": [
+                  "a. b. c. Radio Australia"
                 ]
               }
             },
@@ -1232,117 +1326,10 @@
             },
             {
               "name": {
-                "value": "Nightride FM Chillsynth",
-                "synonyms": [
-                  "Nightride f. m. Chillsynth"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Smooth Relax Australia"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Triple J Queensland",
-                "synonyms": [
-                  "a. b. c. Triple J Queensland"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Pure Hits RETRO",
-                "synonyms": [
-                  "Pure Hits r. e. t. r. o."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Nova Nation"
-              }
-            },
-            {
-              "name": {
-                "value": "Triple R"
-              }
-            },
-            {
-              "name": {
                 "value": "SRN Sydney",
                 "synonyms": [
                   "s. r. n. Sydney"
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Hot Tomato"
-              }
-            },
-            {
-              "name": {
-                "value": "KIIS",
-                "synonyms": [
-                  "k. i. i. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple M Sydney"
-              }
-            },
-            {
-              "name": {
-                "value": "Free FM Rock Austral",
-                "synonyms": [
-                  "Free f. m. Rock Austral"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Systrum Sistum"
-              }
-            },
-            {
-              "name": {
-                "value": "MIBL Radio Instrumental",
-                "synonyms": [
-                  "m. i. b. l. Radio Instrumental"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MIBL Radio",
-                "synonyms": [
-                  "m. i. b. l. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Logan FM",
-                "synonyms": [
-                  "f. m. Logan f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Denmark FM",
-                "synonyms": [
-                  "Denmark f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "DiscoRhythm"
               }
             },
             {
@@ -1352,193 +1339,15 @@
             },
             {
               "name": {
-                "value": "Totally Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Brisbane"
-              }
-            },
-            {
-              "name": {
                 "value": "Smooth Australia"
               }
             },
             {
               "name": {
-                "value": "Triple M Classic Rock"
-              }
-            },
-            {
-              "name": {
-                "value": "Oye Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Totally Radio Rock"
-              }
-            },
-            {
-              "name": {
-                "value": "World Buddhist Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Port Stephens FM",
+                "value": "Classic FM Brisbane",
                 "synonyms": [
-                  "Port Stephens f. m."
+                  "Classic f. m. Brisbane"
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Margaret River"
-              }
-            },
-            {
-              "name": {
-                "value": "Voice of Islam"
-              }
-            },
-            {
-              "name": {
-                "value": "Smooth Vintage Australia"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Double J",
-                "synonyms": [
-                  "a. b. c. Double J"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Sport",
-                "synonyms": [
-                  "a. b. c. Sport"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "DBCR Donnybrook Balingup Community Radio",
-                "synonyms": [
-                  "d. b. c. r. Donnybrook Balingup Community Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple M"
-              }
-            },
-            {
-              "name": {
-                "value": "JOY Out Loud Proud",
-                "synonyms": [
-                  "j. o. y. Out Loud Proud"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Totally Radio Greatest Hits"
-              }
-            },
-            {
-              "name": {
-                "value": "Buddha"
-              }
-            },
-            {
-              "name": {
-                "value": "Coast Coast Radio Australia"
-              }
-            },
-            {
-              "name": {
-                "value": "iHeart Country Australia"
-              }
-            },
-            {
-              "name": {
-                "value": "Vision Christian Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Smooth Chill Music to chill to"
-              }
-            },
-            {
-              "name": {
-                "value": "Nightride FM Datawave",
-                "synonyms": [
-                  "Nightride f. m. Datawave"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "NIGE",
-                "synonyms": [
-                  "n. i. g. e."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Australia Forest Sounds Dereel VIC",
-                "synonyms": [
-                  "Australia Forest Sounds Dereel v. i. c."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "RTR FM",
-                "synonyms": [
-                  "r. t. r. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple B Bellingen FM",
-                "synonyms": [
-                  "Triple B Bellingen f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Harvey Community Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Wave FM",
-                "synonyms": [
-                  "Wave f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Radio National SA",
-                "synonyms": [
-                  "a. b. c. Radio National s. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Star Townsville"
               }
             },
             {
@@ -1548,77 +1357,9 @@
             },
             {
               "name": {
-                "value": "Mix Canberra"
-              }
-            },
-            {
-              "name": {
-                "value": "Coast FM",
+                "value": "MIBL Radio",
                 "synonyms": [
-                  "Coast f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Swingtime Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Moreton Bay's Own Caboolture",
-                "synonyms": [
-                  "f. m. Moreton Bay's Own Caboolture"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "TrustFM"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC triple j",
-                "synonyms": [
-                  "a. b. c. triple j"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Breeze Stanthorpe FM",
-                "synonyms": [
-                  "The Breeze Stanthorpe f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Andrew Haug Metal Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Radio Australia",
-                "synonyms": [
-                  "a. b. c. Radio Australia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Kiss FM Dance Music Australia",
-                "synonyms": [
-                  "Kiss f. m. Dance Music Australia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Classic FM Brisbane",
-                "synonyms": [
-                  "Classic f. m. Brisbane"
+                  "m. i. b. l. Radio"
                 ]
               }
             },
@@ -1632,167 +1373,30 @@
             },
             {
               "name": {
-                "value": "Gympie's Positive Gympie FM",
+                "value": "Australia Forest Sounds Dereel VIC",
                 "synonyms": [
-                  "Gympie's Positive Gympie f. m."
+                  "Australia Forest Sounds Dereel v. i. c."
                 ]
               }
             },
             {
               "name": {
-                "value": "Talking Canberra"
-              }
-            },
-            {
-              "name": {
-                "value": "LIFE Adelaide",
+                "value": "Pure Hits RETRO",
                 "synonyms": [
-                  "l. i. f. e. Adelaide"
+                  "Pure Hits r. e. t. r. o."
                 ]
               }
             },
             {
               "name": {
-                "value": "Bondi Radio"
+                "value": "Hot Tomato"
               }
             },
             {
               "name": {
-                "value": "Gem FM Bowen Gem of the Coral Coast",
+                "value": "Nightride FM Datawave",
                 "synonyms": [
-                  "Gem f. m. Bowen Gem of the Coral Coast"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Mount Isa FM",
-                "synonyms": [
-                  "a. b. c. Mount Isa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Coast FM Gosford FM",
-                "synonyms": [
-                  "Coast f. m. Gosford f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Memphis Mayhem Radio Tweed Heads West FM",
-                "synonyms": [
-                  "Memphis Mayhem Radio Tweed Heads West f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "The Breez Wide Bay"
-              }
-            },
-            {
-              "name": {
-                "value": "KRR Kandos FM",
-                "synonyms": [
-                  "k. r. r. Kandos f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Blue Mountains Katoomba FM",
-                "synonyms": [
-                  "Radio Blue Mountains Katoomba f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Collie Community Radio",
-                "synonyms": [
-                  "f. m. Collie Community Radio"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Star Cairns"
-              }
-            },
-            {
-              "name": {
-                "value": "Eternic"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Local Radio Gold Coast QLD",
-                "synonyms": [
-                  "a. b. c. Local Radio Gold Coast q. l. d."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "AM Far North QLD Classic Hits",
-                "synonyms": [
-                  "a. m. Far North q. l. d. Classic Hits"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "SEN Sydney",
-                "synonyms": [
-                  "s. e. n. Sydney"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Brisbane AM",
-                "synonyms": [
-                  "a. b. c. Brisbane a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Reading Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Cairns AM",
-                "synonyms": [
-                  "a. b. c. Cairns a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Classic SA",
-                "synonyms": [
-                  "a. b. c. Classic s. a."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ABC Rockhampton AM",
-                "synonyms": [
-                  "a. b. c. Rockhampton a. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Plenty Valley FM Mill Park Melbourne FM",
-                "synonyms": [
-                  "Plenty Valley f. m. Mill Park Melbourne f. m."
+                  "Nightride f. m. Datawave"
                 ]
               }
             },
@@ -1803,123 +1407,45 @@
             },
             {
               "name": {
-                "value": "Power FM Ballarat FM",
+                "value": "Triple M Classic Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio Australia English",
                 "synonyms": [
-                  "Power f. m. Ballarat f. m."
+                  "a. b. c. Radio Australia English"
                 ]
               }
             },
             {
               "name": {
-                "value": "SWR FM Blacktown",
+                "value": "Triple M Sydney"
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Chill Music to chill to"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Longreach AM",
                 "synonyms": [
-                  "s. w. r. f. m. Blacktown"
+                  "a. b. c. Longreach a. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Bay FM Redland City Brisbane FM",
+                "value": "iHeart Country Australia"
+              }
+            },
+            {
+              "name": {
+                "value": "RTR FM",
                 "synonyms": [
-                  "Bay f. m. Redland City Brisbane f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Great Southern FM Albany FM",
-                "synonyms": [
-                  "Great Southern f. m. Albany f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "UCFM Canberra",
-                "synonyms": [
-                  "u. c. f. m. Canberra"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Narrabri FM",
-                "synonyms": [
-                  "f. m. Narrabri f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Ballarat FM",
-                "synonyms": [
-                  "Ballarat f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Magic"
-              }
-            },
-            {
-              "name": {
-                "value": "Byron BayFM Byron Bay FM",
-                "synonyms": [
-                  "Byron BayFM Byron Bay f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Geelong Melbourne FM",
-                "synonyms": [
-                  "f. m. Geelong Melbourne f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Gold Coast",
-                "synonyms": [
-                  "f. m. Gold Coast"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Griffith FM",
-                "synonyms": [
-                  "Griffith f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Triple H Horsham FM",
-                "synonyms": [
-                  "Triple H Horsham f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "PARADISE Ballina"
-              }
-            },
-            {
-              "name": {
-                "value": "Goldfields FM Maryborough FM",
-                "synonyms": [
-                  "Goldfields f. m. Maryborough f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Sea FM Sunshine Coast",
-                "synonyms": [
-                  "Sea f. m. Sunshine Coast"
+                  "r. t. r. f. m."
                 ]
               }
             },
@@ -1933,9 +1459,311 @@
             },
             {
               "name": {
-                "value": "COW FM Casino FM",
+                "value": "CHY FM Coffs Harbour",
                 "synonyms": [
-                  "c. o. w. f. m. Casino f. m."
+                  "c. h. y. f. m. Coffs Harbour"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Systrum Sistum"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Brisbane AM",
+                "synonyms": [
+                  "a. b. c. Brisbane a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Star Townsville"
+              }
+            },
+            {
+              "name": {
+                "value": "TrustFM"
+              }
+            },
+            {
+              "name": {
+                "value": "Life FM Bathurst FM",
+                "synonyms": [
+                  "Life f. m. Bathurst f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Harvey Community Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss FM Melbourne VIC",
+                "synonyms": [
+                  "Kiss f. m. Melbourne v. i. c."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio National WA",
+                "synonyms": [
+                  "a. b. c. Radio National w. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Cairns AM",
+                "synonyms": [
+                  "a. b. c. Cairns a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Logan FM",
+                "synonyms": [
+                  "f. m. Logan f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Talking Canberra"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Classic WA",
+                "synonyms": [
+                  "a. b. c. Classic w. a."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Mansfield"
+              }
+            },
+            {
+              "name": {
+                "value": "Sea FM Sunshine Coast",
+                "synonyms": [
+                  "Sea f. m. Sunshine Coast"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Breeze Stanthorpe FM",
+                "synonyms": [
+                  "The Breeze Stanthorpe f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Middle East Radio FM Melbourne",
+                "synonyms": [
+                  "Middle East Radio f. m. Melbourne"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Gin Gin's Own Gin Gin FM",
+                "synonyms": [
+                  "Gin Gin's Own Gin Gin f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "DBCR Donnybrook Balingup Community Radio",
+                "synonyms": [
+                  "d. b. c. r. Donnybrook Balingup Community Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Life FM Riverland",
+                "synonyms": [
+                  "Life f. m. Riverland"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Voice of Islam"
+              }
+            },
+            {
+              "name": {
+                "value": "JOY Out Loud Proud",
+                "synonyms": [
+                  "j. o. y. Out Loud Proud"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "River"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Classic QLD",
+                "synonyms": [
+                  "a. b. c. Classic q. l. d."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Rockhampton AM",
+                "synonyms": [
+                  "a. b. c. Rockhampton a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "EMFM Echuca Moama Community Radio FM",
+                "synonyms": [
+                  "e. m. f. m. Echuca Moama Community Radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Double J",
+                "synonyms": [
+                  "a. b. c. Double J"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Casey Radio FM",
+                "synonyms": [
+                  "Casey Radio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "River FM",
+                "synonyms": [
+                  "River f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rebel FM Logan FM",
+                "synonyms": [
+                  "Rebel f. m. Logan f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Breeze Gloucester FM",
+                "synonyms": [
+                  "The Breeze Gloucester f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Kool FM Innisfail",
+                "synonyms": [
+                  "Kool f. m. Innisfail"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Albury Wodonga"
+              }
+            },
+            {
+              "name": {
+                "value": "Denmark FM",
+                "synonyms": [
+                  "Denmark f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Sapphire FM Merimbula",
+                "synonyms": [
+                  "Sapphire f. m. Merimbula"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Buddha"
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Vintage Australia"
+              }
+            },
+            {
+              "name": {
+                "value": "World Buddhist Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Hot"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Mount Isa FM",
+                "synonyms": [
+                  "a. b. c. Mount Isa f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "The Breez Wide Bay"
+              }
+            },
+            {
+              "name": {
+                "value": "Great Southern FM Albany FM",
+                "synonyms": [
+                  "Great Southern f. m. Albany f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Cairns FM",
+                "synonyms": [
+                  "Cairns f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Gold Coast",
+                "synonyms": [
+                  "f. m. Gold Coast"
                 ]
               }
             },
@@ -1949,51 +1777,6 @@
             },
             {
               "name": {
-                "value": "Forever Classic Goulburn FM",
-                "synonyms": [
-                  "Forever Classic Goulburn f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rhema Wide Bay"
-              }
-            },
-            {
-              "name": {
-                "value": "Riot FM Port Stephens",
-                "synonyms": [
-                  "Riot f. m. Port Stephens"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Seymour FM Seymour FM",
-                "synonyms": [
-                  "Seymour f. m. Seymour f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio National NT",
-                "synonyms": [
-                  "Radio National n. t."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Forever Classic Canberra FM DAB Radio",
-                "synonyms": [
-                  "Forever Classic Canberra f. m. d. a. b. Radio"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Rebel FM Wide Bay FM",
                 "synonyms": [
                   "Rebel f. m. Wide Bay f. m."
@@ -2002,44 +1785,274 @@
             },
             {
               "name": {
-                "value": "Valley FM Parkes Forbes FM",
+                "value": "Mountain District Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "OCR FM Colac FM",
                 "synonyms": [
-                  "Valley f. m. Parkes Forbes f. m."
+                  "o. c. r. f. m. Colac f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Bumma Bippera Media Cairns FM",
+                "value": "The Breeze Kooralbyn FM",
                 "synonyms": [
-                  "Bumma Bippera Media Cairns f. m."
+                  "The Breeze Kooralbyn f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Outback Radio"
+                "value": "Triple M"
               }
             },
             {
               "name": {
-                "value": "Fraser Coast FM Hervey Bay",
+                "value": "ABC Local Radio Gold Coast QLD",
                 "synonyms": [
-                  "Fraser Coast f. m. Hervey Bay"
+                  "a. b. c. Local Radio Gold Coast q. l. d."
                 ]
               }
             },
             {
               "name": {
-                "value": "River"
+                "value": "Totally Radio Rock"
               }
             },
             {
               "name": {
-                "value": "Sunshine FM",
+                "value": "Andrew Haug Metal Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Fresh FM Woolgoolga",
                 "synonyms": [
-                  "Sunshine f. m."
+                  "Fresh f. m. Woolgoolga"
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Plenty Valley FM Mill Park Melbourne FM",
+                "synonyms": [
+                  "Plenty Valley f. m. Mill Park Melbourne f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Nation"
+              }
+            },
+            {
+              "name": {
+                "value": "Swingtime Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Sport",
+                "synonyms": [
+                  "a. b. c. Sport"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Eternic"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Dungog"
+              }
+            },
+            {
+              "name": {
+                "value": "Vision Christian Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Rock Newcastle"
+              }
+            },
+            {
+              "name": {
+                "value": "Coast FM",
+                "synonyms": [
+                  "Coast f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bondi Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Moreton Bay's Own Caboolture",
+                "synonyms": [
+                  "f. m. Moreton Bay's Own Caboolture"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Ballarat FM",
+                "synonyms": [
+                  "Ballarat f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Triple B Bellingen FM",
+                "synonyms": [
+                  "Triple B Bellingen f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alpine FM Mount Beauty FM",
+                "synonyms": [
+                  "Alpine f. m. Mount Beauty f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "UCFM Canberra's Alternative",
+                "synonyms": [
+                  "u. c. f. m. Canberra's Alternative"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Margaret River"
+              }
+            },
+            {
+              "name": {
+                "value": "Highland FM",
+                "synonyms": [
+                  "Highland f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "SEN Sydney",
+                "synonyms": [
+                  "s. e. n. Sydney"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Kiss FM Dance Music Australia",
+                "synonyms": [
+                  "Kiss f. m. Dance Music Australia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Port Stephens FM",
+                "synonyms": [
+                  "Port Stephens f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Gympie's Positive Gympie FM",
+                "synonyms": [
+                  "Gympie's Positive Gympie f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mix Canberra"
+              }
+            },
+            {
+              "name": {
+                "value": "NIGE",
+                "synonyms": [
+                  "n. i. g. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Gem FM Bowen Gem of the Coral Coast",
+                "synonyms": [
+                  "Gem f. m. Bowen Gem of the Coral Coast"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "KRR Kandos FM",
+                "synonyms": [
+                  "k. r. r. Kandos f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Connect FM Bankstown Auburn Community Radio",
+                "synonyms": [
+                  "Connect f. m. Bankstown Auburn Community Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "PARADISE Ballina"
+              }
+            },
+            {
+              "name": {
+                "value": "Smart FM Swan Hill FM",
+                "synonyms": [
+                  "Smart f. m. Swan Hill f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Edge Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Collie Community Radio",
+                "synonyms": [
+                  "f. m. Collie Community Radio"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "ABC Radio Alice Springs",
+                "synonyms": [
+                  "a. b. c. Radio Alice Springs"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Star Cairns"
               }
             }
           ]

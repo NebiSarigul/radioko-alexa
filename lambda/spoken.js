@@ -316,11 +316,11 @@ const RAW_STOP = {
   nl: ['de', 'het', 'een', 'zender', 'radiozender', 'station', 'kanaal', 'alsjeblieft', 'graag', 'radioko', 'naar', 'op', 'en'],
   hi: ['स्टेशन', 'चैनल', 'प्लीज़', 'प्लीज', 'पर', 'का', 'की', 'के', 'को', 'radioko', 'रेडियोको', 'station'],
   ar: ['محطة', 'محطه', 'قناة', 'قناه', 'من', 'فضلك', 'لو', 'radioko', 'راديوكو'],
-  ja: ['ラジオコ', 'radioko'],
+  ja: ['ラジオコ', '世界のラジオ', 'radioko'],
 };
 const STOP = Object.fromEntries(Object.entries(RAW_STOP).map(([l, ws]) => [l, new Set(ws.map(fold))]));
 // Japanese requests are written without spaces: words around the name that are not part of it.
-const JA_TRIM = /^(?:ラジオコで|ラジオコの)|(?:というラジオ局|というラジオ|というチャンネル|という局|ってラジオ|のラジオ局|のラジオ|の局|を|が|に|で|お願い|ください)+$/;
+const JA_TRIM = /^(?:世界のラジオで|世界のラジオの|ラジオコで|ラジオコの)|(?:というラジオ局|というラジオ|というチャンネル|という局|ってラジオ|のラジオ局|のラジオ|の局|を|が|に|で|お願い|ください)+$/;
 
 // ---- the readings of a query, best first
 const words = (s) => s.split(/\s+/).filter(Boolean);

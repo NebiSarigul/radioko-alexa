@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "radioko",
+      "invocationName": "rádios do mundo",
       "intents": [
         {
           "name": "PlayStationIntent",
@@ -124,9 +124,25 @@
           "values": [
             {
               "name": {
+                "value": "Kiss FM São Paulo",
+                "synonyms": [
+                  "Kiss f. m. São Paulo"
+                ]
+              }
+            },
+            {
+              "name": {
                 "value": "Antena FM São Paulo",
                 "synonyms": [
                   "Antena f. m. São Paulo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CBN São Paulo",
+                "synonyms": [
+                  "c. b. n. São Paulo"
                 ]
               }
             },
@@ -140,23 +156,7 @@
             },
             {
               "name": {
-                "value": "Kiss FM São Paulo",
-                "synonyms": [
-                  "Kiss f. m. São Paulo"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "A Radio Rock"
-              }
-            },
-            {
-              "name": {
-                "value": "CBN São Paulo",
-                "synonyms": [
-                  "c. b. n. São Paulo"
-                ]
               }
             },
             {
@@ -179,33 +179,9 @@
             },
             {
               "name": {
-                "value": "Rádio Melodia FM",
-                "synonyms": [
-                  "Rádio Melodia f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Piatã FM",
-                "synonyms": [
-                  "Piatã f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Transcontinental FM",
                 "synonyms": [
                   "Transcontinental f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "BandNews FM",
-                "synonyms": [
-                  "BandNews f. m."
                 ]
               }
             },
@@ -219,30 +195,17 @@
             },
             {
               "name": {
-                "value": "Nova Brasil Fm São Paulo"
-              }
-            },
-            {
-              "name": {
-                "value": "Tempo FM",
+                "value": "BandNews FM",
                 "synonyms": [
-                  "Tempo f. m."
+                  "BandNews f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Rádio Ótima FM",
+                "value": "Rádio Melodia FM",
                 "synonyms": [
-                  "Rádio Ótima f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Itatiaia FM",
-                "synonyms": [
-                  "Rádio Itatiaia f. m."
+                  "Rádio Melodia f. m."
                 ]
               }
             },
@@ -256,15 +219,52 @@
             },
             {
               "name": {
-                "value": "Nova Brasil FM Salvador",
+                "value": "Rádio Ótima FM",
                 "synonyms": [
-                  "Nova Brasil f. m. Salvador"
+                  "Rádio Ótima f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Brasil Fm São Paulo"
+              }
+            },
+            {
+              "name": {
+                "value": "Piatã FM",
+                "synonyms": [
+                  "Piatã f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Trianon AM",
+                "synonyms": [
+                  "Rádio Trianon a. m."
                 ]
               }
             },
             {
               "name": {
                 "value": "Rádio Nacional Rio de Janeiro"
+              }
+            },
+            {
+              "name": {
+                "value": "Tempo FM",
+                "synonyms": [
+                  "Tempo f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Brasil FM Salvador",
+                "synonyms": [
+                  "Nova Brasil f. m. Salvador"
+                ]
               }
             },
             {
@@ -285,9 +285,22 @@
             },
             {
               "name": {
-                "value": "Rádio Atlântida FM Porto Alegre",
+                "value": "Rádio MEC AM",
                 "synonyms": [
-                  "Rádio Atlântida f. m. Porto Alegre"
+                  "Rádio m. e. c. a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Roquette Pinto"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Justiça FM",
+                "synonyms": [
+                  "Rádio Justiça f. m."
                 ]
               }
             },
@@ -298,15 +311,31 @@
             },
             {
               "name": {
-                "value": "Rádio MEC AM",
+                "value": "CBN Recife",
                 "synonyms": [
-                  "Rádio m. e. c. a. m."
+                  "c. b. n. Recife"
                 ]
               }
             },
             {
               "name": {
-                "value": "Caiçara"
+                "value": "Rádio Senado"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Itatiaia FM",
+                "synonyms": [
+                  "Rádio Itatiaia f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio CV Mais FM",
+                "synonyms": [
+                  "Rádio c. v. Mais f. m."
+                ]
               }
             },
             {
@@ -314,24 +343,6 @@
                 "value": "Rádio Cidade Rio de Janeiro FM",
                 "synonyms": [
                   "Rádio Cidade Rio de Janeiro f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Banda B"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Boa fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Trianon AM",
-                "synonyms": [
-                  "Rádio Trianon a. m."
                 ]
               }
             },
@@ -345,14 +356,45 @@
             },
             {
               "name": {
+                "value": "Rádio Atlântida FM Porto Alegre",
+                "synonyms": [
+                  "Rádio Atlântida f. m. Porto Alegre"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "CBN Floripa",
+                "synonyms": [
+                  "c. b. n. Floripa"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "baiana fm"
+              }
+            },
+            {
+              "name": {
                 "value": "Rádio Evangelizar"
               }
             },
             {
               "name": {
-                "value": "CBN Grandes Lagos",
+                "value": "Rádio Caxias"
+              }
+            },
+            {
+              "name": {
+                "value": "Caiçara"
+              }
+            },
+            {
+              "name": {
+                "value": "USP FM",
                 "synonyms": [
-                  "c. b. n. Grandes Lagos"
+                  "u. s. p. f. m."
                 ]
               }
             },
@@ -361,19 +403,6 @@
                 "value": "Rádio Universitária UFG",
                 "synonyms": [
                   "Rádio Universitária u. f. g."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Senado"
-              }
-            },
-            {
-              "name": {
-                "value": "CBN Floripa",
-                "synonyms": [
-                  "c. b. n. Floripa"
                 ]
               }
             },
@@ -395,9 +424,9 @@
             },
             {
               "name": {
-                "value": "Rádio Justiça FM",
+                "value": "CBN Grandes Lagos",
                 "synonyms": [
-                  "Rádio Justiça f. m."
+                  "c. b. n. Grandes Lagos"
                 ]
               }
             },
@@ -408,43 +437,12 @@
             },
             {
               "name": {
-                "value": "baiana fm"
+                "value": "Rádio Boa fm"
               }
             },
             {
               "name": {
-                "value": "Radio Espinharas"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Roquette Pinto"
-              }
-            },
-            {
-              "name": {
-                "value": "USP FM",
-                "synonyms": [
-                  "u. s. p. f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio da UFRGS",
-                "synonyms": [
-                  "Rádio da u. f. r. g. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Cidade Verde"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Caxias"
+                "value": "Rádio Banda B"
               }
             },
             {
@@ -454,9 +452,14 @@
             },
             {
               "name": {
-                "value": "Rádio CV Mais FM",
+                "value": "Radio Cidade Verde"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio da UFRGS",
                 "synonyms": [
-                  "Rádio c. v. Mais f. m."
+                  "Rádio da u. f. r. g. s."
                 ]
               }
             },
@@ -470,27 +473,14 @@
             },
             {
               "name": {
-                "value": "Jovem Pan FM Recife",
-                "synonyms": [
-                  "Jovem Pan f. m. Recife"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Rádio Unifev"
               }
             },
             {
               "name": {
-                "value": "Radio Uirapuru"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio universitária FM",
+                "value": "Jovem Pan FM Recife",
                 "synonyms": [
-                  "Rádio universitária f. m."
+                  "Jovem Pan f. m. Recife"
                 ]
               }
             },
@@ -501,12 +491,25 @@
             },
             {
               "name": {
+                "value": "Radio Uirapuru"
+              }
+            },
+            {
+              "name": {
                 "value": "Radio Haragano"
               }
             },
             {
               "name": {
                 "value": "Radio Novas de Paz"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio universitária FM",
+                "synonyms": [
+                  "Rádio universitária f. m."
+                ]
               }
             },
             {
@@ -524,7 +527,10 @@
             },
             {
               "name": {
-                "value": "Sertaneja"
+                "value": "Alpha FM MHz",
+                "synonyms": [
+                  "Alpha f. m. MHz"
+                ]
               }
             },
             {
@@ -537,23 +543,7 @@
             },
             {
               "name": {
-                "value": "Bons Tempos FM",
-                "synonyms": [
-                  "Bons Tempos f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Alpha FM MHz",
-                "synonyms": [
-                  "Alpha f. m. MHz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Studio Flashback"
+                "value": "Sertaneja"
               }
             },
             {
@@ -563,20 +553,7 @@
             },
             {
               "name": {
-                "value": "Rádio Flashback Fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Super Radio Tupi"
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Florianópolis SC",
-                "synonyms": [
-                  "Jovem Pan f. m. Florianópolis s. c."
-                ]
+                "value": "Rádio Studio Flashback"
               }
             },
             {
@@ -589,15 +566,28 @@
             },
             {
               "name": {
-                "value": "Rádio FM O Dia FM",
+                "value": "Super Radio Tupi"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Flashback Fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Bons Tempos FM",
                 "synonyms": [
-                  "Rádio f. m. O Dia f. m."
+                  "Bons Tempos f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Fita Cassete"
+                "value": "Jovem Pan FM Florianópolis SC",
+                "synonyms": [
+                  "Jovem Pan f. m. Florianópolis s. c."
+                ]
               }
             },
             {
@@ -615,43 +605,10 @@
             },
             {
               "name": {
-                "value": "Tropical Smooth Jazz"
-              }
-            },
-            {
-              "name": {
-                "value": "Bossa Jazz Brasil"
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Belo Horizonte",
+                "value": "Clube FM",
                 "synonyms": [
-                  "Jovem Pan f. m. Belo Horizonte"
+                  "Clube f. m."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Groove Wave Lounge"
-              }
-            },
-            {
-              "name": {
-                "value": "Metal Zone Radio"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Disco Funk BR",
-                "synonyms": [
-                  "Rádio Disco Funk b. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Planeta Reggae"
               }
             },
             {
@@ -661,75 +618,15 @@
             },
             {
               "name": {
-                "value": "Radio Motel"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Saudade FM",
-                "synonyms": [
-                  "Rádio Saudade f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Hunter FM Lo Fi",
-                "synonyms": [
-                  "Hunter f. m. Lo Fi"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Jovem Pan News"
               }
             },
             {
               "name": {
-                "value": "Rádio Eldorado FM",
+                "value": "Rádio FM O Dia FM",
                 "synonyms": [
-                  "Rádio Eldorado f. m."
+                  "Rádio f. m. O Dia f. m."
                 ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Bossa Nova Brazil"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Riacho FM O Amor da Cidade",
-                "synonyms": [
-                  "Rádio Riacho f. m. O Amor da Cidade"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Antena Rio"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Disney FM",
-                "synonyms": [
-                  "Rádio Disney f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MGT Forró",
-                "synonyms": [
-                  "m. g. t. Forró"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Anos"
               }
             },
             {
@@ -739,91 +636,12 @@
             },
             {
               "name": {
-                "value": "Clube FM",
-                "synonyms": [
-                  "Clube f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Buteco Sertanejo"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Rap Brasil"
-              }
-            },
-            {
-              "name": {
-                "value": "Clube FM Belo Horizonte",
-                "synonyms": [
-                  "Clube f. m. Belo Horizonte"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "maracutaia fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Energia FM",
-                "synonyms": [
-                  "Energia f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Cidade Maracaju FM",
-                "synonyms": [
-                  "Rádio Cidade Maracaju f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio AMC",
-                "synonyms": [
-                  "Rádio a. m. c."
-                ]
+                "value": "Tropical Smooth Jazz"
               }
             },
             {
               "name": {
                 "value": "Rádio Roberto Carlos"
-              }
-            },
-            {
-              "name": {
-                "value": "Tokyo Groove FM",
-                "synonyms": [
-                  "Tokyo Groove f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Alvorada"
-              }
-            },
-            {
-              "name": {
-                "value": "Phonkio Radio OG Phonk in HQ",
-                "synonyms": [
-                  "Phonkio Radio o. g. Phonk in h. q."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "MGT Gospel",
-                "synonyms": [
-                  "m. g. t. Gospel"
-                ]
               }
             },
             {
@@ -836,337 +654,47 @@
             },
             {
               "name": {
-                "value": "Alpha MPB",
-                "synonyms": [
-                  "Alpha m. p. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Conecta FM Marília",
-                "synonyms": [
-                  "Conecta f. m. Marília"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Café Viola"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Soul One"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Charme"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Joli MPB",
-                "synonyms": [
-                  "Rádio Joli m. p. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Bandeirantes FM",
-                "synonyms": [
-                  "Rádio Bandeirantes f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Massa FM",
-                "synonyms": [
-                  "Massa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Itapema FM",
-                "synonyms": [
-                  "Itapema f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Jornal de Recife FM",
-                "synonyms": [
-                  "Rádio Jornal de Recife f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Flash Hits"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Liberdade"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Verdinha FM",
-                "synonyms": [
-                  "Rádio Verdinha f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "ÚNICA Gospel Music"
-              }
-            },
-            {
-              "name": {
-                "value": "Psybrazil LowBPM"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Pampa FM Porto Alegre",
-                "synonyms": [
-                  "Radio Pampa f. m. Porto Alegre"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Jazz Medley Webradio"
-              }
-            },
-            {
-              "name": {
-                "value": "Pool FM",
-                "synonyms": [
-                  "Pool f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Adore FM Maceió",
-                "synonyms": [
-                  "Adore f. m. Maceió"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "CBN Rio de Janeiro FM",
-                "synonyms": [
-                  "c. b. n. Rio de Janeiro f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Stereo Mix"
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Sorocaba",
-                "synonyms": [
-                  "Jovem Pan f. m. Sorocaba"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Casa dos Caipiras"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Natal",
-                "synonyms": [
-                  "f. m. Natal"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Sertaneja",
-                "synonyms": [
-                  "f. m. Sertaneja"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio MGT Sertanejo",
-                "synonyms": [
-                  "Rádio m. g. t. Sertanejo"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Transamérica FM",
-                "synonyms": [
-                  "Transamérica f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Hunter FM O Canal Sertanejo",
-                "synonyms": [
-                  "Hunter f. m. O Canal Sertanejo"
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Rádio Furacão"
               }
             },
             {
               "name": {
-                "value": "Samba FM",
+                "value": "Metal Zone Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Groove Wave Lounge"
+              }
+            },
+            {
+              "name": {
+                "value": "Bossa Jazz Brasil"
+              }
+            },
+            {
+              "name": {
+                "value": "Tokyo Groove FM",
                 "synonyms": [
-                  "Samba f. m."
+                  "Tokyo Groove f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Aloha Web Rádio"
+                "value": "Fita Cassete"
               }
             },
             {
               "name": {
-                "value": "Samba Pagode"
+                "value": "Rádio Buteco Sertanejo"
               }
             },
             {
               "name": {
-                "value": "Rádio Transamérica Hits"
-              }
-            },
-            {
-              "name": {
-                "value": "Nova Brasil FM Recife",
+                "value": "Jovem Pan FM Belo Horizonte",
                 "synonyms": [
-                  "Nova Brasil f. m. Recife"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Nova Brasil FM Maceió",
-                "synonyms": [
-                  "Nova Brasil f. m. Maceió"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Venenos Psicodélicos"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Jangadeiro FM",
-                "synonyms": [
-                  "Rádio Jangadeiro f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Metal Heads"
-              }
-            },
-            {
-              "name": {
-                "value": "Positividade FM",
-                "synonyms": [
-                  "Positividade f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Nacional São Paulo"
-              }
-            },
-            {
-              "name": {
-                "value": "Hitmix Brasil"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Zé Ramalho"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio AM News",
-                "synonyms": [
-                  "Rádio a. m. News"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Namoro Web Rádio"
-              }
-            },
-            {
-              "name": {
-                "value": "Felina"
-              }
-            },
-            {
-              "name": {
-                "value": "Nova Brasil FM Brasília DF",
-                "synonyms": [
-                  "Nova Brasil f. m. Brasília d. f."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Amazon Gospel"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Maroca"
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Brasília",
-                "synonyms": [
-                  "Jovem Pan f. m. Brasília"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Scalla Instrumental"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Sociedade News FM",
-                "synonyms": [
-                  "Rádio Sociedade News f. m."
+                  "Jovem Pan f. m. Belo Horizonte"
                 ]
               }
             },
@@ -1180,145 +708,58 @@
             },
             {
               "name": {
-                "value": "Ilha do Mel FM",
-                "synonyms": [
-                  "Ilha do Mel f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Band FM",
-                "synonyms": [
-                  "Rádio Band f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "FM Anápolis",
-                "synonyms": [
-                  "f. m. Anápolis"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Geração Samba e Pagode"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio FM",
-                "synonyms": [
-                  "Rádio f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Forró Brega"
-              }
-            },
-            {
-              "name": {
-                "value": "Espaço Êxtase"
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem pan FM Caruaru",
-                "synonyms": [
-                  "Jovem pan f. m. Caruaru"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Fortaleza",
-                "synonyms": [
-                  "Jovem Pan f. m. Fortaleza"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Batuta MPB A webradio do Instituto Moreira Salles",
-                "synonyms": [
-                  "Rádio Batuta m. p. b. A webradio do Instituto Moreira Salles"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Retrô Brasil"
-              }
-            },
-            {
-              "name": {
-                "value": "Só Brega"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Disney Brasil FM",
-                "synonyms": [
-                  "Rádio Disney Brasil f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Mix FM Recife FM",
-                "synonyms": [
-                  "Rádio Mix f. m. Recife f. m."
-                ]
-              }
-            },
-            {
-              "name": {
                 "value": "Rádio Dance Music Anos"
               }
             },
             {
               "name": {
-                "value": "Rádio Amigos do Sertanejo"
+                "value": "Planeta Reggae"
               }
             },
             {
               "name": {
-                "value": "Metropolitana MPB São Paulo",
+                "value": "Rádio Riacho FM O Amor da Cidade",
                 "synonyms": [
-                  "Metropolitana m. p. b. São Paulo"
+                  "Rádio Riacho f. m. O Amor da Cidade"
                 ]
               }
             },
             {
               "name": {
-                "value": "Rádio Sertaneja Raiz"
+                "value": "Radio Motel"
               }
             },
             {
               "name": {
-                "value": "Radio CNN",
+                "value": "Rádio Café Viola"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Sociedade News FM",
                 "synonyms": [
-                  "Radio c. n. n."
+                  "Rádio Sociedade News f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Novabrasil FM Fortaleza CE",
+                "value": "Rádio Disney FM",
                 "synonyms": [
-                  "Novabrasil f. m. Fortaleza c. e."
+                  "Rádio Disney f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Rádio Aparecida FM",
+                "value": "Rádio Stereo Mix"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio AMC",
                 "synonyms": [
-                  "Rádio Aparecida f. m."
+                  "Rádio a. m. c."
                 ]
               }
             },
@@ -1329,111 +770,72 @@
             },
             {
               "name": {
-                "value": "Psybrazil Dumangue"
+                "value": "Rádio I Love anos"
               }
             },
             {
               "name": {
-                "value": "Pagode pra Valer"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Brega Paraense"
-              }
-            },
-            {
-              "name": {
-                "value": "Corazón do Latino"
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem pan News Maceió FM",
+                "value": "Rádio Verdinha FM",
                 "synonyms": [
-                  "Jovem pan News Maceió f. m."
+                  "Rádio Verdinha f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Rádio Santa Cecília FM Santos",
+                "value": "Energia FM",
                 "synonyms": [
-                  "Rádio Santa Cecília f. m. Santos"
+                  "Energia f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Rádio Videira FM",
+                "value": "maracutaia fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Disco Funk BR",
                 "synonyms": [
-                  "Rádio Videira f. m."
+                  "Rádio Disco Funk b. r."
                 ]
               }
             },
             {
               "name": {
-                "value": "Gold FM",
+                "value": "Rádio Bandeirantes FM",
                 "synonyms": [
-                  "Gold f. m."
+                  "Rádio Bandeirantes f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Só Cacarecos Classic Rock"
+                "value": "Rádio Bossa Nova Brazil"
               }
             },
             {
               "name": {
-                "value": "Rádio Metropolitana FM Pop",
+                "value": "Atos FM",
                 "synonyms": [
-                  "Rádio Metropolitana f. m. Pop"
+                  "Atos f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Continental FM",
+                "value": "Rádio Cidade Maracaju FM",
                 "synonyms": [
-                  "Continental f. m."
+                  "Rádio Cidade Maracaju f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Nova Brasil FM Aracaju",
+                "value": "Rádio Saudade FM",
                 "synonyms": [
-                  "Nova Brasil f. m. Aracaju"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Hunter FM Pagode",
-                "synonyms": [
-                  "Hunter f. m. Pagode"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "GFM Salvador Bahia FM",
-                "synonyms": [
-                  "g. f. m. Salvador Bahia f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Smooth Jazz Brasil"
-              }
-            },
-            {
-              "name": {
-                "value": "Conquista FM Sertaneja",
-                "synonyms": [
-                  "Conquista f. m. Sertaneja"
+                  "Rádio Saudade f. m."
                 ]
               }
             },
@@ -1447,22 +849,17 @@
             },
             {
               "name": {
-                "value": "Radio FM Natal",
+                "value": "Rádio Aparecida FM",
                 "synonyms": [
-                  "Radio f. m. Natal"
+                  "Rádio Aparecida f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Viva O Samba"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio yeshua FM WEB",
+                "value": "Conecta FM Marília",
                 "synonyms": [
-                  "Rádio yeshua f. m. w. e. b."
+                  "Conecta f. m. Marília"
                 ]
               }
             },
@@ -1476,294 +873,45 @@
             },
             {
               "name": {
-                "value": "Rádio Cidade Grajaú FM",
+                "value": "Rádio Amigos do Sertanejo"
+              }
+            },
+            {
+              "name": {
+                "value": "Hunter FM Lo Fi",
                 "synonyms": [
-                  "Rádio Cidade Grajaú f. m."
+                  "Hunter f. m. Lo Fi"
                 ]
               }
             },
             {
               "name": {
-                "value": "Jaguarão FM",
+                "value": "ÚNICA Gospel Music"
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Serrana"
+              }
+            },
+            {
+              "name": {
+                "value": "Elite Studio FM",
                 "synonyms": [
-                  "Jaguarão f. m."
+                  "Elite Studio f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Rádio Bateu Saudade"
+                "value": "Z top"
               }
             },
             {
               "name": {
-                "value": "Rádio Boa Fm Alagoinhas"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Gazeta FM",
+                "value": "FM Natal",
                 "synonyms": [
-                  "Rádio Gazeta f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Jamaica Brasileira"
-              }
-            },
-            {
-              "name": {
-                "value": "Itatiaia FM MHz",
-                "synonyms": [
-                  "Itatiaia f. m. MHz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "A Rádio Rock Curitiba FM",
-                "synonyms": [
-                  "A Rádio Rock Curitiba f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio FM Imbituba",
-                "synonyms": [
-                  "Rádio f. m. Imbituba"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Liberdade Fm Jaíba"
-              }
-            },
-            {
-              "name": {
-                "value": "Maragogi Fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Cultura de Lavras FM",
-                "synonyms": [
-                  "Rádio Cultura de Lavras f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Tribuna FM Recife",
-                "synonyms": [
-                  "Tribuna f. m. Recife"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Verde Oliva Manaus"
-              }
-            },
-            {
-              "name": {
-                "value": "Music FM",
-                "synonyms": [
-                  "Music f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Brasil de Fato"
-              }
-            },
-            {
-              "name": {
-                "value": "MGT Sertanejo Universitário",
-                "synonyms": [
-                  "m. g. t. Sertanejo Universitário"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Hunter FM Hits Brasil",
-                "synonyms": [
-                  "Hunter f. m. Hits Brasil"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Nativa"
-              }
-            },
-            {
-              "name": {
-                "value": "Clube FM Brasilia",
-                "synonyms": [
-                  "Clube f. m. Brasilia"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Campeira FM",
-                "synonyms": [
-                  "Rádio Campeira f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "instrumentales"
-              }
-            },
-            {
-              "name": {
-                "value": "Bahia FM",
-                "synonyms": [
-                  "Bahia f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Campinas",
-                "synonyms": [
-                  "Jovem Pan f. m. Campinas"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Interativa FM",
-                "synonyms": [
-                  "Rádio Interativa f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "R VALE Verde FM",
-                "synonyms": [
-                  "R v. a. l. e. Verde f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Nova Instrumental"
-              }
-            },
-            {
-              "name": {
-                "value": "Minas FM MHz",
-                "synonyms": [
-                  "Minas f. m. MHz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "PorDeus fm"
-              }
-            },
-            {
-              "name": {
-                "value": "Rock News"
-              }
-            },
-            {
-              "name": {
-                "value": "Atos FM",
-                "synonyms": [
-                  "Atos f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Atlântida FM Joinville",
-                "synonyms": [
-                  "Rádio Atlântida f. m. Joinville"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Educadora FM",
-                "synonyms": [
-                  "Rádio Educadora f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Manchester FM",
-                "synonyms": [
-                  "Manchester f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "cbn salvador link"
-              }
-            },
-            {
-              "name": {
-                "value": "Alpha FM Curitiba p PR",
-                "synonyms": [
-                  "Alpha f. m. Curitiba p p. r."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Centro América Rondonópolis"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Rapadura Rock Web"
-              }
-            },
-            {
-              "name": {
-                "value": "Cultura FM MHz",
-                "synonyms": [
-                  "Cultura f. m. MHz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Cristã Online"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Tradição Católica"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Rural de Natal FM",
-                "synonyms": [
-                  "Rádio Rural de Natal f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Gospel FM",
-                "synonyms": [
-                  "Gospel f. m."
+                  "f. m. Natal"
                 ]
               }
             },
@@ -1777,7 +925,250 @@
             },
             {
               "name": {
-                "value": "Rádio Web Clube Sertanejo"
+                "value": "Geração Samba e Pagode"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Arapuan FM",
+                "synonyms": [
+                  "Rádio Arapuan f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Psybrazil Main"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Joli MPB",
+                "synonyms": [
+                  "Rádio Joli m. p. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alpha MPB",
+                "synonyms": [
+                  "Alpha m. p. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Amigos do Flashback"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Jangadeiro FM",
+                "synonyms": [
+                  "Rádio Jangadeiro f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Forró Brega"
+              }
+            },
+            {
+              "name": {
+                "value": "CBN Rio de Janeiro FM",
+                "synonyms": [
+                  "c. b. n. Rio de Janeiro f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio FM",
+                "synonyms": [
+                  "Rádio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Positividade FM",
+                "synonyms": [
+                  "Positividade f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Nacional Amazônia"
+              }
+            },
+            {
+              "name": {
+                "value": "BandNews FM Porto Alegre",
+                "synonyms": [
+                  "BandNews f. m. Porto Alegre"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Sara Brasil FM Brasília",
+                "synonyms": [
+                  "Sara Brasil f. m. Brasília"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "MGT Gospel",
+                "synonyms": [
+                  "m. g. t. Gospel"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Metropolitana FM Pop",
+                "synonyms": [
+                  "Rádio Metropolitana f. m. Pop"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Estilo FM Litoral Mhz",
+                "synonyms": [
+                  "Estilo f. m. Litoral Mhz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Brasil FM Maceió",
+                "synonyms": [
+                  "Nova Brasil f. m. Maceió"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RTM Brasil",
+                "synonyms": [
+                  "r. t. m. Brasil"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Nacional São Paulo"
+              }
+            },
+            {
+              "name": {
+                "value": "Manchete FM",
+                "synonyms": [
+                  "Manchete f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Pagode pra Valer"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Charme"
+              }
+            },
+            {
+              "name": {
+                "value": "Psybrazil Electro"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Serra da Capivara AM",
+                "synonyms": [
+                  "Rádio Serra da Capivara a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "maresol web radio Manaus"
+              }
+            },
+            {
+              "name": {
+                "value": "Rede Grauna FM",
+                "synonyms": [
+                  "Rede Grauna f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antena Rio"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Anos"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Rap Brasil"
+              }
+            },
+            {
+              "name": {
+                "value": "Jovem Pan FM Sorocaba",
+                "synonyms": [
+                  "Jovem Pan f. m. Sorocaba"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Eldorado FM",
+                "synonyms": [
+                  "Rádio Eldorado f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Casa dos Caipiras"
+              }
+            },
+            {
+              "name": {
+                "value": "Cultura FM",
+                "synonyms": [
+                  "Cultura f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jovem Pan Patos de Minas"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Clube do Pará"
+              }
+            },
+            {
+              "name": {
+                "value": "Alpha FM Curitiba p PR",
+                "synonyms": [
+                  "Alpha f. m. Curitiba p p. r."
+                ]
               }
             },
             {
@@ -1785,6 +1176,304 @@
                 "value": "Nativa FM São Paulo",
                 "synonyms": [
                   "Nativa f. m. São Paulo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Flash Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Maragogi Fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Wording FM",
+                "synonyms": [
+                  "Rádio Wording f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Alvorada"
+              }
+            },
+            {
+              "name": {
+                "value": "Jovem Pan FM Salvador",
+                "synonyms": [
+                  "Jovem Pan f. m. Salvador"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Brazil Imperial"
+              }
+            },
+            {
+              "name": {
+                "value": "Ilha do Mel FM",
+                "synonyms": [
+                  "Ilha do Mel f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Super Rede Boa Vontade AM",
+                "synonyms": [
+                  "Super Rede Boa Vontade a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Phonkio Radio OG Phonk in HQ",
+                "synonyms": [
+                  "Phonkio Radio o. g. Phonk in h. q."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Elektra Radio"
+              }
+            },
+            {
+              "name": {
+                "value": "Dumont FM",
+                "synonyms": [
+                  "Dumont f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jaguarão FM",
+                "synonyms": [
+                  "Jaguarão f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Namoro Web Rádio"
+              }
+            },
+            {
+              "name": {
+                "value": "Corazón do Latino"
+              }
+            },
+            {
+              "name": {
+                "value": "Espaço Êxtase"
+              }
+            },
+            {
+              "name": {
+                "value": "Gold FM",
+                "synonyms": [
+                  "Gold f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Flash Back Mix"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Leve Santos"
+              }
+            },
+            {
+              "name": {
+                "value": "Smooth Jazz Brasil"
+              }
+            },
+            {
+              "name": {
+                "value": "Antena FM Salvador Bahia",
+                "synonyms": [
+                  "Antena f. m. Salvador Bahia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio BandNews RJ FM",
+                "synonyms": [
+                  "Rádio BandNews r. j. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Jornal de Recife FM",
+                "synonyms": [
+                  "Rádio Jornal de Recife f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mundo Livre FM Londrina",
+                "synonyms": [
+                  "Mundo Livre f. m. Londrina"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Bíblia em Áudio Rádio Web"
+              }
+            },
+            {
+              "name": {
+                "value": "Hitmix Brasil"
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Brega Paraense"
+              }
+            },
+            {
+              "name": {
+                "value": "A Rádio Rock Curitiba FM",
+                "synonyms": [
+                  "A Rádio Rock Curitiba f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Alagoas FM Penedo",
+                "synonyms": [
+                  "Alagoas f. m. Penedo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Frei Caneca FM",
+                "synonyms": [
+                  "Frei Caneca f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Kbum"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Santa Cecília FM Santos",
+                "synonyms": [
+                  "Rádio Santa Cecília f. m. Santos"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Verdade",
+                "synonyms": [
+                  "f. m. Verdade"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Coração FM",
+                "synonyms": [
+                  "Rádio Coração f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio SÓ MPB",
+                "synonyms": [
+                  "Rádio SÓ m. p. b."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jovem Pan FM Campinas",
+                "synonyms": [
+                  "Jovem Pan f. m. Campinas"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Punk FM Brasil",
+                "synonyms": [
+                  "Punk f. m. Brasil"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio UFAL",
+                "synonyms": [
+                  "Radio u. f. a. l."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Mundo Livre FM",
+                "synonyms": [
+                  "Mundo Livre f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Metropolitana Sertanejo"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Educadora FM",
+                "synonyms": [
+                  "Rádio Educadora f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Novabrasil FM Fortaleza CE",
+                "synonyms": [
+                  "Novabrasil f. m. Fortaleza c. e."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Amigos do Samba"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Cristã Online"
+              }
+            },
+            {
+              "name": {
+                "value": "Gospel FM",
+                "synonyms": [
+                  "Gospel f. m."
                 ]
               }
             },
@@ -1798,44 +1487,60 @@
             },
             {
               "name": {
-                "value": "Terra Gaúcha"
+                "value": "Psybrazil LowBPM"
               }
             },
             {
               "name": {
-                "value": "Francês FM Maceió",
+                "value": "Psybrazil Dumangue"
+              }
+            },
+            {
+              "name": {
+                "value": "Rede aleluia FM Maceió",
                 "synonyms": [
-                  "Francês f. m. Maceió"
+                  "Rede aleluia f. m. Maceió"
                 ]
               }
             },
             {
               "name": {
-                "value": "Tabajara FM Mhz",
+                "value": "Gay FM Brasil",
                 "synonyms": [
-                  "Tabajara f. m. Mhz"
+                  "Gay f. m. Brasil"
                 ]
               }
             },
             {
               "name": {
-                "value": "Pajuçara FM Maceió",
+                "value": "Rádio Marabá FM",
                 "synonyms": [
-                  "Pajuçara f. m. Maceió"
+                  "Rádio Marabá f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "CBN FM Maceió",
+                "value": "FM Sertaneja",
                 "synonyms": [
-                  "c. b. n. f. m. Maceió"
+                  "f. m. Sertaneja"
                 ]
               }
             },
             {
               "name": {
-                "value": "Nas Ondas da Praia Grande"
+                "value": "Hot Mix FM",
+                "synonyms": [
+                  "Hot Mix f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Cultura FM",
+                "synonyms": [
+                  "Rádio Cultura f. m."
+                ]
               }
             },
             {
@@ -1848,23 +1553,39 @@
             },
             {
               "name": {
-                "value": "Radio Uai do Tony"
-              }
-            },
-            {
-              "name": {
-                "value": "FM Curitiba",
+                "value": "Rádio Chapada FM",
                 "synonyms": [
-                  "f. m. Curitiba"
+                  "Rádio Chapada f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Nova Era FM",
+                "value": "Rádio Cultura de Lavras FM",
                 "synonyms": [
-                  "Nova Era f. m."
+                  "Rádio Cultura de Lavras f. m."
                 ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jovem Pan FM Fortaleza",
+                "synonyms": [
+                  "Jovem Pan f. m. Fortaleza"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Bom Jesus FM",
+                "synonyms": [
+                  "Rádio Bom Jesus f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "RadioYAH"
               }
             },
             {
@@ -1877,66 +1598,51 @@
             },
             {
               "name": {
-                "value": "Flashback"
+                "value": "Rádio Itapoá Fácil"
               }
             },
             {
               "name": {
-                "value": "Rock Curitiba"
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Amigos do Flashback"
-              }
-            },
-            {
-              "name": {
-                "value": "LIGA Samba WEB Rádio",
+                "value": "MGT Forró",
                 "synonyms": [
-                  "l. i. g. a. Samba w. e. b. Rádio"
+                  "m. g. t. Forró"
                 ]
               }
             },
             {
               "name": {
-                "value": "Light FM Belo Horizonte",
+                "value": "Continental FM",
                 "synonyms": [
-                  "Light f. m. Belo Horizonte"
+                  "Continental f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Antena FM Salvador Bahia",
+                "value": "Rádio Maroca"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Campeira FM",
                 "synonyms": [
-                  "Antena f. m. Salvador Bahia"
+                  "Rádio Campeira f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Jovem Pan FM Salvador",
+                "value": "Bahia FM",
                 "synonyms": [
-                  "Jovem Pan f. m. Salvador"
+                  "Bahia f. m."
                 ]
               }
             },
             {
               "name": {
-                "value": "Radio Educativa Campinas"
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Forró"
-              }
-            },
-            {
-              "name": {
-                "value": "Torres FM",
+                "value": "Itapema FM",
                 "synonyms": [
-                  "Torres f. m."
+                  "Itapema f. m."
                 ]
               }
             },
@@ -1950,91 +1656,12 @@
             },
             {
               "name": {
-                "value": "Metropolitana Sertanejo"
+                "value": "Metal Heads"
               }
             },
             {
               "name": {
-                "value": "Jovem Pan"
-              }
-            },
-            {
-              "name": {
-                "value": "Supersom FM MHz",
-                "synonyms": [
-                  "Supersom f. m. MHz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Amigos do Samba"
-              }
-            },
-            {
-              "name": {
-                "value": "Educativa Inatel FM",
-                "synonyms": [
-                  "Educativa Inatel f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Cobra FM",
-                "synonyms": [
-                  "Cobra f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Radio Amiga"
-              }
-            },
-            {
-              "name": {
-                "value": "Antena FM MHz Juiz de Fora MG",
-                "synonyms": [
-                  "Antena f. m. MHz Juiz de Fora m. g."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Jovem Pan FM Passo Fundo RS",
-                "synonyms": [
-                  "Jovem Pan f. m. Passo Fundo r. s."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Sensação FM Mhz",
-                "synonyms": [
-                  "Sensação f. m. Mhz"
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio São Bento FM RSB",
-                "synonyms": [
-                  "Rádio São Bento f. m. r. s. b."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rádio Fandango FM",
-                "synonyms": [
-                  "Rádio Fandango f. m."
-                ]
-              }
-            },
-            {
-              "name": {
-                "value": "Rock"
+                "value": "Rádio Rapadura Rock Web"
               }
             },
             {
@@ -2047,14 +1674,179 @@
             },
             {
               "name": {
-                "value": "Psybrazil Main"
+                "value": "Rádio AM News",
+                "synonyms": [
+                  "Rádio a. m. News"
+                ]
               }
             },
             {
               "name": {
-                "value": "Jovem pan FM",
+                "value": "Radio Skol Sertanejo"
+              }
+            },
+            {
+              "name": {
+                "value": "Tabajara FM Mhz",
                 "synonyms": [
-                  "Jovem pan f. m."
+                  "Tabajara f. m. Mhz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Aloha Web Rádio"
+              }
+            },
+            {
+              "name": {
+                "value": "FM Curitiba",
+                "synonyms": [
+                  "f. m. Curitiba"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Studio Souto Techno"
+              }
+            },
+            {
+              "name": {
+                "value": "Penedo FM",
+                "synonyms": [
+                  "Penedo f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nordeste FM Feira de Santana",
+                "synonyms": [
+                  "Nordeste f. m. Feira de Santana"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Corinthians Radio Craque Neto"
+              }
+            },
+            {
+              "name": {
+                "value": "Cultura Brasil"
+              }
+            },
+            {
+              "name": {
+                "value": "Light FM Belo Horizonte",
+                "synonyms": [
+                  "Light f. m. Belo Horizonte"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Scalla Instrumental"
+              }
+            },
+            {
+              "name": {
+                "value": "Hunter FM O Canal Sertanejo",
+                "synonyms": [
+                  "Hunter f. m. O Canal Sertanejo"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Band FM Triângulo Uberlândia",
+                "synonyms": [
+                  "Band f. m. Triângulo Uberlândia"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Assunção"
+              }
+            },
+            {
+              "name": {
+                "value": "Manchester FM",
+                "synonyms": [
+                  "Manchester f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Band FM",
+                "synonyms": [
+                  "Rádio Band f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Studio FM",
+                "synonyms": [
+                  "Studio f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Anápolis",
+                "synonyms": [
+                  "f. m. Anápolis"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "GOLD Classic",
+                "synonyms": [
+                  "g. o. l. d. Classic"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Nova Difusora Osasco SP",
+                "synonyms": [
+                  "Nova Difusora Osasco s. p."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Antena FM MHz Juiz de Fora MG",
+                "synonyms": [
+                  "Antena f. m. MHz Juiz de Fora m. g."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Bateu Saudade"
+              }
+            },
+            {
+              "name": {
+                "value": "Rock"
+              }
+            },
+            {
+              "name": {
+                "value": "sucesso fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Francês FM Maceió",
+                "synonyms": [
+                  "Francês f. m. Maceió"
                 ]
               }
             },
@@ -2068,17 +1860,244 @@
             },
             {
               "name": {
-                "value": "Rede aleluia FM Maceió",
+                "value": "Morada FM Araraquara",
                 "synonyms": [
-                  "Rede aleluia f. m. Maceió"
+                  "Morada f. m. Araraquara"
                 ]
               }
             },
             {
               "name": {
-                "value": "FM Cultura",
+                "value": "Rádio Nascente FM",
                 "synonyms": [
-                  "f. m. Cultura"
+                  "Rádio Nascente f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio FM Imbituba",
+                "synonyms": [
+                  "Rádio f. m. Imbituba"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Conexão FM",
+                "synonyms": [
+                  "Conexão f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "FM Rio Jaguaribe",
+                "synonyms": [
+                  "f. m. Rio Jaguaribe"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Adore FM Maceió",
+                "synonyms": [
+                  "Adore f. m. Maceió"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Jovem pan FM Maringá",
+                "synonyms": [
+                  "Jovem pan f. m. Maringá"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Capital FM",
+                "synonyms": [
+                  "Radio Capital f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Sinal Fm"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Unesp FM",
+                "synonyms": [
+                  "Rádio Unesp f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Massa FM Curitiba",
+                "synonyms": [
+                  "Massa f. m. Curitiba"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Sertanejo Gospel"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Drops"
+              }
+            },
+            {
+              "name": {
+                "value": "Cidade AM",
+                "synonyms": [
+                  "Cidade a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Santa Cruz AM",
+                "synonyms": [
+                  "Rádio Santa Cruz a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Verde Oliva Manaus"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Transamérica Hits"
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Mix FM MHz",
+                "synonyms": [
+                  "Rádio Mix f. m. MHz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Venenos Psicodélicos"
+              }
+            },
+            {
+              "name": {
+                "value": "GFM Salvador Bahia FM",
+                "synonyms": [
+                  "g. f. m. Salvador Bahia f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Massa FM",
+                "synonyms": [
+                  "Massa f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio BBN FM",
+                "synonyms": [
+                  "Rádio b. b. n. f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Tropical FM MHz",
+                "synonyms": [
+                  "Rádio Tropical f. m. MHz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio FM Natal",
+                "synonyms": [
+                  "Radio f. m. Natal"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Brahma FM",
+                "synonyms": [
+                  "Brahma f. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Minas FM MHz",
+                "synonyms": [
+                  "Minas f. m. MHz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Continental AM Porto Alegre",
+                "synonyms": [
+                  "Continental a. m. Porto Alegre"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Atlântida FM Joinville",
+                "synonyms": [
+                  "Rádio Atlântida f. m. Joinville"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Rádio Cultura FM Brasília DF",
+                "synonyms": [
+                  "Rádio Cultura f. m. Brasília d. f."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Radio Inconfidencia AM",
+                "synonyms": [
+                  "Radio Inconfidencia a. m."
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Web Rádio NelSons"
+              }
+            },
+            {
+              "name": {
+                "value": "Cultura FM Mhz",
+                "synonyms": [
+                  "Cultura f. m. Mhz"
+                ]
+              }
+            },
+            {
+              "name": {
+                "value": "Educadora FM Bahia fm",
+                "synonyms": [
+                  "Educadora f. m. Bahia fm"
                 ]
               }
             }

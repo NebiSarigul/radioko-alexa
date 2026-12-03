@@ -54,7 +54,9 @@ test('invocation names: lowercase, the locale\'s script, no launch, connecting o
     assert.equal(inv, INVOCATION[lang]);
     if (lang === 'ja') assert.match(inv, /^[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}ー]+$/u, locale);
     else if (lang === 'ar') assert.match(inv, /^[\p{Script=Arabic} ]+$/u, locale);
-    else assert.match(inv, /^[a-z][a-z' ]*[a-z]$/, locale);
+    else if (lang === 'hi') assert.match(inv, /^[\p{Script=Devanagari} ]+$/u, locale);
+    // (a language's own letters: "rádios do mundo", 3 Dec 2026)
+    else assert.ok(/^\p{Script=Latin}[\p{Script=Latin}' ]*\p{Script=Latin}$/u.test(inv) && inv === inv.toLowerCase(), locale);
     for (const w of inv.split(' ')) assert.ok(!FORBIDDEN_IN_INVOCATION.includes(w), `${locale}: "${w}" in the invocation name`);
     assert.ok(inv.length >= 2 && inv.length <= 50);
   }
@@ -173,7 +175,9 @@ test('example phrases: three, the first opens the skill, each one-shot is a samp
       if (!['ja', 'hi', 'ar'].includes(L.lang)) {
         assert.match(p, /^Alexa, /);
         assert.match(p, /\.$/);
-        assert.ok(p.includes(' Radioko'), `${locale}: the invocation name in title case`);
+        const inv = INVOCATION[L.lang];
+        const at = p.toLowerCase().indexOf(` ${inv}`);
+        assert.ok(at >= 0 && p[at + 1] === p[at + 1].toUpperCase(), `${locale}: the invocation name, capitalized`);
       }
     }
   }
@@ -221,13 +225,13 @@ test('icons: 108 and 512 px PNG with transparency', () => {
   }
 });
 
-test('the code contacts only radioko.com and Radio Browser\'s click counter, and runs on Node.js 16', () => {
+test('the code contacts only radioko.com (no play reported to Radio Browser), and runs on Node.js 16', () => {
   const dir = path.join(ROOT, 'lambda');
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.js'))) {
     const src = fs.readFileSync(path.join(dir, f), 'utf8');
     for (const u of src.match(/https?:\/\/[^\s'"`)]+/g) || []) {
       const host = new URL(u.replace(/\$\{.*$/, '')).host;
-      assert.ok(['radioko.com', 'all.api.radio-browser.info', 'relay.radioko-relay.workers.dev'].includes(host), `${f}: ${u}`);
+      assert.ok(['radioko.com', 'relay.radioko-relay.workers.dev'].includes(host), `${f}: ${u}`);
     }
     // APIs newer than Node 16 (Alexa-hosted skills' runtime)
     for (const re of [/\bfetch\(/, /structuredClone/, /\.findLast(Index)?\(/, /AbortSignal\.timeout/, /\.toSorted\(/, /Object\.groupBy/, /\.at\(-/]) assert.ok(!re.test(src), `${f}: ${re}`);
